@@ -1,0 +1,6 @@
+node_modules
+.env
+.env.local
+client/dist
+.vercel
+.DS_Store

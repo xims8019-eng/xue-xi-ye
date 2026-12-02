@@ -1,0 +1,221 @@
+// 学习页前端：只读仓库里 data/learning.json 的快照，不调任何 API，
+// 不抓任何外部数据，不登录、不付款。
+// 数据结构（见仓库 README）：
+//   deadlines: [{title, subject, dueDate: "YYYY-MM-DD", status: "todo"|"done", note}]
+//   mistakes:  [{title, subject, topic, count, lastWrongDate, note}]
+//   vocabMistakes: [{word, meaning, confusion, count, note}]
+//   mockExams: [{name, date, modules: [{name, score, total}]}]
+// 现在四组都是空数组，页面只显示诚实的空状态，绝不编示例数据。
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+let data = { deadlines: [], mistakes: [], vocabMistakes: [], mockExams: [], updatedAt: null };
+let quizList = [];
+let quizIdx = 0;
+let quizCorrect = 0;
+let quizAnswered = 0;
+
+// 日期只按本地日历天数算，不涉及时区换算。
+function daysUntil(dateStr) {
+  const [y, m, d] = dateStr.split("-").map(Number);
+  if (!y || !m || !d) return null;
+  const due = new Date(y, m - 1, d);
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  return Math.round((due - today) / 86400000);
+}
+
+function emptyBox(text) {
+  return `<p class="empty">${esc(text)}</p>`;
+}
+
+function renderStats() {
+  const todo = data.deadlines.filter((x) => x.status !== "done");
+  $("stat-due").textContent = todo.length;
+  $("stat-mistakes").textContent = data.mistakes.length;
+  $("stat-vocab").textContent = data.vocabMistakes.length;
+  $("stat-mocks").textContent = data.mockExams.length;
+  $("updated").textContent = data.updatedAt
+    ? `数据更新时间：${data.updatedAt}`
+    : "数据更新时间：暂无数据";
+}
+
+function renderDeadlines() {
+  const el = $("deadlines");
+  const todo = data.deadlines
+    .filter((x) => x.status !== "done")
+    .slice()
+    .sort((a, b) => String(a.dueDate).localeCompare(String(b.dueDate)));
+  const done = data.deadlines.filter((x) => x.status === "done");
+  if (!todo.length && !done.length) {
+    el.innerHTML = emptyBox("暂无作业截止日，发给我就记上");
+    return;
+  }
+  let html = "";
+  if (todo.length) {
+    html += todo.map((x) => {
+      const n = daysUntil(x.dueDate);
+      let tag = "", cls = "";
+      if (n === null) { tag = "日期未填"; }
+      else if (n < 0) { tag = `已逾期 ${-n} 天`; cls = "overdue"; }
+      else if (n === 0) { tag = "今天到期"; cls = "soon"; }
+      else if (n <= 3) { tag = `还剩 ${n} 天`; cls = "soon"; }
+      else { tag = `还剩 ${n} 天`; }
+      return `<article class="card">
+        <div class="card-top"><b>${esc(x.title)}</b><span class="badge ${cls}">${esc(tag)}</span></div>
+        <p class="meta">${esc(x.subject || "")}${x.subject ? " · " : ""}截止 ${esc(x.dueDate || "未填")}</p>
+        ${x.note ? `<p class="note">${esc(x.note)}</p>` : ""}
+      </article>`;
+    }).join("");
+  }
+  if (done.length) {
+    html += `<p class="muted">已交完 ${done.length} 项：${done.map((x) => esc(x.title)).join("、")}</p>`;
+  }
+  el.innerHTML = html;
+}
+
+function renderMistakes() {
+  const el = $("mistakes");
+  if (!data.mistakes.length) {
+    el.innerHTML = emptyBox("暂无错题，把错题照片发给我");
+    return;
+  }
+  // 按知识点分组；组内按错的次数从多到少排；错两次以上标高频。
+  const groups = new Map();
+  for (const m of data.mistakes) {
+    const key = m.topic || "未分类";
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(m);
+  }
+  const sorted = [...groups.entries()].sort(
+    (a, b) => b[1].reduce((s, x) => s + (x.count || 1), 0) - a[1].reduce((s, x) => s + (x.count || 1), 0),
+  );
+  el.innerHTML = sorted.map(([topic, items]) => {
+    const total = items.reduce((s, x) => s + (x.count || 1), 0);
+    const rows = items.slice().sort((a, b) => (b.count || 1) - (a.count || 1)).map((m) => {
+      const c = m.count || 1;
+      return `<article class="card">
+        <div class="card-top"><b>${esc(m.title)}</b>${c >= 2 ? `<span class="badge hot">高频错题 · 错了 ${c} 次</span>` : `<span class="badge">错了 ${c} 次</span>`}</div>
+        <p class="meta">${esc(m.subject || "")}${m.lastWrongDate ? ` · 最近错于 ${esc(m.lastWrongDate)}` : ""}</p>
+        ${m.note ? `<p class="note">${esc(m.note)}</p>` : ""}
+      </article>`;
+    }).join("");
+    return `<h3>${esc(topic)}（${total} 次）</h3>${rows}`;
+  }).join("");
+}
+
+function renderVocab() {
+  const el = $("vocab");
+  if (!data.vocabMistakes.length) {
+    el.innerHTML = emptyBox("暂无错词，把错词页截图发给我");
+    $("quiz-start").disabled = true;
+    return;
+  }
+  const groups = new Map();
+  for (const w of data.vocabMistakes) {
+    const key = w.confusion || "未分类";
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(w);
+  }
+  el.innerHTML = [...groups.entries()].map(([conf, items]) => {
+    const rows = items.map((w) => `<article class="card">
+      <div class="card-top"><b>${esc(w.word)}</b><span class="badge">错了 ${w.count || 1} 次</span></div>
+      <p class="meta">${esc(w.meaning || "")}</p>
+      ${w.note ? `<p class="note">${esc(w.note)}</p>` : ""}
+    </article>`).join("");
+    return `<h3>${esc(conf)}（${items.length} 个）</h3>${rows}`;
+  }).join("");
+  $("quiz-start").disabled = false;
+}
+
+function renderMocks() {
+  const el = $("mocks");
+  if (!data.mockExams.length) {
+    el.innerHTML = emptyBox("暂无模考成绩，把成绩单截图发给我");
+    return;
+  }
+  el.innerHTML = data.mockExams.map((exam) => {
+    const mods = (exam.modules || []).map((m) => {
+      const total = Number(m.total) || 0;
+      const score = Number(m.score) || 0;
+      const lost = total - score;
+      const rate = total > 0 ? (lost / total) * 100 : 0;
+      return { name: m.name, score, total, lost, rate };
+    }).sort((a, b) => b.rate - a.rate); // 丢分率从高到低，最该补的排前面
+    const sumScore = mods.reduce((s, m) => s + m.score, 0);
+    const sumTotal = mods.reduce((s, m) => s + m.total, 0);
+    const rows = mods.map((m) => `<article class="card">
+      <div class="card-top"><b>${esc(m.name)}</b><span class="badge ${m.rate >= 30 ? "overdue" : ""}">丢分 ${m.lost} 分 · ${m.rate.toFixed(1)}%</span></div>
+      <p class="meta">得分 ${m.score} / ${m.total}</p>
+      <div class="bar"><i style="width:${Math.min(100, Math.max(0, m.rate))}%"></i></div>
+    </article>`).join("");
+    return `<h3>${esc(exam.name)}${exam.date ? ` · ${esc(exam.date)}` : ""}</h3>
+      <p class="meta">总分 ${sumScore} / ${sumTotal}</p>${rows}`;
+  }).join("");
+}
+
+// 小测：只测已有的错词，不编新词。点“显示释义”后自己判对错，本页不记分、不上传。
+function startQuiz() {
+  quizList = data.vocabMistakes.slice();
+  if (!quizList.length) return;
+  quizIdx = 0; quizCorrect = 0; quizAnswered = 0;
+  $("quiz").classList.remove("hidden");
+  showQuizWord();
+}
+function showQuizWord() {
+  const w = quizList[quizIdx];
+  $("quiz-score").textContent = quizAnswered ? `已测 ${quizAnswered} 个 · 答对 ${quizCorrect} 个` : "";
+  $("quiz").innerHTML = `<p class="quiz-word">${esc(w.word)}</p>
+    <p class="muted">这个词是什么意思？想好了再点。</p>
+    <p><button id="quiz-reveal" type="button">显示释义</button></p>
+    <p id="quiz-answer" class="quiz-answer hidden">${esc(w.meaning || "")}${w.confusion ? `<br><span class="muted">易混点：${esc(w.confusion)}</span>` : ""}</p>
+    <p class="quiz-btns hidden" id="quiz-judge">
+      <button id="quiz-right" type="button">我答对了</button>
+      <button id="quiz-wrong" type="button">我答错了</button>
+    </p>`;
+  $("quiz-reveal").addEventListener("click", () => {
+    $("quiz-answer").classList.remove("hidden");
+    $("quiz-judge").classList.remove("hidden");
+  });
+  $("quiz-right").addEventListener("click", () => nextQuiz(true));
+  $("quiz-wrong").addEventListener("click", () => nextQuiz(false));
+}
+function nextQuiz(right) {
+  quizAnswered++;
+  if (right) quizCorrect++;
+  quizIdx++;
+  if (quizIdx >= quizList.length) {
+    $("quiz-score").textContent = `测完 ${quizAnswered} 个 · 答对 ${quizCorrect} 个`;
+    $("quiz").innerHTML = `<p>小测完成：答对 ${quizCorrect} / ${quizAnswered} 个。答错的词还在错词本里，下次再测。</p>
+      <p><button id="quiz-again" type="button">再测一遍</button></p>`;
+    $("quiz-again").addEventListener("click", startQuiz);
+    return;
+  }
+  showQuizWord();
+}
+
+async function load() {
+  try {
+    const r = await fetch("./data/learning.json", { cache: "no-store" });
+    if (!r.ok) throw new Error("data " + r.status);
+    const d = await r.json();
+    data = {
+      deadlines: Array.isArray(d.deadlines) ? d.deadlines : [],
+      mistakes: Array.isArray(d.mistakes) ? d.mistakes : [],
+      vocabMistakes: Array.isArray(d.vocabMistakes) ? d.vocabMistakes : [],
+      mockExams: Array.isArray(d.mockExams) ? d.mockExams : [],
+      updatedAt: d.updatedAt || null,
+    };
+  } catch (e) {
+    // 数据文件读不到时也只显示空状态，不编数据。
+    data = { deadlines: [], mistakes: [], vocabMistakes: [], mockExams: [], updatedAt: null };
+  }
+  renderStats();
+  renderDeadlines();
+  renderMistakes();
+  renderVocab();
+  renderMocks();
+  $("quiz-start").addEventListener("click", startQuiz);
+}
+
+load();

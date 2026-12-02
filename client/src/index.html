@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>学习页</title>
+<meta name="description" content="学习页：作业截止日盯防、错题本、背单词错词本、模考估分。江西专升本备考，数据由 Muse 在聊天里整理后更新。" />
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<header class="top">
+  <h1>学习页</h1>
+  <p class="sub">作业截止日、错题、背单词错词、模考估分，都在这里。数据由 Muse 在聊天里整理后更新，不用手动填表。</p>
+  <div class="stats" id="stats">
+    <div class="stat"><b id="stat-due">–</b><span>待交作业</span></div>
+    <div class="stat"><b id="stat-mistakes">–</b><span>错题总数</span></div>
+    <div class="stat"><b id="stat-vocab">–</b><span>错词总数</span></div>
+    <div class="stat"><b id="stat-mocks">–</b><span>模考场次</span></div>
+  </div>
+  <nav class="chips" aria-label="栏目导航">
+    <a class="chip" href="#sec-deadlines">DDL 盯防</a>
+    <a class="chip" href="#sec-mistakes">错题本</a>
+    <a class="chip" href="#sec-vocab">背单词错词本</a>
+    <a class="chip" href="#sec-mocks">模考估分</a>
+  </nav>
+  <p class="count"><span id="updated">数据更新时间：–</span></p>
+</header>
+
+<main class="sections">
+  <section id="sec-deadlines" class="section" aria-labelledby="h-deadlines">
+    <h2 id="h-deadlines">233 · 学生党 DDL 盯防</h2>
+    <p class="note">作业、论文、小组汇报按截止日排，提前三天提醒，交完划掉。</p>
+    <div id="deadlines" aria-live="polite"></div>
+  </section>
+
+  <section id="sec-mistakes" class="section" aria-labelledby="h-mistakes">
+    <h2 id="h-mistakes">234 · 学生党错题本</h2>
+    <p class="note">错题按知识点归类，同一类错两次以上的标为高频错题，考前只看高频那几类。</p>
+    <div id="mistakes" aria-live="polite"></div>
+  </section>
+
+  <section id="sec-vocab" class="section" aria-labelledby="h-vocab">
+    <h2 id="h-vocab">36 · 背单词错词本</h2>
+    <p class="note">错词按易混点和词根分组，背完可以当场小测一遍。</p>
+    <div class="quiz-row">
+      <button id="quiz-start" type="button" disabled>开始小测</button>
+      <span id="quiz-score" class="muted"></span>
+    </div>
+    <div id="quiz" class="quiz hidden" aria-live="polite"></div>
+    <div id="vocab" aria-live="polite"></div>
+  </section>
+
+  <section id="sec-mocks" class="section" aria-labelledby="h-mocks">
+    <h2 id="h-mocks">37 · 粉笔模考估分</h2>
+    <p class="note">模考按模块算丢分率，丢分最狠的模块排在前面，先补那两块。</p>
+    <div id="mocks" aria-live="polite"></div>
+  </section>
+
+  <section class="section howto" aria-labelledby="h-howto">
+    <h2 id="h-howto">怎么加数据</h2>
+    <p>这个页面不自动抓任何 App 的数据，也没有登录和付款入口。想加内容，在 Muse 聊天里发给我就行：</p>
+    <ul>
+      <li>作业截止日：发一句话，比如“高数作业 12 月 10 日交”，我就记上盯着。</li>
+      <li>错题：错题照片发我，我按知识点归类放进错题本。</li>
+      <li>背单词错词：错词页截图发我，我按易混点分组，还能出小测验。</li>
+      <li>模考：成绩单和错题截图发我，我按模块算丢分率，排好放进模考估分。</li>
+    </ul>
+    <p>交完一项作业，在聊天里说一声，我就把它划掉。</p>
+  </section>
+</main>
+
+<footer>
+  <p>个人学习页，只给自己看。数据来自本人在聊天里发给 Muse 的作业、错题和模考截图；没发过的数据不会凭空出现。</p>
+  <p>江西专升本备考，2028 届毕业。</p>
+</footer>
+<script src="./app.js" defer></script>
+</body>
+</html>
