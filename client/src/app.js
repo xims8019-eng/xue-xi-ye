@@ -9,7 +9,7 @@
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-let data = { deadlines: [], mistakes: [], vocabMistakes: [], mockExams: [], updatedAt: null };
+let data = { deadlines: [], mistakes: [], vocabMistakes: [], mockExams: [], updatedAt: null, priorityRetest: [] };
 let quizList = [];
 let quizIdx = 0;
 let quizCorrect = 0;
@@ -106,8 +106,24 @@ function renderMistakes() {
 
 function renderVocab() {
   const el = $("vocab");
+  // 每日优先复测：词库里待复测已逾期的最优先 3 个词，置顶醒目显示；
+  // 不计入错词总数（vocabMistakes 仍是 21 个）。
+  const prio = Array.isArray(data.priorityRetest) ? data.priorityRetest : [];
+  let prioHtml = "";
+  if (prio.length) {
+    const rows = prio.map((w) => {
+      const n = daysUntil(w.dueDate);
+      const tag = n === null ? `应复测 ${esc(w.dueDate || "")}` : n < 0 ? `应复测 ${esc(w.dueDate)} · 已逾期 ${-n} 天` : `应复测 ${esc(w.dueDate)}`;
+      return `<article class="card priority-card">
+        <div class="card-top"><b>${esc(w.word)}${w.phonetic ? ` <span class="muted">${esc(w.phonetic)}</span>` : ""}</b><span class="badge overdue">${esc(tag)}</span></div>
+        <p class="meta">${esc(w.meaning || "")}${w.vocabRow ? ` · 词库第 ${esc(String(w.vocabRow))} 行` : ""}</p>
+        ${w.note ? `<p class="note">${esc(w.note)}</p>` : ""}
+      </article>`;
+    }).join("");
+    prioHtml = `<div class="priority-panel"><h3>⭐ 每日优先复测（${prio.length} 个 · 先背这 3 个）</h3>${rows}</div>`;
+  }
   if (!data.vocabMistakes.length) {
-    el.innerHTML = emptyBox("暂无错词，把错词页截图发给我");
+    el.innerHTML = prioHtml + emptyBox("暂无错词，把错词页截图发给我");
     $("quiz-start").disabled = true;
     return;
   }
@@ -117,7 +133,7 @@ function renderVocab() {
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(w);
   }
-  el.innerHTML = [...groups.entries()].map(([conf, items]) => {
+  el.innerHTML = prioHtml + [...groups.entries()].map(([conf, items]) => {
     const rows = items.map((w) => `<article class="card">
       <div class="card-top"><b>${esc(w.word)}</b><span class="badge">错了 ${w.count || 1} 次</span></div>
       <p class="meta">${esc(w.meaning || "")}</p>
@@ -204,11 +220,12 @@ async function load() {
       mistakes: Array.isArray(d.mistakes) ? d.mistakes : [],
       vocabMistakes: Array.isArray(d.vocabMistakes) ? d.vocabMistakes : [],
       mockExams: Array.isArray(d.mockExams) ? d.mockExams : [],
+      priorityRetest: Array.isArray(d.priorityRetest) ? d.priorityRetest : [],
       updatedAt: d.updatedAt || null,
     };
   } catch (e) {
     // 数据文件读不到时也只显示空状态，不编数据。
-    data = { deadlines: [], mistakes: [], vocabMistakes: [], mockExams: [], updatedAt: null };
+    data = { deadlines: [], mistakes: [], vocabMistakes: [], mockExams: [], updatedAt: null, priorityRetest: [] };
   }
   renderStats();
   renderDeadlines();

@@ -46,3 +46,7 @@ h1 { margin: 0 0 4px; font-size: 22px; }
 .howto ul { margin: 8px 0; padding-left: 20px; color: var(--text); font-size: 14px; line-height: 1.8; }
 .howto p { font-size: 14px; line-height: 1.7; margin: 8px 0; }
 footer { max-width: 960px; margin: 0 auto; padding: 0 12px 32px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+/* 每日优先复测：错词本顶部置顶板块，醒目区分，不计入错词总数。 */
+.priority-panel { border: 2px solid var(--red); border-radius: 12px; padding: 12px; margin: 8px 0 4px; background: var(--amber-bg); }
+.priority-panel h3 { margin: 0 0 4px; font-size: 15px; color: var(--red); }
+.priority-card { background: var(--card); }
