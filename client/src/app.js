@@ -107,7 +107,7 @@ function renderMistakes() {
 function renderVocab() {
   const el = $("vocab");
   // 每日优先复测：词库里待复测已逾期的最优先 3 个词，置顶醒目显示；
-  // 不计入错词总数（vocabMistakes 仍是 21 个）。
+  // 不计入错词总数（vocabMistakes 仍是 31 个）。
   const prio = Array.isArray(data.priorityRetest) ? data.priorityRetest : [];
   let prioHtml = "";
   if (prio.length) {
