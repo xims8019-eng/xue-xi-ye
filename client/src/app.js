@@ -313,6 +313,8 @@ async function startFlash() {
 // 猜出英文再点开对答案，自己判对错。只在这一轮里计个数，不记分、不保存、
 // 不传到错词本，换个范围或刷新就清零。
 let wordbookMode = "flash";
+let reverseRound = [];
+let reverseQIdx = 0;
 let reverseAnswered = 0;
 let reverseCorrect = 0;
 
@@ -321,7 +323,7 @@ function showCurrentWordbookMode() {
     $("flash").classList.add("hidden");
     $("flash-bar").classList.add("hidden");
     $("reverse").classList.remove("hidden");
-    showReverseWord();
+    startReverseRound();
   } else {
     $("reverse").classList.add("hidden");
     $("flash").classList.remove("hidden");
@@ -338,38 +340,56 @@ async function setWordbookMode(m) {
   showCurrentWordbookMode();
 }
 
-function showReverseWord() {
+function startReverseRound() {
   if (!flashDeck.length) {
     $("reverse").innerHTML = `<p>这个范围里没有词。</p>`;
     return;
   }
-  if (flashIdx >= flashDeck.length) {
-    flashDeck = shuffleDeck(flashDeck);
-    flashIdx = 0;
-  }
-  const w = flashDeck[flashIdx];
-  $("reverse").innerHTML = `<p class="muted">${reverseAnswered ? `已测 ${reverseAnswered} 个 · 答对 ${reverseCorrect} 个` : `第 ${flashIdx + 1} / ${flashDeck.length} 个`}</p>
-    <p class="flash-answer">${esc(w.pos || "")} ${esc(w.meaning || "")}</p>
-    <p class="muted">这个中文是哪个英文单词？想好了再点。</p>
-    <p><button id="reverse-reveal" type="button">显示英文</button></p>
-    <p id="reverse-answer" class="quiz-answer hidden"><span class="flash-word" style="font-size: 32px;">${esc(w.word)}</span><br>${w.phonetic ? `<span class="flash-phonetic">${esc(w.phonetic)}</span><br>` : ""}${w.example ? `<span class="muted">${esc(w.example)}</span>` : ""}</p>
-    <p class="quiz-btns hidden" id="reverse-judge">
-      <button id="reverse-right" type="button">我答对了</button>
-      <button id="reverse-wrong" type="button">我答错了</button>
-    </p>`;
-  $("reverse-reveal").addEventListener("click", () => {
-    $("reverse-answer").classList.remove("hidden");
-    $("reverse-judge").classList.remove("hidden");
-  });
-  $("reverse-right").addEventListener("click", () => nextReverse(true));
-  $("reverse-wrong").addEventListener("click", () => nextReverse(false));
+  reverseRound = shuffleDeck(flashDeck).slice(0, Math.min(10, flashDeck.length));
+  reverseQIdx = 0;
+  reverseAnswered = 0;
+  reverseCorrect = 0;
+  showReverseQuestion();
 }
 
-function nextReverse(right) {
-  reverseAnswered++;
-  if (right) reverseCorrect++;
-  flashIdx++;
-  showReverseWord();
+function showReverseQuestion() {
+  const w = reverseRound[reverseQIdx];
+  const distractors = shuffleDeck(flashDeck.filter((x) => x.word !== w.word)).slice(0, 3);
+  const options = shuffleDeck([w, ...distractors]);
+  $("reverse").innerHTML = `<p class="muted">小测验 · 第 ${reverseQIdx + 1} / ${reverseRound.length} 题 · 已答对 ${reverseCorrect} 个</p>
+    <p class="flash-answer">选出这个中文意思对应的英文单词</p>
+    <p class="flash-word" style="font-size: 30px;">${esc(w.pos || "")} ${esc(w.meaning || "")}</p>
+    <div class="reverse-opts">${options.map((o) => `<button type="button" class="quiz-option" data-word="${esc(o.word)}">${esc(o.word)}</button>`).join("")}</div>
+    <p id="reverse-feedback" class="quiz-answer hidden"></p>
+    <p class="quiz-btns hidden" id="reverse-next"><button id="reverse-next-btn" type="button">下一题</button></p>`;
+  $("reverse").querySelectorAll(".quiz-option").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const right = btn.dataset.word === w.word;
+      if (right) reverseCorrect++;
+      reverseAnswered++;
+      $("reverse").querySelectorAll(".quiz-option").forEach((b) => {
+        b.disabled = true;
+        if (b.dataset.word === w.word) b.classList.add("correct");
+        else if (b === btn) b.classList.add("wrong");
+      });
+      const fb = $("reverse-feedback");
+      fb.classList.remove("hidden");
+      fb.innerHTML = `${right ? "答对了！" : "答错了，正确答案是"} <b>${esc(w.word)}</b>${w.phonetic ? ` <span class="flash-phonetic">${esc(w.phonetic)}</span>` : ""}${w.example ? `<br><span class="muted">${esc(w.example)}</span>` : ""}`;
+      $("reverse-next").classList.remove("hidden");
+    });
+  });
+  $("reverse-next-btn").addEventListener("click", nextReverse);
+}
+
+function nextReverse() {
+  reverseQIdx++;
+  if (reverseQIdx >= reverseRound.length) {
+    $("reverse").innerHTML = `<p>小测完成：答对 ${reverseCorrect} / ${reverseAnswered} 个。</p>
+      <p><button id="reverse-again" type="button">再来一轮</button></p>`;
+    $("reverse-again").addEventListener("click", startReverseRound);
+    return;
+  }
+  showReverseQuestion();
 }
 
 function showFlashWord() {
