@@ -49,7 +49,12 @@ h1 { margin: 0 0 4px; font-size: 22px; }
 .vocab-group summary::-webkit-details-marker { display: none; }
 .vocab-group summary::before { content: "▸ "; color: var(--muted); }
 .vocab-group[open ] summary::before { content: "▾ "; }
-#vocab-cat-filters { flex-wrap: wrap; }
+/* 分类层：每类一行带箭头，默认收着，点开才看到里面的分组。 */
+.vocab-cat { margin: 14px 0 0; border: 1px solid var(--line); border-radius: 10px; padding: 4px 12px; }
+.vocab-cat summary { cursor: pointer; font-size: 16px; font-weight: 800; padding: 8px 0; list-style: none; }
+.vocab-cat summary::-webkit-details-marker { display: none; }
+.vocab-cat summary::before { content: "▸ "; color: var(--muted); }
+.vocab-cat[open ] summary::before { content: "▾ "; }
 /* 刷单词：大卡片、翻转、进度条、范围筛选。 */
 .flash-filter { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font-size: 14px; cursor: pointer; }
 .flash-filter.active { background: var(--green); color: #fff; border-color: var(--green); }
