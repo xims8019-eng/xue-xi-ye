@@ -133,7 +133,20 @@ function renderVocab() {
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(w);
   }
-  el.innerHTML = prioHtml + [...groups.entries()].map(([conf, items]) => {
+  // 分类隐藏：按分组名前半段（词根/易混/词形/拼写/谐音/象形助记/不规则动词…）
+  // 归类，顶部一排开关，点一下隐藏这一类的全部组，再点恢复。
+  const catOf = (conf) => (conf.split("：")[0] || "其他").trim() || "其他";
+  const cats = new Map();
+  for (const [conf, items] of groups) {
+    const c = catOf(conf);
+    if (!cats.has(c)) cats.set(c, 0);
+    cats.set(c, cats.get(c) + items.length);
+  }
+  const chips = [...cats.entries()].map(([c, n]) => {
+    const off = hiddenCats.has(c);
+    return `<button type="button" class="flash-filter${off ? "" : " active"}" data-cat="${esc(c)}">${esc(c)}（${n}）${off ? " · 已隐藏" : ""}</button>`;
+  }).join("");
+  el.innerHTML = prioHtml + `<div class="quiz-row" id="vocab-cat-filters">${chips}</div>` + [...groups.entries()].filter(([conf]) => !hiddenCats.has(catOf(conf))).map(([conf, items]) => {
     const rows = items.map((w) => `<article class="card">
       <div class="card-top"><b>${esc(w.word)}</b><span class="badge">错了 ${w.count || 1} 次</span></div>
       <p class="meta">${esc(w.meaning || "")}</p>
@@ -141,8 +154,18 @@ function renderVocab() {
     </article>`).join("");
     return `<details class="vocab-group"><summary>${esc(conf)}（${items.length} 个）</summary>${rows}</details>`;
   }).join("");
+  $("vocab-cat-filters").querySelectorAll("button").forEach((b) => {
+    b.addEventListener("click", () => {
+      const c = b.dataset.cat;
+      if (hiddenCats.has(c)) hiddenCats.delete(c); else hiddenCats.add(c);
+      renderVocab();
+    });
+  });
   $("quiz-start").disabled = false;
 }
+
+// 错词本分类隐藏：被隐藏的分类名存在这里，刷新页面后恢复全部显示。
+const hiddenCats = new Set();
 
 function renderMocks() {
   const el = $("mocks");

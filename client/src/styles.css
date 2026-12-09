@@ -49,6 +49,7 @@ h1 { margin: 0 0 4px; font-size: 22px; }
 .vocab-group summary::-webkit-details-marker { display: none; }
 .vocab-group summary::before { content: "▸ "; color: var(--muted); }
 .vocab-group[open ] summary::before { content: "▾ "; }
+#vocab-cat-filters { flex-wrap: wrap; }
 /* 刷单词：大卡片、翻转、进度条、范围筛选。 */
 .flash-filter { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font-size: 14px; cursor: pointer; }
 .flash-filter.active { background: var(--green); color: #fff; border-color: var(--green); }
