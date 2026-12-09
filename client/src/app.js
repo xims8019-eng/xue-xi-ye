@@ -326,6 +326,7 @@ function showFlashWord() {
           <p class="flash-hint">点一下卡片看释义，左滑换下一个</p>
         </div>
         <div class="flash-face flash-back">
+          ${w.phonetic ? `<p class="flash-phonetic">${esc(w.phonetic)}</p>` : ""}
           <p class="flash-answer">${esc(w.pos || "")} ${esc(w.meaning || "")}</p>
           ${w.example ? `<p class="flash-example">${esc(w.example)}</p>` : ""}
         </div>
