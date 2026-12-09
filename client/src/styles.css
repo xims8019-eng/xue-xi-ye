@@ -43,6 +43,12 @@ h1 { margin: 0 0 4px; font-size: 22px; }
 .quiz-answer { font-size: 16px; line-height: 1.6; }
 .quiz-btns { display: flex; gap: 8px; }
 .hidden { display: none !important; }
+/* 错词本分组默认收起，点分组标题展开/收起。 */
+.vocab-group { margin: 14px 0 0; }
+.vocab-group summary { cursor: pointer; font-size: 15px; font-weight: 700; padding: 6px 0; list-style: none; }
+.vocab-group summary::-webkit-details-marker { display: none; }
+.vocab-group summary::before { content: "▸ "; color: var(--muted); }
+.vocab-group[open ] summary::before { content: "▾ "; }
 /* 刷单词：大卡片、翻转、进度条、范围筛选。 */
 .flash-filter { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font-size: 14px; cursor: pointer; }
 .flash-filter.active { background: var(--green); color: #fff; border-color: var(--green); }

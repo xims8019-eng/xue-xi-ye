@@ -139,7 +139,7 @@ function renderVocab() {
       <p class="meta">${esc(w.meaning || "")}</p>
       ${w.note ? `<p class="note">${esc(w.note)}</p>` : ""}
     </article>`).join("");
-    return `<h3>${esc(conf)}（${items.length} 个）</h3>${rows}`;
+    return `<details class="vocab-group"><summary>${esc(conf)}（${items.length} 个）</summary>${rows}</details>`;
   }).join("");
   $("quiz-start").disabled = false;
 }
