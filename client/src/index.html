@@ -70,6 +70,13 @@
     <div id="flash-bar" class="bar hidden" aria-hidden="true"><i id="flash-bar-fill"></i></div>
     <div id="flash" class="quiz hidden" aria-live="polite"></div>
     <div id="reverse" class="quiz hidden" aria-live="polite"></div>
+    <div id="sync-panel" class="card" style="margin-top: 16px;">
+      <div class="card-top"><b>复习记录同步</b><span class="badge" id="sync-count">待同步 0 次</span></div>
+      <p class="meta">只有选择题答对才记一次复习，答错不记，翻卡片也不记。答对的词先记在这里，复制清单发给我，我写回词库（复习次数 +1，下次复测日期按公式顺延），再重新导给单词本。</p>
+      <p id="sync-list" class="meta">还没有待同步的词。</p>
+      <p class="quiz-btns"><button id="sync-copy" type="button">复制同步清单</button>
+      <button id="sync-clear" type="button">已同步，清零</button></p>
+    </div>
   </section>
 
   <section id="sec-mocks" class="section" aria-labelledby="h-mocks">

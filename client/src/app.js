@@ -365,7 +365,12 @@ function showReverseQuestion() {
   $("reverse").querySelectorAll(".quiz-option").forEach((btn) => {
     btn.addEventListener("click", () => {
       const right = btn.dataset.word === w.word;
-      if (right) reverseCorrect++;
+      if (right) {
+        reverseCorrect++;
+        pendingSync.push(w.word);
+        savePendingSync();
+        renderSyncPanel();
+      }
       reverseAnswered++;
       $("reverse").querySelectorAll(".quiz-option").forEach((b) => {
         b.disabled = true;
@@ -390,6 +395,32 @@ function nextReverse() {
     return;
   }
   showReverseQuestion();
+}
+
+// 复习记录同步：选择题答对一次，就给这个词记一次复习（词库复习次数 +1，
+// 下次复测日期按公式顺延）；答错不记，翻卡片不记。先存在浏览器里，
+// 复制清单发给 Muse 写回词库，确认同步后再清零。
+const SYNC_KEY = "xuexiye_pending_sync";
+let pendingSync = [];
+try { pendingSync = JSON.parse(localStorage.getItem(SYNC_KEY) || "[]"); } catch (e) { pendingSync = []; }
+if (!Array.isArray(pendingSync)) pendingSync = [];
+function savePendingSync() {
+  try { localStorage.setItem(SYNC_KEY, JSON.stringify(pendingSync)); } catch (e) {}
+}
+function syncGrouped() {
+  const m = new Map();
+  for (const w of pendingSync) m.set(w, (m.get(w) || 0) + 1);
+  return [...m.entries()];
+}
+function renderSyncPanel() {
+  const grouped = syncGrouped();
+  const total = pendingSync.length;
+  $("sync-count").textContent = `待同步 ${total} 次`;
+  $("sync-list").textContent = total ? grouped.map(([w, n]) => (n > 1 ? `${w}×${n}` : w)).join("、") : "还没有待同步的词。";
+}
+function syncCopyText() {
+  const grouped = syncGrouped();
+  return `单词本同步：答对 ${pendingSync.length} 次，记一次复习的词：${grouped.map(([w, n]) => (n > 1 ? `${w}×${n}` : w)).join("、")}`;
 }
 
 function showFlashWord() {
@@ -463,6 +494,29 @@ async function load() {
   $("flash-start").addEventListener("click", startFlash);
   $("mode-flash").addEventListener("click", () => setWordbookMode("flash"));
   $("mode-reverse").addEventListener("click", () => setWordbookMode("reverse"));
+  renderSyncPanel();
+  $("sync-copy").addEventListener("click", async () => {
+    const btn = $("sync-copy");
+    if (!pendingSync.length) { btn.textContent = "没有待同步的词"; setTimeout(() => { btn.textContent = "复制同步清单"; }, 1500); return; }
+    const text = syncCopyText();
+    try {
+      await navigator.clipboard.writeText(text);
+      btn.textContent = "已复制，发给我就行";
+    } catch (e) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); btn.textContent = "已复制，发给我就行"; } catch (e2) { btn.textContent = "复制失败，手动抄一下"; }
+      document.body.removeChild(ta);
+    }
+    setTimeout(() => { btn.textContent = "复制同步清单"; }, 2000);
+  });
+  $("sync-clear").addEventListener("click", () => {
+    pendingSync = [];
+    savePendingSync();
+    renderSyncPanel();
+  });
   $("flash-filter-all").addEventListener("click", () => setFlashFilter("all"));
   $("flash-filter-new").addEventListener("click", () => setFlashFilter("new"));
   $("flash-filter-familiar").addEventListener("click", () => setFlashFilter("familiar"));
