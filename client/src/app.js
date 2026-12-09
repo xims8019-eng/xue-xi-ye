@@ -364,12 +364,17 @@ function showReverseQuestion() {
   const w = reverseRound[reverseQIdx];
   // 干扰项既不能是本题词，也不能是意思完全相同的同义词（词库里有 25 组，
   // 如 send/dispatch；during/while 的意思只差省略号写法不同，也算同义），
+  // 也不能是显式同义词表里的同义词（措辞不同但意思相同，用户 2026-12-09
+  // 确认的三组：remote/far/distant、fear/afraid、reward/prize），
   // 否则用户选了对的同义词也会被判错。意思不同的不够 3 个时再用同词
   // 不同义的补齐。
   const normMeaning = (s) => (s || "").replace(/[\s，。、；：…\.·,;:\(\)（）]+/g, "");
-  let distractors = shuffleDeck(flashDeck.filter((x) => x.word !== w.word && normMeaning(x.meaning) !== normMeaning(w.meaning))).slice(0, 3);
+  const synonymGroups = [["remote", "far", "distant"], ["fear", "afraid"], ["reward", "prize"]];
+  const isSynonym = (a, b) => synonymGroups.some((g) => g.includes(a) && g.includes(b));
+  const okDistractor = (x) => x.word !== w.word && normMeaning(x.meaning) !== normMeaning(w.meaning) && !isSynonym(x.word, w.word);
+  let distractors = shuffleDeck(flashDeck.filter(okDistractor)).slice(0, 3);
   if (distractors.length < 3) {
-    const extra = shuffleDeck(flashDeck.filter((x) => x.word !== w.word && !distractors.includes(x))).slice(0, 3 - distractors.length);
+    const extra = shuffleDeck(flashDeck.filter((x) => okDistractor(x) && !distractors.includes(x))).slice(0, 3 - distractors.length);
     distractors = distractors.concat(extra);
   }
   const options = shuffleDeck([w, ...distractors]);
