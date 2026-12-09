@@ -18,6 +18,7 @@ await rm(out, { recursive: true, force: true });
 await mkdir(path.join(out, "data"), { recursive: true });
 await cp(path.join(root, "client", "src"), out, { recursive: true });
 await cp(path.join(root, "data", "learning.json"), path.join(out, "data", "learning.json"));
+await cp(path.join(root, "data", "vocab.json"), path.join(out, "data", "vocab.json"));
 
 const appHash = hashOf(await readFile(path.join(out, "app.js")));
 const cssHash = hashOf(await readFile(path.join(out, "styles.css")));

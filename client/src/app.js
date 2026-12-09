@@ -210,6 +210,79 @@ function nextQuiz(right) {
   showQuizWord();
 }
 
+// 刷单词：词库全部单词，随机洗牌后一张一张过。只显示单词 → 点一下
+// 显示音标、词性、中文意思和例句（有例句才显示）→ 下一个。不记分，
+// 不记录对错，不上传任何东西。刷完一整副（1724 个）自动重新洗牌。
+let flashDeck = [];
+let flashIdx = 0;
+let flashLoading = false;
+
+function shuffleDeck(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+async function startFlash() {
+  const btn = $("flash-start");
+  if (flashLoading) return;
+  if (!flashDeck.length) {
+    flashLoading = true;
+    btn.disabled = true;
+    btn.textContent = "正在加载词库…";
+    try {
+      const r = await fetch("./data/vocab.json", { cache: "no-store" });
+      if (!r.ok) throw new Error("data " + r.status);
+      const list = await r.json();
+      if (!Array.isArray(list) || !list.length) throw new Error("empty vocab");
+      flashDeck = shuffleDeck(list);
+      flashIdx = 0;
+    } catch (e) {
+      $("flash").classList.remove("hidden");
+      $("flash").innerHTML = `<p>词库没加载出来，刷新页面再试一次。</p>`;
+      btn.disabled = false;
+      btn.textContent = "开始刷单词";
+      flashLoading = false;
+      return;
+    }
+    flashLoading = false;
+    btn.disabled = false;
+    btn.textContent = "重新开始刷单词";
+  } else {
+    flashDeck = shuffleDeck(flashDeck);
+    flashIdx = 0;
+  }
+  $("flash").classList.remove("hidden");
+  showFlashWord();
+}
+
+function showFlashWord() {
+  if (flashIdx >= flashDeck.length) {
+    flashDeck = shuffleDeck(flashDeck);
+    flashIdx = 0;
+  }
+  const w = flashDeck[flashIdx];
+  $("flash-progress").textContent = `第 ${flashIdx + 1} / ${flashDeck.length} 个`;
+  $("flash").innerHTML = `<p class="quiz-word">${esc(w.word)}</p>
+    <p class="muted">这个词是什么意思？想好了再点。</p>
+    <p><button id="flash-reveal" type="button">显示释义</button></p>
+    <p id="flash-answer" class="quiz-answer hidden">${esc(w.phonetic || "")}${w.phonetic ? "<br>" : ""}${esc(w.pos || "")} ${esc(w.meaning || "")}${w.example ? `<br><span class="muted">${esc(w.example)}</span>` : ""}</p>
+    <p class="quiz-btns hidden" id="flash-next-row">
+      <button id="flash-next" type="button">下一个</button>
+    </p>`;
+  $("flash-reveal").addEventListener("click", () => {
+    $("flash-answer").classList.remove("hidden");
+    $("flash-next-row").classList.remove("hidden");
+  });
+  $("flash-next").addEventListener("click", () => {
+    flashIdx++;
+    showFlashWord();
+  });
+}
+
 async function load() {
   try {
     const r = await fetch("./data/learning.json", { cache: "no-store" });
@@ -233,6 +306,7 @@ async function load() {
   renderVocab();
   renderMocks();
   $("quiz-start").addEventListener("click", startQuiz);
+  $("flash-start").addEventListener("click", startFlash);
 }
 
 load();
