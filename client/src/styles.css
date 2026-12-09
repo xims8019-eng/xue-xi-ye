@@ -66,6 +66,7 @@ h1 { margin: 0 0 4px; font-size: 22px; }
 .flash-face { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 24px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
 .flash-back { transform: rotateY(180deg); }
 .flash-word { font-size: 36px; font-weight: 800; margin: 0 0 8px; }
+.flash-phonetic { color: var(--muted); font-size: 18px; margin: 0 0 8px; }
 .flash-hint { color: var(--muted); font-size: 14px; margin: 0; }
 .flash-answer { font-size: 18px; line-height: 1.7; margin: 0; }
 .flash-example { color: var(--muted); font-size: 15px; line-height: 1.6; margin: 8px 0 0; }
