@@ -440,17 +440,21 @@ function syncCopyText() {
   return `单词本同步：答对 ${pendingSync.length} 次，记一次复习的词：${grouped.map(([w, n]) => (n > 1 ? `${w}×${n}` : w)).join("、")}`;
 }
 // 从另一边复制来的清单合并到本地：认复制出来的格式（“记一次复习的词：”
-// 后面的词，×N 表示 N 次），也认直接粘贴的词（用 、或换行隔开）。
+// 后面的词，×N 表示 N 次），也认直接粘贴的词（用 、或换行隔开），还认
+// 另一边的多行格式（“- glass（2 次）”这种行）。认不出的项会跳过并计数。
 function importSyncText(text) {
   let body = text || "";
   const marker = "记一次复习的词：";
   const at = body.indexOf(marker);
   if (at >= 0) body = body.slice(at + marker.length);
+  // 多行格式先转成 ×N 写法：行首的“- ”去掉，“（N 次）”后缀改成 ×N。
+  body = body.replace(/^[-•·]\s*([A-Za-z'’-]+)[（(]\s*(\d+)\s*次[)）]/gm, "$1×$2");
   const items = body.split(/[、,\n]+/).map((s) => s.trim()).filter(Boolean);
   let added = 0;
+  let skipped = 0;
   for (const item of items) {
     const m = item.match(/^([A-Za-z'’-]+)(?:×(\d+))?$/);
-    if (!m) continue;
+    if (!m) { skipped++; continue; }
     const n = Math.min(50, Number(m[2] || 1));
     for (let i = 0; i < n; i++) pendingSync.push(m[1].toLowerCase());
     added += n;
@@ -459,7 +463,7 @@ function importSyncText(text) {
     savePendingSync();
     renderSyncPanel();
   }
-  return added;
+  return { added, skipped };
 }
 
 // 长词自动缩小字号，免得在手机上超出卡片（词库里 13 个词 ≥12 字母）。
@@ -566,14 +570,14 @@ async function load() {
   });
   $("sync-import-btn").addEventListener("click", () => {
     const btn = $("sync-import-btn");
-    const added = importSyncText($("sync-import").value);
+    const { added, skipped } = importSyncText($("sync-import").value);
     if (added > 0) {
       $("sync-import").value = "";
-      btn.textContent = `已合并 ${added} 次`;
+      btn.textContent = skipped > 0 ? `已合并 ${added} 次，跳过 ${skipped} 个没认出的` : `已合并 ${added} 次`;
     } else {
       btn.textContent = "没认出词，再看一下格式";
     }
-    setTimeout(() => { btn.textContent = "导入并合并"; }, 2000);
+    setTimeout(() => { btn.textContent = "导入并合并"; }, 2500);
   });
   $("flash-filter-all").addEventListener("click", () => setFlashFilter("all"));
   $("flash-filter-new").addEventListener("click", () => setFlashFilter("new"));
