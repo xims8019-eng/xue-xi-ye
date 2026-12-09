@@ -266,44 +266,110 @@ function setFlashFilter(f) {
   if (flashAll.length) {
     flashDeck = shuffleDeck(flashFiltered());
     flashIdx = 0;
-    if (!$("flash").classList.contains("hidden")) showFlashWord();
+    reverseAnswered = 0;
+    reverseCorrect = 0;
+    if (!$("flash").classList.contains("hidden") || !$("reverse").classList.contains("hidden")) showCurrentWordbookMode();
   }
 }
 
-async function startFlash() {
+async function ensureFlashDeck() {
+  if (flashAll.length) return true;
+  if (flashLoading) return false;
   const btn = $("flash-start");
-  if (flashLoading) return;
-  if (!flashAll.length) {
-    flashLoading = true;
-    btn.disabled = true;
-    btn.textContent = "正在加载词库…";
-    try {
-      const r = await fetch("./data/vocab.json", { cache: "no-store" });
-      if (!r.ok) throw new Error("data " + r.status);
-      const list = await r.json();
-      if (!Array.isArray(list) || !list.length) throw new Error("empty vocab");
-      flashAll = list;
-      flashCounts();
-      flashDeck = shuffleDeck(flashFiltered());
-      flashIdx = 0;
-    } catch (e) {
-      $("flash").classList.remove("hidden");
-      $("flash").innerHTML = `<p>词库没加载出来，刷新页面再试一次。</p>`;
-      btn.disabled = false;
-      btn.textContent = "开始刷单词";
-      flashLoading = false;
-      return;
-    }
-    flashLoading = false;
-    btn.disabled = false;
-    btn.textContent = "重新开始刷单词";
-  } else {
+  flashLoading = true;
+  btn.disabled = true;
+  btn.textContent = "正在加载词库…";
+  try {
+    const r = await fetch("./data/vocab.json", { cache: "no-store" });
+    if (!r.ok) throw new Error("data " + r.status);
+    const list = await r.json();
+    if (!Array.isArray(list) || !list.length) throw new Error("empty vocab");
+    flashAll = list;
+    flashCounts();
     flashDeck = shuffleDeck(flashFiltered());
     flashIdx = 0;
+  } catch (e) {
+    $("flash").classList.remove("hidden");
+    $("flash").innerHTML = `<p>词库没加载出来，刷新页面再试一次。</p>`;
+    btn.disabled = false;
+    btn.textContent = "开始刷单词";
+    flashLoading = false;
+    return false;
   }
-  $("flash").classList.remove("hidden");
-  $("flash-bar").classList.remove("hidden");
-  showFlashWord();
+  flashLoading = false;
+  btn.disabled = false;
+  btn.textContent = "重新开始刷单词";
+  return true;
+}
+
+async function startFlash() {
+  if (!(await ensureFlashDeck())) return;
+  flashDeck = shuffleDeck(flashFiltered());
+  flashIdx = 0;
+  showCurrentWordbookMode();
+}
+
+// 单词本第二种练法：看中文猜英文，按错词本小测验的样子——先给中文意思，
+// 猜出英文再点开对答案，自己判对错。只在这一轮里计个数，不记分、不保存、
+// 不传到错词本，换个范围或刷新就清零。
+let wordbookMode = "flash";
+let reverseAnswered = 0;
+let reverseCorrect = 0;
+
+function showCurrentWordbookMode() {
+  if (wordbookMode === "reverse") {
+    $("flash").classList.add("hidden");
+    $("flash-bar").classList.add("hidden");
+    $("reverse").classList.remove("hidden");
+    showReverseWord();
+  } else {
+    $("reverse").classList.add("hidden");
+    $("flash").classList.remove("hidden");
+    $("flash-bar").classList.remove("hidden");
+    showFlashWord();
+  }
+}
+
+async function setWordbookMode(m) {
+  wordbookMode = m;
+  $("mode-flash").classList.toggle("active", m === "flash");
+  $("mode-reverse").classList.toggle("active", m === "reverse");
+  if (!(await ensureFlashDeck())) return;
+  showCurrentWordbookMode();
+}
+
+function showReverseWord() {
+  if (!flashDeck.length) {
+    $("reverse").innerHTML = `<p>这个范围里没有词。</p>`;
+    return;
+  }
+  if (flashIdx >= flashDeck.length) {
+    flashDeck = shuffleDeck(flashDeck);
+    flashIdx = 0;
+  }
+  const w = flashDeck[flashIdx];
+  $("reverse").innerHTML = `<p class="muted">${reverseAnswered ? `已测 ${reverseAnswered} 个 · 答对 ${reverseCorrect} 个` : `第 ${flashIdx + 1} / ${flashDeck.length} 个`}</p>
+    <p class="flash-answer">${esc(w.pos || "")} ${esc(w.meaning || "")}</p>
+    <p class="muted">这个中文是哪个英文单词？想好了再点。</p>
+    <p><button id="reverse-reveal" type="button">显示英文</button></p>
+    <p id="reverse-answer" class="quiz-answer hidden"><span class="flash-word" style="font-size: 32px;">${esc(w.word)}</span><br>${w.phonetic ? `<span class="flash-phonetic">${esc(w.phonetic)}</span><br>` : ""}${w.example ? `<span class="muted">${esc(w.example)}</span>` : ""}</p>
+    <p class="quiz-btns hidden" id="reverse-judge">
+      <button id="reverse-right" type="button">我答对了</button>
+      <button id="reverse-wrong" type="button">我答错了</button>
+    </p>`;
+  $("reverse-reveal").addEventListener("click", () => {
+    $("reverse-answer").classList.remove("hidden");
+    $("reverse-judge").classList.remove("hidden");
+  });
+  $("reverse-right").addEventListener("click", () => nextReverse(true));
+  $("reverse-wrong").addEventListener("click", () => nextReverse(false));
+}
+
+function nextReverse(right) {
+  reverseAnswered++;
+  if (right) reverseCorrect++;
+  flashIdx++;
+  showReverseWord();
 }
 
 function showFlashWord() {
@@ -375,6 +441,8 @@ async function load() {
   renderMocks();
   $("quiz-start").addEventListener("click", startQuiz);
   $("flash-start").addEventListener("click", startFlash);
+  $("mode-flash").addEventListener("click", () => setWordbookMode("flash"));
+  $("mode-reverse").addEventListener("click", () => setWordbookMode("reverse"));
   $("flash-filter-all").addEventListener("click", () => setFlashFilter("all"));
   $("flash-filter-new").addEventListener("click", () => setFlashFilter("new"));
   $("flash-filter-familiar").addEventListener("click", () => setFlashFilter("familiar"));
