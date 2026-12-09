@@ -44,14 +44,14 @@ h1 { margin: 0 0 4px; font-size: 22px; }
 .quiz-btns { display: flex; gap: 8px; }
 .hidden { display: none !important; }
 /* 错词本分组默认收起，点分组标题展开/收起。 */
-.vocab-group { margin: 14px 0 0; }
-.vocab-group summary { cursor: pointer; font-size: 15px; font-weight: 700; padding: 6px 0; list-style: none; }
+.vocab-group { margin: 4px 0 0 12px; }
+.vocab-group summary { cursor: pointer; font-size: 14px; font-weight: 700; padding: 6px 0; list-style: none; }
 .vocab-group summary::-webkit-details-marker { display: none; }
 .vocab-group summary::before { content: "▸ "; color: var(--muted); }
 .vocab-group[open ] summary::before { content: "▾ "; }
-/* 分类层：每类一行带箭头，默认收着，点开才看到里面的分组。 */
-.vocab-cat { margin: 14px 0 0; border: 1px solid var(--line); border-radius: 10px; padding: 4px 12px; }
-.vocab-cat summary { cursor: pointer; font-size: 16px; font-weight: 800; padding: 8px 0; list-style: none; }
+/* 分类层：紧凑的一行，左对齐、词数和 › 箭头在右边，7 行一屏看完，不用往下翻。 */
+.vocab-cat { margin: 0; border-bottom: 1px solid var(--line); padding: 0; }
+.vocab-cat summary { cursor: pointer; font-size: 15px; font-weight: 700; padding: 8px 0; list-style: none; }
 .vocab-cat summary::-webkit-details-marker { display: none; }
 .vocab-cat summary::before { content: "▸ "; color: var(--muted); }
 .vocab-cat[open ] summary::before { content: "▾ "; }
