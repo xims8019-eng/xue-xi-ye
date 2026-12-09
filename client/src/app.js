@@ -127,8 +127,10 @@ function renderVocab() {
     $("quiz-start").disabled = true;
     return;
   }
+  const active = data.vocabMistakes.filter((w) => !w.mastered);
+  const mastered = data.vocabMistakes.filter((w) => w.mastered);
   const groups = new Map();
-  for (const w of data.vocabMistakes) {
+  for (const w of active) {
     const key = w.confusion || "未分类";
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(w);
@@ -143,7 +145,12 @@ function renderVocab() {
     if (!cats.has(c)) cats.set(c, []);
     cats.get(c).push([conf, items]);
   }
-  el.innerHTML = prioHtml + [...cats.entries()].map(([c, catGroups]) => {
+  const masteredHtml = mastered.length ? `<details class="vocab-cat"><summary>✅ 已掌握（${mastered.length} 个）</summary>${mastered.map((w) => `<article class="card">
+        <div class="card-top"><b>${esc(w.word)}</b><span class="badge">已掌握</span></div>
+        <p class="meta">${esc(w.meaning || "")}</p>
+        ${w.note ? `<p class="note">${esc(w.note)}</p>` : ""}
+      </article>`).join("")}</details>` : "";
+  el.innerHTML = prioHtml + `<p class="meta">待复习 ${active.length} 个 · 已掌握 ${mastered.length} 个</p>` + [...cats.entries()].map(([c, catGroups]) => {
     const total = catGroups.reduce((s, [, items]) => s + items.length, 0);
     const groupHtml = catGroups.map(([conf, items]) => {
       const rows = items.map((w) => `<article class="card">
@@ -154,7 +161,7 @@ function renderVocab() {
       return `<details class="vocab-group"><summary>${esc(conf)}（${items.length} 个）</summary>${rows}</details>`;
     }).join("");
     return `<details class="vocab-cat"><summary>${esc(c)}（${total} 个）</summary>${groupHtml}</details>`;
-  }).join("");
+  }).join("") + masteredHtml;
   $("quiz-start").disabled = false;
 }
 
@@ -186,7 +193,8 @@ function renderMocks() {
 
 // 小测：只测已有的错词，不编新词。点“显示释义”后自己判对错，本页不记分、不上传。
 function startQuiz() {
-  quizList = data.vocabMistakes.slice();
+  // 已掌握的词不再进小测，只测待复习的。
+  quizList = data.vocabMistakes.filter((w) => !w.mastered);
   if (!quizList.length) return;
   quizIdx = 0; quizCorrect = 0; quizAnswered = 0;
   $("quiz").classList.remove("hidden");
@@ -309,9 +317,9 @@ async function startFlash() {
   showCurrentWordbookMode();
 }
 
-// 单词本第二种练法：看中文猜英文，按错词本小测验的样子——先给中文意思，
-// 猜出英文再点开对答案，自己判对错。只在这一轮里计个数，不记分、不保存、
-// 不传到错词本，换个范围或刷新就清零。
+// 单词本第二种练法：看中文猜英文，按错词本小测验的样子——一轮 10 题选择题。
+// 答对的词记到本机待同步清单（复习记录同步），不传到错词本；换个范围或
+// 重新洗牌就新开一轮。
 let wordbookMode = "flash";
 let reverseRound = [];
 let reverseQIdx = 0;
@@ -354,7 +362,14 @@ function startReverseRound() {
 
 function showReverseQuestion() {
   const w = reverseRound[reverseQIdx];
-  const distractors = shuffleDeck(flashDeck.filter((x) => x.word !== w.word)).slice(0, 3);
+  // 干扰项既不能是本题词，也不能是意思完全相同的同义词（词库里有 15 组
+  // 词性+中文意思完全相同的词，如 send/dispatch），否则用户选了对的
+  // 同义词也会被判错。意思不同的不够 3 个时再用同词不同义的补齐。
+  let distractors = shuffleDeck(flashDeck.filter((x) => x.word !== w.word && x.meaning !== w.meaning)).slice(0, 3);
+  if (distractors.length < 3) {
+    const extra = shuffleDeck(flashDeck.filter((x) => x.word !== w.word && !distractors.includes(x))).slice(0, 3 - distractors.length);
+    distractors = distractors.concat(extra);
+  }
   const options = shuffleDeck([w, ...distractors]);
   $("reverse").innerHTML = `<p class="muted">小测验 · 第 ${reverseQIdx + 1} / ${reverseRound.length} 题 · 已答对 ${reverseCorrect} 个</p>
     <p class="flash-answer">选出这个中文意思对应的英文单词</p>
@@ -379,7 +394,7 @@ function showReverseQuestion() {
       });
       const fb = $("reverse-feedback");
       fb.classList.remove("hidden");
-      fb.innerHTML = `${right ? "答对了！" : "答错了，正确答案是"} <b>${esc(w.word)}</b>${w.phonetic ? ` <span class="flash-phonetic">${esc(w.phonetic)}</span>` : ""}${w.example ? `<br><span class="muted">${esc(w.example)}</span>` : ""}`;
+      fb.innerHTML = `${right ? "答对了！" : "答错了，正确答案是"} <span class="flash-word answer${wordSizeClass(w.word)}">${esc(w.word)}</span>${w.phonetic ? ` <span class="flash-phonetic">${esc(w.phonetic)}</span>` : ""}${w.example ? `<br><span class="muted">${esc(w.example)}</span>` : ""}`;
       $("reverse-next").classList.remove("hidden");
     });
   });
@@ -423,6 +438,14 @@ function syncCopyText() {
   return `单词本同步：答对 ${pendingSync.length} 次，记一次复习的词：${grouped.map(([w, n]) => (n > 1 ? `${w}×${n}` : w)).join("、")}`;
 }
 
+// 长词自动缩小字号，免得在手机上超出卡片（词库里 13 个词 ≥12 字母）。
+function wordSizeClass(word) {
+  const n = (word || "").length;
+  if (n >= 14) return " xlong";
+  if (n >= 12) return " long";
+  return "";
+}
+
 function showFlashWord() {
   if (!flashDeck.length) {
     $("flash").innerHTML = `<p>这个范围里没有词。</p>`;
@@ -438,7 +461,7 @@ function showFlashWord() {
   $("flash").innerHTML = `<div class="flash-card" id="flash-card">
       <div class="flash-inner" id="flash-inner">
         <div class="flash-face flash-front">
-          <p class="flash-word">${esc(w.word)}</p>
+          <p class="flash-word${wordSizeClass(w.word)}">${esc(w.word)}</p>
           ${w.phonetic ? `<p class="flash-phonetic">${esc(w.phonetic)}</p>` : ""}
           <p class="flash-hint">点一下卡片看释义，左滑换下一个</p>
         </div>
