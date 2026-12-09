@@ -210,12 +210,16 @@ function nextQuiz(right) {
   showQuizWord();
 }
 
-// 刷单词：词库全部单词，随机洗牌后一张一张过。只显示单词 → 点一下
-// 显示音标、词性、中文意思和例句（有例句才显示）→ 下一个。不记分，
-// 不记录对错，不上传任何东西。刷完一整副（1724 个）自动重新洗牌。
+// 刷单词：词库全部单词，随机洗牌后一张一张过。卡片点一下翻转显示
+// 音标、词性、中文意思和例句（有例句才显示），手机上左滑切下一个。
+// 不记分、不记录对错、不上传任何东西。刷完一整副自动重新洗牌。
+// 筛选只换出词范围（全部 / 只刷新词 / 只刷熟悉的），词库和错词本
+// 不联系在一起，刷单词里没有任何加进错词本的入口。
+let flashAll = [];
 let flashDeck = [];
 let flashIdx = 0;
 let flashLoading = false;
+let flashFilter = "all";
 
 function shuffleDeck(arr) {
   const a = arr.slice();
@@ -226,10 +230,36 @@ function shuffleDeck(arr) {
   return a;
 }
 
+function flashFiltered() {
+  if (flashFilter === "new") return flashAll.filter((w) => w.status === "0-新词");
+  if (flashFilter === "familiar") return flashAll.filter((w) => w.status === "2-熟悉");
+  return flashAll;
+}
+
+function flashCounts() {
+  const n = flashAll.filter((w) => w.status === "0-新词").length;
+  const f = flashAll.filter((w) => w.status === "2-熟悉").length;
+  $("flash-filter-all").textContent = `全部（${flashAll.length}）`;
+  $("flash-filter-new").textContent = `只刷新词（${n}）`;
+  $("flash-filter-familiar").textContent = `只刷熟悉的（${f}）`;
+}
+
+function setFlashFilter(f) {
+  flashFilter = f;
+  for (const [id, v] of [["flash-filter-all", "all"], ["flash-filter-new", "new"], ["flash-filter-familiar", "familiar"]]) {
+    $(id).classList.toggle("active", v === f);
+  }
+  if (flashAll.length) {
+    flashDeck = shuffleDeck(flashFiltered());
+    flashIdx = 0;
+    if (!$("flash").classList.contains("hidden")) showFlashWord();
+  }
+}
+
 async function startFlash() {
   const btn = $("flash-start");
   if (flashLoading) return;
-  if (!flashDeck.length) {
+  if (!flashAll.length) {
     flashLoading = true;
     btn.disabled = true;
     btn.textContent = "正在加载词库…";
@@ -238,7 +268,9 @@ async function startFlash() {
       if (!r.ok) throw new Error("data " + r.status);
       const list = await r.json();
       if (!Array.isArray(list) || !list.length) throw new Error("empty vocab");
-      flashDeck = shuffleDeck(list);
+      flashAll = list;
+      flashCounts();
+      flashDeck = shuffleDeck(flashFiltered());
       flashIdx = 0;
     } catch (e) {
       $("flash").classList.remove("hidden");
@@ -252,31 +284,51 @@ async function startFlash() {
     btn.disabled = false;
     btn.textContent = "重新开始刷单词";
   } else {
-    flashDeck = shuffleDeck(flashDeck);
+    flashDeck = shuffleDeck(flashFiltered());
     flashIdx = 0;
   }
   $("flash").classList.remove("hidden");
+  $("flash-bar").classList.remove("hidden");
   showFlashWord();
 }
 
 function showFlashWord() {
+  if (!flashDeck.length) {
+    $("flash").innerHTML = `<p>这个范围里没有词。</p>`;
+    return;
+  }
   if (flashIdx >= flashDeck.length) {
     flashDeck = shuffleDeck(flashDeck);
     flashIdx = 0;
   }
   const w = flashDeck[flashIdx];
-  $("flash-progress").textContent = `第 ${flashIdx + 1} / ${flashDeck.length} 个`;
-  $("flash").innerHTML = `<p class="quiz-word">${esc(w.word)}</p>
-    <p class="muted">这个词是什么意思？想好了再点。</p>
-    <p><button id="flash-reveal" type="button">显示释义</button></p>
-    <p id="flash-answer" class="quiz-answer hidden">${esc(w.phonetic || "")}${w.phonetic ? "<br>" : ""}${esc(w.pos || "")} ${esc(w.meaning || "")}${w.example ? `<br><span class="muted">${esc(w.example)}</span>` : ""}</p>
-    <p class="quiz-btns hidden" id="flash-next-row">
+  $("flash-progress").textContent = `第 ${flashIdx + 1} / ${flashDeck.length} 个，还剩 ${flashDeck.length - flashIdx - 1} 个`;
+  $("flash-bar-fill").style.width = `${Math.round(((flashIdx + 1) / flashDeck.length) * 100)}%`;
+  $("flash").innerHTML = `<div class="flash-card" id="flash-card">
+      <div class="flash-inner" id="flash-inner">
+        <div class="flash-face flash-front">
+          <p class="flash-word">${esc(w.word)}</p>
+          <p class="flash-hint">点一下卡片看释义，左滑换下一个</p>
+        </div>
+        <div class="flash-face flash-back">
+          <p class="flash-answer">${esc(w.phonetic || "")}${w.phonetic ? "<br>" : ""}${esc(w.pos || "")} ${esc(w.meaning || "")}</p>
+          ${w.example ? `<p class="flash-example">${esc(w.example)}</p>` : ""}
+        </div>
+      </div>
+    </div>
+    <p class="quiz-btns" style="margin-top: 12px;">
       <button id="flash-next" type="button">下一个</button>
     </p>`;
-  $("flash-reveal").addEventListener("click", () => {
-    $("flash-answer").classList.remove("hidden");
-    $("flash-next-row").classList.remove("hidden");
-  });
+  const inner = $("flash-inner");
+  $("flash-card").addEventListener("click", () => inner.classList.toggle("flipped"));
+  let touchX = null;
+  $("flash-card").addEventListener("touchstart", (e) => { touchX = e.changedTouches[0].clientX; }, { passive: true });
+  $("flash-card").addEventListener("touchend", (e) => {
+    if (touchX === null) return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (dx < -50) { flashIdx++; showFlashWord(); }
+  }, { passive: true });
   $("flash-next").addEventListener("click", () => {
     flashIdx++;
     showFlashWord();
@@ -307,6 +359,9 @@ async function load() {
   renderMocks();
   $("quiz-start").addEventListener("click", startQuiz);
   $("flash-start").addEventListener("click", startFlash);
+  $("flash-filter-all").addEventListener("click", () => setFlashFilter("all"));
+  $("flash-filter-new").addEventListener("click", () => setFlashFilter("new"));
+  $("flash-filter-familiar").addEventListener("click", () => setFlashFilter("familiar"));
 }
 
 load();

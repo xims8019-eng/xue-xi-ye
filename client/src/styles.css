@@ -43,6 +43,20 @@ h1 { margin: 0 0 4px; font-size: 22px; }
 .quiz-answer { font-size: 16px; line-height: 1.6; }
 .quiz-btns { display: flex; gap: 8px; }
 .hidden { display: none !important; }
+/* 刷单词：大卡片、翻转、进度条、范围筛选。 */
+.flash-filter { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font-size: 14px; cursor: pointer; }
+.flash-filter.active { background: var(--green); color: #fff; border-color: var(--green); }
+#flash-bar { margin: 8px 0; }
+#flash-bar i { background: var(--green); }
+.flash-card { perspective: 800px; cursor: pointer; }
+.flash-inner { position: relative; min-height: 220px; transition: transform 0.45s; transform-style: preserve-3d; }
+.flash-inner.flipped { transform: rotateY(180deg); }
+.flash-face { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 24px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.flash-back { transform: rotateY(180deg); }
+.flash-word { font-size: 36px; font-weight: 800; margin: 0 0 8px; }
+.flash-hint { color: var(--muted); font-size: 14px; margin: 0; }
+.flash-answer { font-size: 18px; line-height: 1.7; margin: 0; }
+.flash-example { color: var(--muted); font-size: 15px; line-height: 1.6; margin: 8px 0 0; }
 .howto ul { margin: 8px 0; padding-left: 20px; color: var(--text); font-size: 14px; line-height: 1.8; }
 .howto p { font-size: 14px; line-height: 1.7; margin: 8px 0; }
 footer { max-width: 960px; margin: 0 auto; padding: 0 12px 32px; color: var(--muted); font-size: 13px; line-height: 1.6; }
