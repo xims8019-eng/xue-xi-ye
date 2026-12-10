@@ -320,6 +320,26 @@ async function startFlash() {
 // 单词本第二种练法：看中文猜英文，按错词本小测验的样子——一轮 30 题选择题。
 // 答对的词记到本机待同步清单（复习记录同步），不传到错词本；换个范围或
 // 重新洗牌就新开一轮。
+// 同一天答对过的词，当天不再出题：答对一次记一次复习，同一天反复刷到
+// 同一个词会重复记。答对的词记到当天的名单里（只存在本机浏览器，按日期
+// 存），新开一轮先跳过这些词；答错的词不记，第二天名单自动清空。清单
+// 清零不影响这张名单——已经答对过的词当天仍不再出。
+const TODAY_KEY = "xuexiye_reverse_correct_today";
+function todayStr() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+function loadTodayCorrect() {
+  try {
+    const o = JSON.parse(localStorage.getItem(TODAY_KEY) || "null");
+    if (o && o.date === todayStr() && Array.isArray(o.words)) return new Set(o.words);
+  } catch (e) {}
+  return new Set();
+}
+function saveTodayCorrect(set) {
+  try { localStorage.setItem(TODAY_KEY, JSON.stringify({ date: todayStr(), words: [...set] })); } catch (e) {}
+}
+let todayCorrect = loadTodayCorrect();
 let wordbookMode = "flash";
 let reverseRound = [];
 let reverseQIdx = 0;
@@ -353,7 +373,14 @@ function startReverseRound() {
     $("reverse").innerHTML = `<p>这个范围里没有词。</p>`;
     return;
   }
-  reverseRound = shuffleDeck(flashDeck).slice(0, Math.min(30, flashDeck.length));
+  const fresh = flashDeck.filter((x) => !todayCorrect.has(x.word));
+  if (!fresh.length) {
+    $("reverse").innerHTML = `<p>这个范围的词今天都答对过了，明天再来。</p>
+      <p><button id="reverse-again" type="button">再来一轮</button></p>`;
+    $("reverse-again").addEventListener("click", startReverseRound);
+    return;
+  }
+  reverseRound = shuffleDeck(fresh).slice(0, Math.min(30, fresh.length));
   reverseQIdx = 0;
   reverseAnswered = 0;
   reverseCorrect = 0;
@@ -389,6 +416,8 @@ function showReverseQuestion() {
       const right = btn.dataset.word === w.word;
       if (right) {
         reverseCorrect++;
+        todayCorrect.add(w.word);
+        saveTodayCorrect(todayCorrect);
         pendingSync.push(w.word);
         savePendingSync();
         renderSyncPanel();
