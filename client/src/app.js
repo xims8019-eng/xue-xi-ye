@@ -317,7 +317,7 @@ async function startFlash() {
   showCurrentWordbookMode();
 }
 
-// 单词本第二种练法：看中文猜英文，按错词本小测验的样子——一轮 10 题选择题。
+// 单词本第二种练法：看中文猜英文，按错词本小测验的样子——一轮 30 题选择题。
 // 答对的词记到本机待同步清单（复习记录同步），不传到错词本；换个范围或
 // 重新洗牌就新开一轮。
 let wordbookMode = "flash";
@@ -353,7 +353,7 @@ function startReverseRound() {
     $("reverse").innerHTML = `<p>这个范围里没有词。</p>`;
     return;
   }
-  reverseRound = shuffleDeck(flashDeck).slice(0, Math.min(10, flashDeck.length));
+  reverseRound = shuffleDeck(flashDeck).slice(0, Math.min(30, flashDeck.length));
   reverseQIdx = 0;
   reverseAnswered = 0;
   reverseCorrect = 0;
