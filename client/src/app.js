@@ -451,10 +451,10 @@ function nextReverse() {
 // 复习记录同步：选择题答对一次，就给这个词记一次复习（词库复习次数 +1，
 // 下次复测日期按公式顺延）；答错不记，翻卡片不记。先存在浏览器里，
 // 复制清单发给 Muse 写回词库。
-// 清单不会再忘清：点“复制同步清单”就自动清空这份清单——复制过的词会
-// 留一份备份（backup），没发出去的话下次复制还会一起带上，不会丢；
-// 点“重新复制上次清单”可以把备份再发一次；同步完点“已同步，清零”，
-// 待同步和备份一起清掉。
+// 清单不会再忘清：点“复制同步清单”只复制这次新答对的词，复制成功就
+// 自动清空这份清单；复制过的词会留一份备份（backup）以备找回，但备份
+// 不再跟着下次复制一起发——想找回备份，点“重新复制上次清单”；同步完
+// 点“已同步，清零”，待同步和备份一起清掉。
 const SYNC_KEY = "xuexiye_pending_sync";
 const SYNC_BACKUP_KEY = "xuexiye_pending_sync_backup";
 let pendingSync = [];
@@ -469,7 +469,7 @@ function savePendingSync() {
 function saveSyncBackup() {
   try { localStorage.setItem(SYNC_BACKUP_KEY, JSON.stringify(syncBackup)); } catch (e) {}
 }
-// 待发清单 = 备份里还没确认同步的 + 新答对的。
+// 备份 = 到目前为止复制过的所有词（只用来找回，不跟着复制一起发）。
 function syncCombined() {
   return [...syncBackup, ...pendingSync];
 }
@@ -491,10 +491,7 @@ function renderSyncPanel() {
   $("sync-count").textContent = `待同步 ${total} 次`;
   $("sync-list").textContent = total ? grouped.map(([w, n]) => (n > 1 ? `${w}×${n}` : w)).join("、") : "还没有待同步的词。";
   $("sync-backup").textContent = syncBackup.length ? `备份里还有 ${syncBackup.length} 次没确认同步：发给我同步完点“已同步，清零”一起清掉；没发出去就点“重新复制上次清单”。` : "";
-  $("sync-recopy").disabled = !syncBackup.length && !pendingSync.length;
-}
-function syncCopyText() {
-  return syncCopyTextOf(syncCombined());
+  $("sync-recopy").disabled = !syncBackup.length;
 }
 // 从另一边复制来的清单合并到本地：认复制出来的格式（“记一次复习的词：”
 // 后面的词，×N 表示 N 次），也认直接粘贴的词（用 、或换行隔开），还认
@@ -605,9 +602,9 @@ async function load() {
   renderSyncPanel();
   $("sync-copy").addEventListener("click", async () => {
     const btn = $("sync-copy");
-    const combined = syncCombined();
-    if (!combined.length) { btn.textContent = "没有待同步的词"; setTimeout(() => { btn.textContent = "复制同步清单"; }, 1500); return; }
-    const text = syncCopyTextOf(combined);
+    // 只复制这次新答对的词；备份不跟着发，留在备份里以备找回。
+    if (!pendingSync.length) { btn.textContent = "没有待同步的词"; setTimeout(() => { btn.textContent = "复制同步清单"; }, 1500); return; }
+    const text = syncCopyTextOf(pendingSync);
     let ok = false;
     try {
       await navigator.clipboard.writeText(text);
@@ -621,9 +618,8 @@ async function load() {
       document.body.removeChild(ta);
     }
     if (ok) {
-      // 复制成功就自动清空：备份留着这份已复制的清单，新答对的词清空；
-      // 没发出去的话，下次复制还会把备份一起带上，不会丢。
-      syncBackup = combined;
+      // 复制成功就自动清空待同步；备份记下这份已复制的清单（只用来找回）。
+      syncBackup = syncCombined();
       saveSyncBackup();
       pendingSync = [];
       savePendingSync();
@@ -634,9 +630,9 @@ async function load() {
   });
   $("sync-recopy").addEventListener("click", async () => {
     const btn = $("sync-recopy");
-    const combined = syncCombined();
-    if (!combined.length) { btn.textContent = "没有可复制的清单"; setTimeout(() => { btn.textContent = "重新复制上次清单"; }, 1500); return; }
-    const text = syncCopyTextOf(combined);
+    // 只复制备份，不改变任何清单内容。
+    if (!syncBackup.length) { btn.textContent = "没有可复制的清单"; setTimeout(() => { btn.textContent = "重新复制上次清单"; }, 1500); return; }
+    const text = syncCopyTextOf(syncBackup);
     try {
       await navigator.clipboard.writeText(text);
       btn.textContent = "已复制备份";
