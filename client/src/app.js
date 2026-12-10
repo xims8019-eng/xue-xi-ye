@@ -450,28 +450,51 @@ function nextReverse() {
 
 // 复习记录同步：选择题答对一次，就给这个词记一次复习（词库复习次数 +1，
 // 下次复测日期按公式顺延）；答错不记，翻卡片不记。先存在浏览器里，
-// 复制清单发给 Muse 写回词库，确认同步后再清零。
+// 复制清单发给 Muse 写回词库。
+// 清单不会再忘清：点“复制同步清单”就自动清空这份清单——复制过的词会
+// 留一份备份（backup），没发出去的话下次复制还会一起带上，不会丢；
+// 点“重新复制上次清单”可以把备份再发一次；同步完点“已同步，清零”，
+// 待同步和备份一起清掉。
 const SYNC_KEY = "xuexiye_pending_sync";
+const SYNC_BACKUP_KEY = "xuexiye_pending_sync_backup";
 let pendingSync = [];
 try { pendingSync = JSON.parse(localStorage.getItem(SYNC_KEY) || "[]"); } catch (e) { pendingSync = []; }
 if (!Array.isArray(pendingSync)) pendingSync = [];
+let syncBackup = [];
+try { syncBackup = JSON.parse(localStorage.getItem(SYNC_BACKUP_KEY) || "[]"); } catch (e) { syncBackup = []; }
+if (!Array.isArray(syncBackup)) syncBackup = [];
 function savePendingSync() {
   try { localStorage.setItem(SYNC_KEY, JSON.stringify(pendingSync)); } catch (e) {}
 }
-function syncGrouped() {
+function saveSyncBackup() {
+  try { localStorage.setItem(SYNC_BACKUP_KEY, JSON.stringify(syncBackup)); } catch (e) {}
+}
+// 待发清单 = 备份里还没确认同步的 + 新答对的。
+function syncCombined() {
+  return [...syncBackup, ...pendingSync];
+}
+function syncGroupedOf(list) {
   const m = new Map();
-  for (const w of pendingSync) m.set(w, (m.get(w) || 0) + 1);
+  for (const w of list) m.set(w, (m.get(w) || 0) + 1);
   return [...m.entries()];
+}
+function syncCopyTextOf(list) {
+  const grouped = syncGroupedOf(list);
+  return `单词本同步：答对 ${list.length} 次，记一次复习的词：${grouped.map(([w, n]) => (n > 1 ? `${w}×${n}` : w)).join("、")}`;
+}
+function syncGrouped() {
+  return syncGroupedOf(pendingSync);
 }
 function renderSyncPanel() {
   const grouped = syncGrouped();
   const total = pendingSync.length;
   $("sync-count").textContent = `待同步 ${total} 次`;
   $("sync-list").textContent = total ? grouped.map(([w, n]) => (n > 1 ? `${w}×${n}` : w)).join("、") : "还没有待同步的词。";
+  $("sync-backup").textContent = syncBackup.length ? `备份里还有 ${syncBackup.length} 次没确认同步：发给我同步完点“已同步，清零”一起清掉；没发出去就点“重新复制上次清单”。` : "";
+  $("sync-recopy").disabled = !syncBackup.length && !pendingSync.length;
 }
 function syncCopyText() {
-  const grouped = syncGrouped();
-  return `单词本同步：答对 ${pendingSync.length} 次，记一次复习的词：${grouped.map(([w, n]) => (n > 1 ? `${w}×${n}` : w)).join("、")}`;
+  return syncCopyTextOf(syncCombined());
 }
 // 从另一边复制来的清单合并到本地：认复制出来的格式（“记一次复习的词：”
 // 后面的词，×N 表示 N 次），也认直接粘贴的词（用 、或换行隔开），还认
@@ -582,24 +605,56 @@ async function load() {
   renderSyncPanel();
   $("sync-copy").addEventListener("click", async () => {
     const btn = $("sync-copy");
-    if (!pendingSync.length) { btn.textContent = "没有待同步的词"; setTimeout(() => { btn.textContent = "复制同步清单"; }, 1500); return; }
-    const text = syncCopyText();
+    const combined = syncCombined();
+    if (!combined.length) { btn.textContent = "没有待同步的词"; setTimeout(() => { btn.textContent = "复制同步清单"; }, 1500); return; }
+    const text = syncCopyTextOf(combined);
+    let ok = false;
     try {
       await navigator.clipboard.writeText(text);
-      btn.textContent = "已复制，发给我就行";
+      ok = true;
     } catch (e) {
       const ta = document.createElement("textarea");
       ta.value = text;
       document.body.appendChild(ta);
       ta.select();
-      try { document.execCommand("copy"); btn.textContent = "已复制，发给我就行"; } catch (e2) { btn.textContent = "复制失败，手动抄一下"; }
+      try { document.execCommand("copy"); ok = true; } catch (e2) { btn.textContent = "复制失败，手动抄一下"; }
       document.body.removeChild(ta);
+    }
+    if (ok) {
+      // 复制成功就自动清空：备份留着这份已复制的清单，新答对的词清空；
+      // 没发出去的话，下次复制还会把备份一起带上，不会丢。
+      syncBackup = combined;
+      saveSyncBackup();
+      pendingSync = [];
+      savePendingSync();
+      renderSyncPanel();
+      btn.textContent = "已复制，清单已清空";
     }
     setTimeout(() => { btn.textContent = "复制同步清单"; }, 2000);
   });
+  $("sync-recopy").addEventListener("click", async () => {
+    const btn = $("sync-recopy");
+    const combined = syncCombined();
+    if (!combined.length) { btn.textContent = "没有可复制的清单"; setTimeout(() => { btn.textContent = "重新复制上次清单"; }, 1500); return; }
+    const text = syncCopyTextOf(combined);
+    try {
+      await navigator.clipboard.writeText(text);
+      btn.textContent = "已复制备份";
+    } catch (e) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); btn.textContent = "已复制备份"; } catch (e2) { btn.textContent = "复制失败，手动抄一下"; }
+      document.body.removeChild(ta);
+    }
+    setTimeout(() => { btn.textContent = "重新复制上次清单"; }, 2000);
+  });
   $("sync-clear").addEventListener("click", () => {
     pendingSync = [];
+    syncBackup = [];
     savePendingSync();
+    saveSyncBackup();
     renderSyncPanel();
   });
   $("sync-import-btn").addEventListener("click", () => {
