@@ -14070,5 +14070,317 @@
     "meaning": "感激的",
     "example": "Tom is grateful to the detective.",
     "status": "0-新词"
+  },
+  {
+    "word": "street",
+    "phonetic": "/striːt/",
+    "pos": "n./adj.",
+    "meaning": "大街；街头的",
+    "example": "A long street runs through the village.",
+    "status": "0-新词"
+  },
+  {
+    "word": "villager",
+    "phonetic": "/ˈvɪlɪdʒər/",
+    "pos": "n.",
+    "meaning": "村民",
+    "example": "Every villager knows each other.",
+    "status": "0-新词"
+  },
+  {
+    "word": "yard",
+    "phonetic": "/jɑːrd/",
+    "pos": "n.",
+    "meaning": "院子；庭院",
+    "example": "In the morning, people are busy in the yard.",
+    "status": "0-新词"
+  },
+  {
+    "word": "spot",
+    "phonetic": "/spɑːt/",
+    "pos": "v./n.",
+    "meaning": "看见；地点",
+    "example": "\"I spot a helicopter!\" someone shouts.",
+    "status": "0-新词"
+  },
+  {
+    "word": "busy",
+    "phonetic": "/ˈbɪzi/",
+    "pos": "adj.",
+    "meaning": "忙碌的",
+    "example": "In the morning, people are busy in the yard.",
+    "status": "0-新词"
+  },
+  {
+    "word": "softly",
+    "phonetic": "/ˈsɔːftli/",
+    "pos": "adv.",
+    "meaning": "轻声的",
+    "example": "An old man speaks softly to the children.",
+    "status": "0-新词"
+  },
+  {
+    "word": "low",
+    "phonetic": "/loʊ/",
+    "pos": "adj.",
+    "meaning": "低的；矮的；少的",
+    "example": "The host stands near a low table.",
+    "status": "0-新词"
+  },
+  {
+    "word": "money",
+    "phonetic": "/ˈmʌni/",
+    "pos": "n.",
+    "meaning": "金钱",
+    "example": "A kind donor gives money for a new school.",
+    "status": "0-新词"
+  },
+  {
+    "word": "ocean",
+    "phonetic": "/ˈoʊʃn/",
+    "pos": "n.",
+    "meaning": "海洋；大海",
+    "example": "A small village sits near the ocean.",
+    "status": "0-新词"
+  },
+  {
+    "word": "size",
+    "phonetic": "/saɪz/",
+    "pos": "n.",
+    "meaning": "大小；尺寸",
+    "example": "The helper and I sort the bowls by size.",
+    "status": "0-新词"
+  },
+  {
+    "word": "regular",
+    "phonetic": "/ˈreɡjələr/",
+    "pos": "adj.",
+    "meaning": "正常的",
+    "example": "We want a regular class tomorrow.",
+    "status": "0-新词"
+  },
+  {
+    "word": "number",
+    "phonetic": "/ˈnʌmbər/",
+    "pos": "n.",
+    "meaning": "数字",
+    "example": "A boy writes a number on a postcard.",
+    "status": "0-新词"
+  },
+  {
+    "word": "nor",
+    "phonetic": "/nɔːr/",
+    "pos": "conj.",
+    "meaning": "也不",
+    "example": "Neither rain nor wind can stop their smiles.",
+    "status": "0-新词"
+  },
+  {
+    "word": "politely",
+    "phonetic": "/pəˈlaɪtli/",
+    "pos": "adv.",
+    "meaning": "礼貌地",
+    "example": "He smiles politely at everyone.",
+    "status": "0-新词"
+  },
+  {
+    "word": "donor",
+    "phonetic": "/ˈdoʊnər/",
+    "pos": "n.",
+    "meaning": "捐赠者",
+    "example": "A kind donor gives money for a new school.",
+    "status": "0-新词"
+  },
+  {
+    "word": "upset",
+    "phonetic": "/ʌpˈset/",
+    "pos": "adj.",
+    "meaning": "苦恼的",
+    "example": "No one feels upset.",
+    "status": "0-新词"
+  },
+  {
+    "word": "return",
+    "phonetic": "/rɪˈtɜːrn/",
+    "pos": "v./n.",
+    "meaning": "返回；回报",
+    "example": "The children return home.",
+    "status": "0-新词"
+  },
+  {
+    "word": "harmful",
+    "phonetic": "/ˈhɑːrmfl/",
+    "pos": "adj.",
+    "meaning": "有害的",
+    "example": "The music is not harmful to anyone.",
+    "status": "0-新词"
+  },
+  {
+    "word": "election",
+    "phonetic": "/ɪˈlekʃn/",
+    "pos": "n.",
+    "meaning": "选举",
+    "example": "The village holds an election.",
+    "status": "0-新词"
+  },
+  {
+    "word": "fall",
+    "phonetic": "/fɔːl/",
+    "pos": "v.",
+    "meaning": "坠落；发生",
+    "example": "In the evening, leaves fall from the trees.",
+    "status": "0-新词"
+  },
+  {
+    "word": "host",
+    "phonetic": "/hoʊst/",
+    "pos": "v./n.",
+    "meaning": "主持；主人",
+    "example": "The host stands near a low table.",
+    "status": "0-新词"
+  },
+  {
+    "word": "soup",
+    "phonetic": "/suːp/",
+    "pos": "n.",
+    "meaning": "汤",
+    "example": "At noon, people eat soup together.",
+    "status": "0-新词"
+  },
+  {
+    "word": "inspect",
+    "phonetic": "/ɪnˈspekt/",
+    "pos": "v.",
+    "meaning": "检查",
+    "example": "After lunch, we inspect the school.",
+    "status": "0-新词"
+  },
+  {
+    "word": "encourage",
+    "phonetic": "/ɪnˈkʌrɪdʒ/",
+    "pos": "v.",
+    "meaning": "鼓励",
+    "example": "We encourage each other every day.",
+    "status": "0-新词"
+  },
+  {
+    "word": "tidy",
+    "phonetic": "/ˈtaɪdi/",
+    "pos": "adj./v.",
+    "meaning": "整洁的；收拾",
+    "example": "The rooms are tidy and clean.",
+    "status": "0-新词"
+  },
+  {
+    "word": "drum",
+    "phonetic": "/drʌm/",
+    "pos": "n.",
+    "meaning": "鼓",
+    "example": "A musician comes with a drum.",
+    "status": "0-新词"
+  },
+  {
+    "word": "geography",
+    "phonetic": "/dʒiˈɑːɡrəfi/",
+    "pos": "n.",
+    "meaning": "地理（学）",
+    "example": "A geography map hangs on the wall.",
+    "status": "0-新词"
+  },
+  {
+    "word": "around",
+    "phonetic": "/əˈraʊnd/",
+    "pos": "prep.",
+    "meaning": "在各处",
+    "example": "People run around to see it.",
+    "status": "0-新词"
+  },
+  {
+    "word": "ceremony",
+    "phonetic": "/ˈserəmoʊni/",
+    "pos": "n.",
+    "meaning": "仪式",
+    "example": "He plays music for the ceremony.",
+    "status": "0-新词"
+  },
+  {
+    "word": "plastic",
+    "phonetic": "/ˈplæstɪk/",
+    "pos": "n.",
+    "meaning": "塑料",
+    "example": "Plastic chairs stand in a line.",
+    "status": "0-新词"
+  },
+  {
+    "word": "stomach",
+    "phonetic": "/ˈstʌmək/",
+    "pos": "n.",
+    "meaning": "胃",
+    "example": "My stomach is full.",
+    "status": "0-新词"
+  },
+  {
+    "word": "want",
+    "phonetic": "/wɑːnt/",
+    "pos": "v.",
+    "meaning": "想要；需要",
+    "example": "We want a regular class tomorrow.",
+    "status": "0-新词"
+  },
+  {
+    "word": "helper",
+    "phonetic": "/ˈhelpər/",
+    "pos": "n.",
+    "meaning": "帮手；助手",
+    "example": "The helper and I sort the bowls by size.",
+    "status": "0-新词"
+  },
+  {
+    "word": "sort",
+    "phonetic": "/sɔːrt/",
+    "pos": "v./n.",
+    "meaning": "挑出；种类",
+    "example": "The helper and I sort the bowls by size.",
+    "status": "0-新词"
+  },
+  {
+    "word": "postcard",
+    "phonetic": "/ˈpoʊstkɑːrd/",
+    "pos": "n.",
+    "meaning": "明信片",
+    "example": "A boy writes a number on a postcard.",
+    "status": "0-新词"
+  },
+  {
+    "word": "musician",
+    "phonetic": "/mjuˈzɪʃn/",
+    "pos": "n.",
+    "meaning": "音乐家",
+    "example": "A musician comes with a drum.",
+    "status": "0-新词"
+  },
+  {
+    "word": "dirty",
+    "phonetic": "/ˈdɜːrti/",
+    "pos": "adj.",
+    "meaning": "肮脏的",
+    "example": "Their hands are dirty but happy.",
+    "status": "0-新词"
+  },
+  {
+    "word": "helicopter",
+    "phonetic": "/ˈhelɪkɑːptər/",
+    "pos": "n.",
+    "meaning": "直升机",
+    "example": "The helicopter flies over the village.",
+    "status": "0-新词"
+  },
+  {
+    "word": "someone",
+    "phonetic": "/ˈsʌmwʌn/",
+    "pos": "pron.",
+    "meaning": "某人",
+    "example": "\"I spot a helicopter!\" someone shouts.",
+    "status": "0-新词"
   }
 ]
