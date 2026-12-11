@@ -463,8 +463,9 @@ function nextReverse() {
 // 写回词库，用户自己过目，不自动写。
 // 清单不会再忘清：点“复制同步清单”只复制这次新答对的词，复制成功就
 // 自动清空这份清单；复制过的词会留一份备份（backup）以备找回，但备份
-// 不再跟着下次复制一起发——想找回备份，点“重新复制上次清单”；同步完
-// 点“已同步，清零”，待同步和备份一起清掉。
+// 不再跟着下次复制一起发，界面上也不再设重新复制/导入入口（2026-12-11
+// 用户嫌多余）——清单丢了找 Muse 从共享备份里找回，旧清单直接发给
+// Muse；同步完点“已同步，清零”，待同步和备份一起清掉。
 // 名单两边共用一份：今天答对过的词、待同步、备份都存在共享接口后面
 // （见下面共享同步），侧边栏和独立网站、电脑和手机读写同一份；本机
 // localStorage 是镜像，接口连不上时退回本机名单，练词不受影响。
@@ -523,8 +524,7 @@ function renderSyncPanel() {
   const total = displayPending().length;
   $("sync-count").textContent = `待同步 ${total} 次`;
   $("sync-list").textContent = total ? grouped.map(([w, n]) => (n > 1 ? `${w}×${n}` : w)).join("、") : "还没有待同步的词。";
-  $("sync-backup").textContent = syncBackup.length ? `备份里还有 ${syncBackup.length} 次没确认同步：发给我同步完点“已同步，清零”一起清掉；没发出去就点“重新复制上次清单”。` : "";
-  $("sync-recopy").disabled = !syncBackup.length;
+  $("sync-backup").textContent = syncBackup.length ? `已复制的清单还有 ${syncBackup.length} 次没确认同步：发给 Muse 同步完点“已同步，清零”；没发出去跟 Muse 说一声，能从备份找回。` : "";
 }
 // 共享同步：接口挂在新闻页项目上（复用它的 Turso 数据库），两版学习页
 // 读写同一份名单。请求带个简单口令挡盲扫。接口连不上（离线/挂了）就
@@ -616,30 +616,6 @@ async function copyTextToClipboard(text) {
     return ok;
   }
 }
-// 把粘贴的清单解析成词表（重复出现表示多次）：认复制出来的格式
-// （“记一次复习的词：”后面的词，×N 表示 N 次），也认直接粘贴的词
-// （用 、或换行隔开），还认另一边的多行格式（“- glass（2 次）”这种行）。
-// 认不出的项跳过并计数。共享后两边已共用一份，导入主要用来把旧清单
-// 或别处复制的清单粘进来兜底。
-function parseImportText(text) {
-  let body = text || "";
-  const marker = "记一次复习的词：";
-  const at = body.indexOf(marker);
-  if (at >= 0) body = body.slice(at + marker.length);
-  // 多行格式先转成 ×N 写法：行首的“- ”去掉，“（N 次）”后缀改成 ×N。
-  body = body.replace(/^[-•·]\s*([A-Za-z'’-]+)[（(]\s*(\d+)\s*次[)）]/gm, "$1×$2");
-  const items = body.split(/[、,\n]+/).map((s) => s.trim()).filter(Boolean);
-  const words = [];
-  let skipped = 0;
-  for (const item of items) {
-    const m = item.match(/^([A-Za-z'’-]+)(?:×(\d+))?$/);
-    if (!m) { skipped++; continue; }
-    const n = Math.min(50, Number(m[2] || 1));
-    for (let i = 0; i < n; i++) words.push(m[1].toLowerCase());
-  }
-  return { words, added: words.length, skipped };
-}
-
 // 长词自动缩小字号，免得在手机上超出卡片（词库里 13 个词 ≥12 字母）。
 function wordSizeClass(word) {
   const n = (word || "").length;
@@ -755,18 +731,9 @@ async function load() {
     }
     if (!copied.length) { btn.textContent = "没有待同步的词"; setTimeout(() => { btn.textContent = "复制同步清单"; }, 1500); return; }
     const ok = await copyTextToClipboard(syncCopyTextOf(copied));
-    // 词已经进备份了，剪贴板没写上也能点“重新复制上次清单”找回。
-    btn.textContent = ok ? "已复制，清单已清空" : "复制失败，点重新复制上次清单";
+    // 词已经进备份了，剪贴板没写上也能让 Muse 从备份里找回。
+    btn.textContent = ok ? "已复制，清单已清空" : "复制失败，跟 Muse 说一声找回";
     setTimeout(() => { btn.textContent = "复制同步清单"; }, 2000);
-  });
-  $("sync-recopy").addEventListener("click", async () => {
-    const btn = $("sync-recopy");
-    // 先拉一次共享名单，备份以最新为准；只复制备份，不改变任何清单。
-    await refreshSharedSync();
-    if (!syncBackup.length) { btn.textContent = "没有可复制的清单"; setTimeout(() => { btn.textContent = "重新复制上次清单"; }, 1500); return; }
-    const ok = await copyTextToClipboard(syncCopyTextOf(syncBackup));
-    btn.textContent = ok ? "已复制备份" : "复制失败，手动抄一下";
-    setTimeout(() => { btn.textContent = "重新复制上次清单"; }, 2000);
   });
   $("sync-clear").addEventListener("click", async () => {
     pendingSync = [];
@@ -777,25 +744,6 @@ async function load() {
     saveOutbox();
     renderSyncPanel();
     try { await syncCall("clear"); } catch (e) { /* 接口连不上时只清了本机 */ }
-  });
-  $("sync-import-btn").addEventListener("click", async () => {
-    const btn = $("sync-import-btn");
-    const { words, added, skipped } = parseImportText($("sync-import").value);
-    if (added > 0) {
-      try {
-        await syncCall("import", { words });
-      } catch (e) {
-        // 接口连不上：先记进发件箱（日期标旧，补送时走 import），联网后自动并入。
-        for (const w of words) syncOutbox.push({ w, d: "1970-01-01" });
-        saveOutbox();
-        renderSyncPanel();
-      }
-      $("sync-import").value = "";
-      btn.textContent = skipped > 0 ? `已合并 ${added} 次，跳过 ${skipped} 个没认出的` : `已合并 ${added} 次`;
-    } else {
-      btn.textContent = "没认出词，再看一下格式";
-    }
-    setTimeout(() => { btn.textContent = "导入并合并"; }, 2500);
   });
   $("flash-filter-all").addEventListener("click", () => setFlashFilter("all"));
   $("flash-filter-new").addEventListener("click", () => setFlashFilter("new"));
