@@ -1,5 +1,6 @@
-// 学习页前端：只读仓库里 data/learning.json 的快照，不调任何 API，
-// 不抓任何外部数据，不登录、不付款。
+// 学习页前端：数据读仓库里 data/learning.json 与 data/vocab.json 快照；
+// 单词本同步名单读写共享接口（见下面共享同步），点读发音调有道云端
+// 美音（失败退回设备朗读）。不登录、不付款。
 // 数据结构（见仓库 README）：
 //   deadlines: [{title, subject, dueDate: "YYYY-MM-DD", status: "todo"|"done", note}]
 //   mistakes:  [{title, subject, topic, count, lastWrongDate, note}]
@@ -268,6 +269,7 @@ function flashCounts() {
 
 function setFlashFilter(f) {
   flashFilter = f;
+  clearReverseResume(); // 换范围就新开一轮，不恢复旧进度
   for (const [id, v] of [["flash-filter-all", "all"], ["flash-filter-new", "new"], ["flash-filter-familiar", "familiar"]]) {
     $(id).classList.toggle("active", v === f);
   }
@@ -312,6 +314,7 @@ async function ensureFlashDeck() {
 
 async function startFlash() {
   if (!(await ensureFlashDeck())) return;
+  clearReverseResume(); // 重新开始：小测进度也一并清掉
   flashDeck = shuffleDeck(flashFiltered());
   flashIdx = 0;
   showCurrentWordbookMode();
@@ -371,22 +374,75 @@ async function setWordbookMode(m) {
   showCurrentWordbookMode();
 }
 
-function startReverseRound() {
+// 断点续刷：一轮没做完关掉页面，当天再进来接着做。进度存本机
+// （题目顺序、下一题下标、已答/答对数、范围）；跨天不恢复，换范围
+// 或点“再来一轮”/“重新开始”也不恢复。恢复时把后来已在别处答对的
+// 词从剩余题目里去掉，免得同一天重复记。
+const REVERSE_RESUME_KEY = "xuexiye_reverse_resume";
+function saveReverseResume(nextIdx) {
+  try {
+    localStorage.setItem(REVERSE_RESUME_KEY, JSON.stringify({
+      date: todayStr(),
+      filter: flashFilter,
+      words: reverseRound.map((x) => x.word),
+      idx: nextIdx,
+      answered: reverseAnswered,
+      correct: reverseCorrect,
+    }));
+  } catch (e) {}
+}
+function clearReverseResume() {
+  try { localStorage.removeItem(REVERSE_RESUME_KEY); } catch (e) {}
+}
+function loadReverseResume() {
+  try {
+    const o = JSON.parse(localStorage.getItem(REVERSE_RESUME_KEY) || "null");
+    if (!o || o.date !== todayStr() || o.filter !== flashFilter) return null;
+    if (!Array.isArray(o.words) || !o.words.length) return null;
+    if (typeof o.idx !== "number" || o.idx < 0 || o.idx >= o.words.length) return null;
+    const byWord = new Map(flashAll.map((x) => [x.word, x]));
+    const round = o.words.map((w) => byWord.get(w));
+    if (round.some((x) => !x)) return null;
+    const remaining = round.slice(o.idx).filter((x) => !todayCorrect.has(x.word));
+    if (!remaining.length) return null;
+    return {
+      round: round.slice(0, o.idx).concat(remaining),
+      idx: o.idx,
+      answered: o.answered || 0,
+      correct: o.correct || 0,
+    };
+  } catch (e) { return null; }
+}
+
+function startReverseRound(fresh) {
   if (!flashDeck.length) {
     $("reverse").innerHTML = `<p>这个范围里没有词。</p>`;
     return;
   }
-  const fresh = flashDeck.filter((x) => !todayCorrect.has(x.word));
-  if (!fresh.length) {
+  if (!fresh) {
+    const resume = loadReverseResume();
+    if (resume) {
+      reverseRound = resume.round;
+      reverseQIdx = resume.idx;
+      reverseAnswered = resume.answered;
+      reverseCorrect = resume.correct;
+      showReverseQuestion();
+      return;
+    }
+  }
+  const pool = flashDeck.filter((x) => !todayCorrect.has(x.word));
+  if (!pool.length) {
+    clearReverseResume();
     $("reverse").innerHTML = `<p>这个范围的词今天都答对过了，明天再来。</p>
       <p><button id="reverse-again" type="button">再来一轮</button></p>`;
-    $("reverse-again").addEventListener("click", startReverseRound);
+    $("reverse-again").addEventListener("click", () => startReverseRound(true));
     return;
   }
-  reverseRound = shuffleDeck(fresh).slice(0, Math.min(30, fresh.length));
+  reverseRound = shuffleDeck(pool).slice(0, Math.min(30, pool.length));
   reverseQIdx = 0;
   reverseAnswered = 0;
   reverseCorrect = 0;
+  saveReverseResume(0);
   showReverseQuestion();
 }
 
@@ -433,6 +489,7 @@ function showReverseQuestion() {
           .catch(() => { /* 留在发件箱，下次联网自动补送 */ });
       }
       reverseAnswered++;
+      saveReverseResume(reverseQIdx + 1);
       $("reverse").querySelectorAll(".quiz-option").forEach((b) => {
         b.disabled = true;
         if (b.dataset.word === w.word) b.classList.add("correct");
@@ -440,7 +497,8 @@ function showReverseQuestion() {
       });
       const fb = $("reverse-feedback");
       fb.classList.remove("hidden");
-      fb.innerHTML = `${right ? "答对了！" : "答错了，正确答案是"} <span class="flash-word answer${wordSizeClass(w.word)}">${esc(w.word)}</span>${w.phonetic ? ` <span class="flash-phonetic">${esc(w.phonetic)}</span>` : ""}${w.example ? `<br><span class="muted">${esc(w.example)}</span>` : ""}`;
+      fb.innerHTML = `${right ? "答对了！" : "答错了，正确答案是"} <span class="flash-word answer${wordSizeClass(w.word)}">${esc(w.word)}</span><button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button>${w.phonetic ? ` <span class="flash-phonetic">${esc(w.phonetic)}</span>` : ""}${w.example ? `<br><span class="muted">${boldExample(w.example, w.word)}</span>` : ""}`;
+      bindSpeakButtons(fb);
       $("reverse-next").classList.remove("hidden");
     });
   });
@@ -450,9 +508,10 @@ function showReverseQuestion() {
 function nextReverse() {
   reverseQIdx++;
   if (reverseQIdx >= reverseRound.length) {
+    clearReverseResume();
     $("reverse").innerHTML = `<p>小测完成：答对 ${reverseCorrect} / ${reverseAnswered} 个。</p>
       <p><button id="reverse-again" type="button">再来一轮</button></p>`;
-    $("reverse-again").addEventListener("click", startReverseRound);
+    $("reverse-again").addEventListener("click", () => startReverseRound(true));
     return;
   }
   showReverseQuestion();
@@ -616,6 +675,47 @@ async function copyTextToClipboard(text) {
     return ok;
   }
 }
+// 点读发音：优先有道云端美音真人发音（词库指南里写的点读机制），
+// 接口不通时退回设备自带英文朗读，保证总有声音。
+let pronAudio = null;
+function speakWord(word) {
+  if (!word) return;
+  let fellBack = false;
+  const fallback = () => { if (!fellBack) { fellBack = true; ttsWord(word); } };
+  try {
+    if (pronAudio) pronAudio.pause();
+    pronAudio = new Audio("https://dict.youdao.com/dictvoice?audio=" + encodeURIComponent(word) + "&type=2");
+    pronAudio.onerror = fallback;
+    const p = pronAudio.play();
+    if (p && p.catch) p.catch(fallback);
+  } catch (e) { fallback(); }
+}
+function ttsWord(word) {
+  try {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(word);
+    u.lang = "en-US";
+    speechSynthesis.speak(u);
+  } catch (e) {}
+}
+function bindSpeakButtons(root) {
+  root.querySelectorAll(".speak-btn").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation(); // 点喇叭只发音，不翻卡
+      speakWord(btn.dataset.speak);
+    });
+  });
+}
+// 例句里把目标词加粗（含常见词形变化 s/es/ed/ing/ly/er/est；
+// 不规则变化如 go→went 认不出，就不加粗）。
+function boldExample(example, word) {
+  const text = esc(example || "");
+  if (!word) return text;
+  const w = esc(word).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const re = new RegExp(`\\b(${w}(?:s|es|ed|d|ing|ly|er|est)?)\\b`, "gi");
+  return text.replace(re, "<b>$1</b>");
+}
+
 // 长词自动缩小字号，免得在手机上超出卡片（词库里 13 个词 ≥12 字母）。
 function wordSizeClass(word) {
   const n = (word || "").length;
@@ -639,20 +739,21 @@ function showFlashWord() {
   $("flash").innerHTML = `<div class="flash-card" id="flash-card">
       <div class="flash-inner" id="flash-inner">
         <div class="flash-face flash-front">
-          <p class="flash-word${wordSizeClass(w.word)}">${esc(w.word)}</p>
+          <p class="flash-word${wordSizeClass(w.word)}">${esc(w.word)}<button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button></p>
           ${w.phonetic ? `<p class="flash-phonetic">${esc(w.phonetic)}</p>` : ""}
-          <p class="flash-hint">点一下卡片看释义，左滑换下一个</p>
+          <p class="flash-hint">点卡片看释义，左滑换下一个，点 🔊 听发音</p>
         </div>
         <div class="flash-face flash-back">
-          ${w.phonetic ? `<p class="flash-phonetic">${esc(w.phonetic)}</p>` : ""}
+          ${w.phonetic ? `<p class="flash-phonetic">${esc(w.phonetic)}<button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button></p>` : ""}
           <p class="flash-answer">${esc(w.pos || "")} ${esc(w.meaning || "")}</p>
-          ${w.example ? `<p class="flash-example">${esc(w.example)}</p>` : ""}
+          ${w.example ? `<p class="flash-example">${boldExample(w.example, w.word)}</p>` : ""}
         </div>
       </div>
     </div>
     <p class="quiz-btns" style="margin-top: 12px;">
       <button id="flash-next" type="button">下一个</button>
     </p>`;
+  bindSpeakButtons($("flash"));
   const inner = $("flash-inner");
   $("flash-card").addEventListener("click", () => inner.classList.toggle("flipped"));
   let touchX = null;

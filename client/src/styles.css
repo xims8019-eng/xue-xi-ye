@@ -76,6 +76,8 @@ h1 { margin: 0 0 4px; font-size: 22px; }
 .flash-hint { color: var(--muted); font-size: 14px; margin: 0; }
 .flash-answer { font-size: 20px; line-height: 1.7; margin: 0; font-weight: 700; }
 .flash-example { color: var(--muted); font-size: 15px; line-height: 1.6; margin: 12px 0 0; padding-left: 12px; border-left: 3px solid var(--green); text-align: left; }
+.flash-example b, .muted b { color: var(--green); }
+.speak-btn { background: none; border: none; font-size: 20px; cursor: pointer; padding: 2px 6px; vertical-align: middle; line-height: 1; }
 .reverse-opts { display: grid; gap: 10px; margin: 16px 0 0; }
 .quiz-option { width: 100%; text-align: left; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); font-size: 17px; color: var(--text); cursor: pointer; overflow-wrap: break-word; }
 .quiz-option.correct { background: var(--green-bg); border-color: var(--green); color: var(--green); font-weight: 700; }
