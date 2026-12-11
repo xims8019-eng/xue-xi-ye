@@ -318,12 +318,13 @@ async function startFlash() {
 }
 
 // 单词本第二种练法：看中文猜英文，按错词本小测验的样子——一轮 30 题选择题。
-// 答对的词记到本机待同步清单（复习记录同步），不传到错词本；换个范围或
+// 答对的词记到待同步清单（复习记录同步），不传到错词本；换个范围或
 // 重新洗牌就新开一轮。
 // 同一天答对过的词，当天不再出题：答对一次记一次复习，同一天反复刷到
-// 同一个词会重复记。答对的词记到当天的名单里（只存在本机浏览器，按日期
-// 存），新开一轮先跳过这些词；答错的词不记，第二天名单自动清空。清单
-// 清零不影响这张名单——已经答对过的词当天仍不再出。
+// 同一个词会重复记。答对的词记到当天的名单里，新开一轮先跳过这些词；
+// 答错的词不记，第二天名单自动清空。清单清零不影响这张名单——已经
+// 答对过的词当天仍不再出。名单和待同步清单两边共用一份（见下面共享
+// 同步），换设备练也不会重复出；本机 localStorage 只作离线兜底。
 const TODAY_KEY = "xuexiye_reverse_correct_today";
 function todayStr() {
   const d = new Date();
@@ -365,6 +366,8 @@ async function setWordbookMode(m) {
   $("mode-flash").classList.toggle("active", m === "flash");
   $("mode-reverse").classList.toggle("active", m === "reverse");
   if (!(await ensureFlashDeck())) return;
+  // 开小测前先拉一次共享名单，另一边今天答对过的词这边也不再出。
+  if (m === "reverse") await refreshSharedSync();
   showCurrentWordbookMode();
 }
 
@@ -421,6 +424,8 @@ function showReverseQuestion() {
         pendingSync.push(w.word);
         savePendingSync();
         renderSyncPanel();
+        // 同步到共享名单：另一边当天就不会再出这个词，待同步也共用一份。
+        syncCall("correct", { word: w.word }).catch(() => {});
       }
       reverseAnswered++;
       $("reverse").querySelectorAll(".quiz-option").forEach((b) => {
@@ -449,12 +454,15 @@ function nextReverse() {
 }
 
 // 复习记录同步：选择题答对一次，就给这个词记一次复习（词库复习次数 +1，
-// 下次复测日期按公式顺延）；答错不记，翻卡片不记。先存在浏览器里，
-// 复制清单发给 Muse 写回词库。
+// 下次复测日期按公式顺延）；答错不记，翻卡片不记。复制清单发给 Muse
+// 写回词库，用户自己过目，不自动写。
 // 清单不会再忘清：点“复制同步清单”只复制这次新答对的词，复制成功就
 // 自动清空这份清单；复制过的词会留一份备份（backup）以备找回，但备份
 // 不再跟着下次复制一起发——想找回备份，点“重新复制上次清单”；同步完
 // 点“已同步，清零”，待同步和备份一起清掉。
+// 名单两边共用一份：今天答对过的词、待同步、备份都存在共享接口后面
+// （见下面共享同步），侧边栏和独立网站、电脑和手机读写同一份；本机
+// localStorage 是镜像，接口连不上时退回本机名单，练词不受影响。
 const SYNC_KEY = "xuexiye_pending_sync";
 const SYNC_BACKUP_KEY = "xuexiye_pending_sync_backup";
 let pendingSync = [];
@@ -493,10 +501,72 @@ function renderSyncPanel() {
   $("sync-backup").textContent = syncBackup.length ? `备份里还有 ${syncBackup.length} 次没确认同步：发给我同步完点“已同步，清零”一起清掉；没发出去就点“重新复制上次清单”。` : "";
   $("sync-recopy").disabled = !syncBackup.length;
 }
-// 从另一边复制来的清单合并到本地：认复制出来的格式（“记一次复习的词：”
-// 后面的词，×N 表示 N 次），也认直接粘贴的词（用 、或换行隔开），还认
-// 另一边的多行格式（“- glass（2 次）”这种行）。认不出的项会跳过并计数。
-function importSyncText(text) {
+// 共享同步：接口挂在新闻页项目上（复用它的 Turso 数据库），两版学习页
+// 读写同一份名单。请求带个简单口令挡盲扫。接口连不上（离线/挂了）就
+// 退回本机 localStorage 名单，练词不受影响，只是防重复暂时各记各的。
+const SYNC_API = "https://xin-wen-ye.vercel.app/api/wordbook-sync";
+const SYNC_TOKEN = "c08ff19106d3bc36de4f738e295d0fa6";
+let syncSentSeq = 0;
+async function syncApi(action, extra) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 4000);
+  try {
+    const r = await fetch(SYNC_API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Sync-Token": SYNC_TOKEN },
+      body: JSON.stringify({ action, ...(extra || {}) }),
+      signal: ctrl.signal,
+    });
+    if (!r.ok) throw new Error("sync " + r.status);
+    return await r.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+function applySharedState(state) {
+  if (!state || !Array.isArray(state.pending)) return;
+  pendingSync = state.pending.slice();
+  syncBackup = Array.isArray(state.backup) ? state.backup.slice() : [];
+  if (Array.isArray(state.todayCorrect)) {
+    todayCorrect = new Set(state.todayCorrect);
+    saveTodayCorrect(todayCorrect);
+  }
+  savePendingSync();
+  saveSyncBackup();
+  renderSyncPanel();
+}
+// 发一个共享同步请求；只有最新发出的那个请求的响应才用来更新界面，
+// 免得慢响应把新状态盖回去。返回服务端状态（copy 时带 copied）。
+async function syncCall(action, extra) {
+  const seq = ++syncSentSeq;
+  const state = await syncApi(action, extra);
+  if (seq === syncSentSeq) applySharedState(state);
+  return state;
+}
+async function refreshSharedSync() {
+  try { await syncCall("get"); } catch (e) { /* 用本机名单 */ }
+}
+async function copyTextToClipboard(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch (e) {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { document.execCommand("copy"); ok = true; } catch (e2) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+}
+// 把粘贴的清单解析成词表（重复出现表示多次）：认复制出来的格式
+// （“记一次复习的词：”后面的词，×N 表示 N 次），也认直接粘贴的词
+// （用 、或换行隔开），还认另一边的多行格式（“- glass（2 次）”这种行）。
+// 认不出的项跳过并计数。共享后两边已共用一份，导入主要用来把旧清单
+// 或别处复制的清单粘进来兜底。
+function parseImportText(text) {
   let body = text || "";
   const marker = "记一次复习的词：";
   const at = body.indexOf(marker);
@@ -504,20 +574,15 @@ function importSyncText(text) {
   // 多行格式先转成 ×N 写法：行首的“- ”去掉，“（N 次）”后缀改成 ×N。
   body = body.replace(/^[-•·]\s*([A-Za-z'’-]+)[（(]\s*(\d+)\s*次[)）]/gm, "$1×$2");
   const items = body.split(/[、,\n]+/).map((s) => s.trim()).filter(Boolean);
-  let added = 0;
+  const words = [];
   let skipped = 0;
   for (const item of items) {
     const m = item.match(/^([A-Za-z'’-]+)(?:×(\d+))?$/);
     if (!m) { skipped++; continue; }
     const n = Math.min(50, Number(m[2] || 1));
-    for (let i = 0; i < n; i++) pendingSync.push(m[1].toLowerCase());
-    added += n;
+    for (let i = 0; i < n; i++) words.push(m[1].toLowerCase());
   }
-  if (added > 0) {
-    savePendingSync();
-    renderSyncPanel();
-  }
-  return { added, skipped };
+  return { words, added: words.length, skipped };
 }
 
 // 长词自动缩小字号，免得在手机上超出卡片（词库里 13 个词 ≥12 字母）。
@@ -600,63 +665,67 @@ async function load() {
   $("mode-flash").addEventListener("click", () => setWordbookMode("flash"));
   $("mode-reverse").addEventListener("click", () => setWordbookMode("reverse"));
   renderSyncPanel();
+  refreshSharedSync();
   $("sync-copy").addEventListener("click", async () => {
     const btn = $("sync-copy");
-    // 只复制这次新答对的词；备份不跟着发，留在备份里以备找回。
-    if (!pendingSync.length) { btn.textContent = "没有待同步的词"; setTimeout(() => { btn.textContent = "复制同步清单"; }, 1500); return; }
-    const text = syncCopyTextOf(pendingSync);
-    let ok = false;
+    // 先向共享名单要这次新答对的词（另一边答对的也算在内）；接口连不上
+    // 就退回本机这份。只复制新答对的词，备份不跟着发。
+    let copied = null;
     try {
-      await navigator.clipboard.writeText(text);
-      ok = true;
-    } catch (e) {
-      const ta = document.createElement("textarea");
-      ta.value = text;
-      document.body.appendChild(ta);
-      ta.select();
-      try { document.execCommand("copy"); ok = true; } catch (e2) { btn.textContent = "复制失败，手动抄一下"; }
-      document.body.removeChild(ta);
+      const state = await syncCall("copy");
+      copied = Array.isArray(state.copied) ? state.copied : [];
+    } catch (e) { copied = null; }
+    if (copied === null) {
+      if (!pendingSync.length) { btn.textContent = "没有待同步的词"; setTimeout(() => { btn.textContent = "复制同步清单"; }, 1500); return; }
+      const okLocal = await copyTextToClipboard(syncCopyTextOf(pendingSync));
+      if (okLocal) {
+        // 复制成功就自动清空待同步；备份记下这份已复制的清单（只用来找回）。
+        syncBackup = syncCombined();
+        saveSyncBackup();
+        pendingSync = [];
+        savePendingSync();
+        renderSyncPanel();
+        btn.textContent = "已复制，清单已清空";
+      } else {
+        btn.textContent = "复制失败，手动抄一下";
+      }
+      setTimeout(() => { btn.textContent = "复制同步清单"; }, 2000);
+      return;
     }
-    if (ok) {
-      // 复制成功就自动清空待同步；备份记下这份已复制的清单（只用来找回）。
-      syncBackup = syncCombined();
-      saveSyncBackup();
-      pendingSync = [];
-      savePendingSync();
-      renderSyncPanel();
-      btn.textContent = "已复制，清单已清空";
-    }
+    if (!copied.length) { btn.textContent = "没有待同步的词"; setTimeout(() => { btn.textContent = "复制同步清单"; }, 1500); return; }
+    const ok = await copyTextToClipboard(syncCopyTextOf(copied));
+    // 词已经进备份了，剪贴板没写上也能点“重新复制上次清单”找回。
+    btn.textContent = ok ? "已复制，清单已清空" : "复制失败，点重新复制上次清单";
     setTimeout(() => { btn.textContent = "复制同步清单"; }, 2000);
   });
   $("sync-recopy").addEventListener("click", async () => {
     const btn = $("sync-recopy");
-    // 只复制备份，不改变任何清单内容。
+    // 先拉一次共享名单，备份以最新为准；只复制备份，不改变任何清单。
+    await refreshSharedSync();
     if (!syncBackup.length) { btn.textContent = "没有可复制的清单"; setTimeout(() => { btn.textContent = "重新复制上次清单"; }, 1500); return; }
-    const text = syncCopyTextOf(syncBackup);
-    try {
-      await navigator.clipboard.writeText(text);
-      btn.textContent = "已复制备份";
-    } catch (e) {
-      const ta = document.createElement("textarea");
-      ta.value = text;
-      document.body.appendChild(ta);
-      ta.select();
-      try { document.execCommand("copy"); btn.textContent = "已复制备份"; } catch (e2) { btn.textContent = "复制失败，手动抄一下"; }
-      document.body.removeChild(ta);
-    }
+    const ok = await copyTextToClipboard(syncCopyTextOf(syncBackup));
+    btn.textContent = ok ? "已复制备份" : "复制失败，手动抄一下";
     setTimeout(() => { btn.textContent = "重新复制上次清单"; }, 2000);
   });
-  $("sync-clear").addEventListener("click", () => {
+  $("sync-clear").addEventListener("click", async () => {
     pendingSync = [];
     syncBackup = [];
     savePendingSync();
     saveSyncBackup();
     renderSyncPanel();
+    try { await syncCall("clear"); } catch (e) { /* 接口连不上时只清了本机 */ }
   });
-  $("sync-import-btn").addEventListener("click", () => {
+  $("sync-import-btn").addEventListener("click", async () => {
     const btn = $("sync-import-btn");
-    const { added, skipped } = importSyncText($("sync-import").value);
+    const { words, added, skipped } = parseImportText($("sync-import").value);
     if (added > 0) {
+      try {
+        await syncCall("import", { words });
+      } catch (e) {
+        pendingSync.push(...words);
+        savePendingSync();
+        renderSyncPanel();
+      }
       $("sync-import").value = "";
       btn.textContent = skipped > 0 ? `已合并 ${added} 次，跳过 ${skipped} 个没认出的` : `已合并 ${added} 次`;
     } else {

@@ -53,7 +53,7 @@
 
   <section id="sec-wordbook" class="section" aria-labelledby="h-wordbook">
     <h2 id="h-wordbook">单词本</h2>
-    <p class="note">词库全部 1759 个词都在这里，和错词本的小测验分开练。两种练法：看英文猜中文是翻卡片，不记；看中文猜英文是按错词本小测验的样子，一轮 30 题，今天答对过的词当天不再出，答错的还能再遇到，先给中文意思，从 4 个英文单词里选出正确的，选完就知道对错，答对的词记到下面待同步清单里。不传到错词本，只用来加深记忆。</p>
+    <p class="note">词库全部 1798 个词都在这里，和错词本的小测验分开练。两种练法：看英文猜中文是翻卡片，不记；看中文猜英文是按错词本小测验的样子，一轮 30 题，今天答对过的词当天不再出，答错的还能再遇到，先给中文意思，从 4 个英文单词里选出正确的，选完就知道对错，答对的词记到下面待同步清单里。不传到错词本，只用来加深记忆。</p>
     <div class="quiz-row" id="wordbook-modes" role="group" aria-label="单词本练法">
       <button id="mode-flash" type="button" class="flash-filter active">看英文猜中文</button>
       <button id="mode-reverse" type="button" class="flash-filter">看中文猜英文</button>
@@ -72,15 +72,15 @@
     <div id="reverse" class="quiz hidden" aria-live="polite"></div>
     <div id="sync-panel" class="card" style="margin-top: 16px;">
       <div class="card-top"><b>复习记录同步</b><span class="badge" id="sync-count">待同步 0 次</span></div>
-      <p class="meta">只有选择题答对才记一次复习，答错不记，翻卡片也不记。答对的词先记在这里，复制清单发给我，我写回词库（复习次数 +1，下次复测日期按公式顺延），再重新导给单词本。清单存在你练词的那一边，两边不互通：在另一边练出的清单，复制后粘贴到下面导入框里，就能合并到这一份里。</p>
+      <p class="meta">只有选择题答对才记一次复习，答错不记，翻卡片也不记。答对的词先记在这里，复制清单发给我，我写回词库（复习次数 +1，下次复测日期按公式顺延），再重新导给单词本。清单两边共用一份：侧边栏和独立网站、电脑和手机答对的词都记在同一份里，今天答对过的词换个地方练也不会再出。</p>
       <p id="sync-list" class="meta">还没有待同步的词。</p>
       <p id="sync-backup" class="meta"></p>
       <p class="quiz-btns"><button id="sync-copy" type="button">复制同步清单</button>
       <button id="sync-recopy" type="button">重新复制上次清单</button>
       <button id="sync-clear" type="button">已同步，清零</button></p>
-      <p><textarea id="sync-import" rows="2" style="width: 100%; box-sizing: border-box;" placeholder="粘贴另一边复制的清单，合并到这里"></textarea></p>
+      <p><textarea id="sync-import" rows="2" style="width: 100%; box-sizing: border-box;" placeholder="粘贴清单，合并到这里（一般用不上了）"></textarea></p>
       <p class="quiz-btns"><button id="sync-import-btn" type="button">导入并合并</button></p>
-      <p class="meta">点“复制同步清单”只发这次新答对的词，复制好自动清空，不用再手动清零；复制过的词会留一份备份，没发出去点“重新复制上次清单”找回。同步完点“已同步，清零”，待同步和备份一起清掉。</p>
+      <p class="meta">点“复制同步清单”只发这次新答对的词，复制好自动清空，不用再手动清零；复制过的词会留一份备份，没发出去点“重新复制上次清单”找回。同步完点“已同步，清零”，待同步和备份一起清掉。在哪边点都一样，两边同步。</p>
     </div>
   </section>
 
