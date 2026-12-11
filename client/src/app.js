@@ -402,7 +402,8 @@ function showReverseQuestion() {
   const synonymGroups = [["remote", "far", "distant"], ["fear", "afraid"], ["reward", "prize"]];
   const isSynonym = (a, b) => synonymGroups.some((g) => g.includes(a) && g.includes(b));
   const okDistractor = (x) => x.word !== w.word && normMeaning(x.meaning) !== normMeaning(w.meaning) && !isSynonym(x.word, w.word);
-  let distractors = shuffleDeck(flashDeck.filter(okDistractor)).slice(0, 3);
+  // 今天答对过的词连干扰项也不出；池子实在不够时才放宽这一条。
+  let distractors = shuffleDeck(flashDeck.filter((x) => okDistractor(x) && !todayCorrect.has(x.word))).slice(0, 3);
   if (distractors.length < 3) {
     const extra = shuffleDeck(flashDeck.filter((x) => okDistractor(x) && !distractors.includes(x))).slice(0, 3 - distractors.length);
     distractors = distractors.concat(extra);
@@ -421,11 +422,15 @@ function showReverseQuestion() {
         reverseCorrect++;
         todayCorrect.add(w.word);
         saveTodayCorrect(todayCorrect);
-        pendingSync.push(w.word);
-        savePendingSync();
+        // 先记进本机发件箱，共享名单确认收到才移出；断网或关页面也不会丢，
+        // 下次联网自动补送（见下面 flushOutbox）。
+        syncOutbox.push({ w: w.word, d: todayStr() });
+        saveOutbox();
         renderSyncPanel();
         // 同步到共享名单：另一边当天就不会再出这个词，待同步也共用一份。
-        syncCall("correct", { word: w.word }).catch(() => {});
+        syncCall("correct", { word: w.word })
+          .then(() => { removeOutboxEntry(w.word); renderSyncPanel(); flushOutbox(); })
+          .catch(() => { /* 留在发件箱，下次联网自动补送 */ });
       }
       reverseAnswered++;
       $("reverse").querySelectorAll(".quiz-option").forEach((b) => {
@@ -465,21 +470,41 @@ function nextReverse() {
 // localStorage 是镜像，接口连不上时退回本机名单，练词不受影响。
 const SYNC_KEY = "xuexiye_pending_sync";
 const SYNC_BACKUP_KEY = "xuexiye_pending_sync_backup";
+const SYNC_OUTBOX_KEY = "xuexiye_sync_outbox";
 let pendingSync = [];
 try { pendingSync = JSON.parse(localStorage.getItem(SYNC_KEY) || "[]"); } catch (e) { pendingSync = []; }
 if (!Array.isArray(pendingSync)) pendingSync = [];
 let syncBackup = [];
 try { syncBackup = JSON.parse(localStorage.getItem(SYNC_BACKUP_KEY) || "[]"); } catch (e) { syncBackup = []; }
 if (!Array.isArray(syncBackup)) syncBackup = [];
+// 发件箱：答对了但共享名单还没确认收到的词（断网、关页面太快等）。
+// 每条带答对日期；联网后自动补送，今天的走 correct（顺带进今天名单），
+// 昨天的走 import（只进待同步，不占用今天的防重复名单）。
+let syncOutbox = [];
+try { syncOutbox = JSON.parse(localStorage.getItem(SYNC_OUTBOX_KEY) || "[]"); } catch (e) { syncOutbox = []; }
+if (!Array.isArray(syncOutbox)) syncOutbox = [];
+syncOutbox = syncOutbox.filter((e) => e && typeof e.w === "string" && typeof e.d === "string");
 function savePendingSync() {
   try { localStorage.setItem(SYNC_KEY, JSON.stringify(pendingSync)); } catch (e) {}
 }
 function saveSyncBackup() {
   try { localStorage.setItem(SYNC_BACKUP_KEY, JSON.stringify(syncBackup)); } catch (e) {}
 }
+function saveOutbox() {
+  try { localStorage.setItem(SYNC_OUTBOX_KEY, JSON.stringify(syncOutbox)); } catch (e) {}
+}
+function removeOutboxEntry(word) {
+  let idx = syncOutbox.findIndex((e) => e.w === word && e.d === todayStr());
+  if (idx < 0) idx = syncOutbox.findIndex((e) => e.w === word);
+  if (idx >= 0) { syncOutbox.splice(idx, 1); saveOutbox(); }
+}
+// 面板上显示的待同步 = 共享名单已确认的 + 发件箱里还没送出去的。
+function displayPending() {
+  return [...pendingSync, ...syncOutbox.map((e) => e.w)];
+}
 // 备份 = 到目前为止复制过的所有词（只用来找回，不跟着复制一起发）。
 function syncCombined() {
-  return [...syncBackup, ...pendingSync];
+  return [...syncBackup, ...displayPending()];
 }
 function syncGroupedOf(list) {
   const m = new Map();
@@ -491,11 +516,11 @@ function syncCopyTextOf(list) {
   return `单词本同步：答对 ${list.length} 次，记一次复习的词：${grouped.map(([w, n]) => (n > 1 ? `${w}×${n}` : w)).join("、")}`;
 }
 function syncGrouped() {
-  return syncGroupedOf(pendingSync);
+  return syncGroupedOf(displayPending());
 }
 function renderSyncPanel() {
   const grouped = syncGrouped();
-  const total = pendingSync.length;
+  const total = displayPending().length;
   $("sync-count").textContent = `待同步 ${total} 次`;
   $("sync-list").textContent = total ? grouped.map(([w, n]) => (n > 1 ? `${w}×${n}` : w)).join("、") : "还没有待同步的词。";
   $("sync-backup").textContent = syncBackup.length ? `备份里还有 ${syncBackup.length} 次没确认同步：发给我同步完点“已同步，清零”一起清掉；没发出去就点“重新复制上次清单”。` : "";
@@ -528,7 +553,11 @@ function applySharedState(state) {
   pendingSync = state.pending.slice();
   syncBackup = Array.isArray(state.backup) ? state.backup.slice() : [];
   if (Array.isArray(state.todayCorrect)) {
-    todayCorrect = new Set(state.todayCorrect);
+    // 发件箱里今天答对的词共享名单可能还没收到，本地先算上，免得当天再出。
+    todayCorrect = new Set([
+      ...state.todayCorrect,
+      ...syncOutbox.filter((e) => e.d === todayStr()).map((e) => e.w),
+    ]);
     saveTodayCorrect(todayCorrect);
   }
   savePendingSync();
@@ -544,7 +573,33 @@ async function syncCall(action, extra) {
   return state;
 }
 async function refreshSharedSync() {
-  try { await syncCall("get"); } catch (e) { /* 用本机名单 */ }
+  try { await syncCall("get"); } catch (e) { return; /* 用本机名单 */ }
+  // 接口通着，顺手把发件箱里没送出去的词补送了。
+  await flushOutbox();
+}
+// 补送发件箱：昨天的词一次 import 进待同步，今天的逐个 correct
+// （同时进今天名单）。中途断网就停下，剩下的下次再补。
+let flushingOutbox = false;
+async function flushOutbox() {
+  if (flushingOutbox || !syncOutbox.length) return;
+  flushingOutbox = true;
+  try {
+    const today = todayStr();
+    const old = syncOutbox.filter((e) => e.d !== today);
+    if (old.length) {
+      await syncCall("import", { words: old.map((e) => e.w) });
+      syncOutbox = syncOutbox.filter((e) => e.d === today);
+      saveOutbox();
+    }
+    while (syncOutbox.length) {
+      const entry = syncOutbox[0];
+      await syncCall("correct", { word: entry.w });
+      syncOutbox.shift();
+      saveOutbox();
+    }
+  } catch (e) { /* 还没送出去的留在发件箱 */ }
+  flushingOutbox = false;
+  renderSyncPanel();
 }
 async function copyTextToClipboard(text) {
   try {
@@ -668,22 +723,28 @@ async function load() {
   refreshSharedSync();
   $("sync-copy").addEventListener("click", async () => {
     const btn = $("sync-copy");
-    // 先向共享名单要这次新答对的词（另一边答对的也算在内）；接口连不上
-    // 就退回本机这份。只复制新答对的词，备份不跟着发。
+    // 先把发件箱补送了，复制的清单才全；再向共享名单要这次新答对的词
+    // （另一边答对的也算在内）；接口连不上就退回本机这份。只复制新答对
+    // 的词，备份不跟着发。
+    await flushOutbox();
     let copied = null;
     try {
       const state = await syncCall("copy");
       copied = Array.isArray(state.copied) ? state.copied : [];
     } catch (e) { copied = null; }
     if (copied === null) {
-      if (!pendingSync.length) { btn.textContent = "没有待同步的词"; setTimeout(() => { btn.textContent = "复制同步清单"; }, 1500); return; }
-      const okLocal = await copyTextToClipboard(syncCopyTextOf(pendingSync));
+      const local = displayPending();
+      if (!local.length) { btn.textContent = "没有待同步的词"; setTimeout(() => { btn.textContent = "复制同步清单"; }, 1500); return; }
+      const okLocal = await copyTextToClipboard(syncCopyTextOf(local));
       if (okLocal) {
-        // 复制成功就自动清空待同步；备份记下这份已复制的清单（只用来找回）。
+        // 复制成功就自动清空待同步（含发件箱，词都在这份清单里了）；
+        // 备份记下这份已复制的清单（只用来找回）。
         syncBackup = syncCombined();
         saveSyncBackup();
         pendingSync = [];
+        syncOutbox = [];
         savePendingSync();
+        saveOutbox();
         renderSyncPanel();
         btn.textContent = "已复制，清单已清空";
       } else {
@@ -710,8 +771,10 @@ async function load() {
   $("sync-clear").addEventListener("click", async () => {
     pendingSync = [];
     syncBackup = [];
+    syncOutbox = [];
     savePendingSync();
     saveSyncBackup();
+    saveOutbox();
     renderSyncPanel();
     try { await syncCall("clear"); } catch (e) { /* 接口连不上时只清了本机 */ }
   });
@@ -722,8 +785,9 @@ async function load() {
       try {
         await syncCall("import", { words });
       } catch (e) {
-        pendingSync.push(...words);
-        savePendingSync();
+        // 接口连不上：先记进发件箱（日期标旧，补送时走 import），联网后自动并入。
+        for (const w of words) syncOutbox.push({ w, d: "1970-01-01" });
+        saveOutbox();
         renderSyncPanel();
       }
       $("sync-import").value = "";
