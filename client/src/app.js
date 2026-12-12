@@ -558,6 +558,31 @@ function removeOutboxEntry(word) {
   if (idx < 0) idx = syncOutbox.findIndex((e) => e.w === word);
   if (idx >= 0) { syncOutbox.splice(idx, 1); saveOutbox(); }
 }
+// 共享同步只在机主设备启用：独立网站是公开的，室友也会打开练，不能
+// 让访客答对的词混进机主的共享名单。用带标记链接打开一次的浏览器记为
+// 机主设备，之后照常共享；未标记访客只存本机名单，练词照常，复制和
+// 清零只影响他自己那份。标记只是挡误串的口令，写在代码里，不是真安全。
+const OWNER_KEY = "xuexiye_owner";
+const OWNER_MARKER = "4d751a8461";
+let isOwner = false;
+try {
+  const params = new URLSearchParams(location.search);
+  if (params.get("me") === OWNER_MARKER) {
+    if (localStorage.getItem(OWNER_KEY) !== "1") {
+      // 刚标记：本机模式下还没复制的待同步词转进发件箱，联网后补送进
+      // 共享名单，别被共享状态覆盖丢掉。
+      for (const w of pendingSync) syncOutbox.push({ w, d: todayStr() });
+      pendingSync = [];
+      savePendingSync();
+      saveOutbox();
+    }
+    localStorage.setItem(OWNER_KEY, "1");
+    params.delete("me");
+    const qs = params.toString();
+    history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+  }
+  isOwner = localStorage.getItem(OWNER_KEY) === "1";
+} catch (e) { isOwner = false; }
 // 面板上显示的待同步 = 共享名单已确认的 + 发件箱里还没送出去的。
 function displayPending() {
   return [...pendingSync, ...syncOutbox.map((e) => e.w)];
@@ -582,8 +607,18 @@ function renderSyncPanel() {
   const grouped = syncGrouped();
   const total = displayPending().length;
   $("sync-count").textContent = `待同步 ${total} 次`;
+  $("sync-mode").textContent = isOwner
+    ? "共享模式：和侧边栏共用一份名单，换设备练不重复。"
+    : "本机模式：名单只存在这个浏览器里，不和任何人共用。";
+  $("sync-desc").textContent = isOwner
+    ? "只有选择题答对才记一次复习，答错不记，翻卡片也不记。答对的词先记在这里，复制清单发给我，我写回词库（复习次数 +1，下次复测日期按公式顺延），再重新导给单词本。清单两边共用一份：侧边栏和独立网站、电脑和手机答对的词都记在同一份里，今天答对过的词换个地方练也不会再出。"
+    : "只有选择题答对才记一次复习，答错不记，翻卡片也不记。答对的词记在下面清单里，今天答对过的词当天不再出。";
   $("sync-list").textContent = total ? grouped.map(([w, n]) => (n > 1 ? `${w}×${n}` : w)).join("、") : "还没有待同步的词。";
-  $("sync-backup").textContent = syncBackup.length ? `已复制的清单还有 ${syncBackup.length} 次没确认同步：发给 Muse 同步完点“已同步，清零”；没发出去跟 Muse 说一声，能从备份找回。` : "";
+  $("sync-backup").textContent = syncBackup.length
+    ? (isOwner
+      ? `已复制的清单还有 ${syncBackup.length} 次没确认同步：发给 Muse 同步完点“已同步，清零”；没发出去跟 Muse 说一声，能从备份找回。`
+      : `已复制的清单还有 ${syncBackup.length} 次：确认不用了就点“已同步，清零”。`)
+    : "";
 }
 // 共享同步：接口挂在新闻页项目上（复用它的 Turso 数据库），两版学习页
 // 读写同一份名单。请求带个简单口令挡盲扫。接口连不上（离线/挂了）就
@@ -623,9 +658,54 @@ function applySharedState(state) {
   saveSyncBackup();
   renderSyncPanel();
 }
+// 本机模式（未标记访客）：同步动作只在本机名单上做，不调共享接口，
+// 返回和服务端一样形状的状态，上层逻辑不用区分。
+function localSyncState(copied) {
+  const state = {
+    date: todayStr(),
+    todayCorrect: [...todayCorrect],
+    pending: pendingSync.slice(),
+    backup: syncBackup.slice(),
+  };
+  if (copied) state.copied = copied;
+  return state;
+}
+function localSync(action, extra) {
+  switch (action) {
+    case "correct":
+      pendingSync.push(extra.word);
+      savePendingSync();
+      break;
+    case "copy": {
+      const copied = pendingSync.slice();
+      syncBackup = [...syncBackup, ...pendingSync];
+      pendingSync = [];
+      savePendingSync();
+      saveSyncBackup();
+      return localSyncState(copied);
+    }
+    case "clear":
+      pendingSync = [];
+      syncBackup = [];
+      savePendingSync();
+      saveSyncBackup();
+      break;
+    case "import":
+      pendingSync.push(...extra.words);
+      savePendingSync();
+      break;
+  }
+  return localSyncState();
+}
 // 发一个共享同步请求；只有最新发出的那个请求的响应才用来更新界面，
 // 免得慢响应把新状态盖回去。返回服务端状态（copy 时带 copied）。
+// 未标记访客不发请求，直接在本机名单上做（见 localSync）。
 async function syncCall(action, extra) {
+  if (!isOwner) {
+    const state = localSync(action, extra);
+    applySharedState(state);
+    return state;
+  }
   const seq = ++syncSentSeq;
   const state = await syncApi(action, extra);
   if (seq === syncSentSeq) applySharedState(state);

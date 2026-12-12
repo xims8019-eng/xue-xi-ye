@@ -72,12 +72,13 @@
     <div id="reverse" class="quiz hidden" aria-live="polite"></div>
     <div id="sync-panel" class="card" style="margin-top: 16px;">
       <div class="card-top"><b>复习记录同步</b><span class="badge" id="sync-count">待同步 0 次</span></div>
-      <p class="meta">只有选择题答对才记一次复习，答错不记，翻卡片也不记。答对的词先记在这里，复制清单发给我，我写回词库（复习次数 +1，下次复测日期按公式顺延），再重新导给单词本。清单两边共用一份：侧边栏和独立网站、电脑和手机答对的词都记在同一份里，今天答对过的词换个地方练也不会再出。</p>
+      <p class="meta" id="sync-mode"></p>
+      <p class="meta" id="sync-desc">只有选择题答对才记一次复习，答错不记，翻卡片也不记。答对的词先记在这里，复制清单发给我，我写回词库（复习次数 +1，下次复测日期按公式顺延），再重新导给单词本。清单两边共用一份：侧边栏和独立网站、电脑和手机答对的词都记在同一份里，今天答对过的词换个地方练也不会再出。</p>
       <p id="sync-list" class="meta">还没有待同步的词。</p>
       <p id="sync-backup" class="meta"></p>
       <p class="quiz-btns"><button id="sync-copy" type="button">复制同步清单</button>
       <button id="sync-clear" type="button">已同步，清零</button></p>
-      <p class="meta">点“复制同步清单”只发这次新答对的词，复制好自动清空，不用再手动清零。同步完点“已同步，清零”。在哪边点都一样，两边同步。清单要是丢了，跟我说一声，我能从备份里找回。</p>
+      <p class="meta">点“复制同步清单”只复制这次新答对的词，复制好自动清空，不用再手动清零。同步完点“已同步，清零”。</p>
     </div>
   </section>
 
