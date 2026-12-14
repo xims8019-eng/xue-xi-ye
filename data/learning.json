@@ -2,7 +2,7 @@
   "deadlines": [],
   "mistakes": [],
   "mockExams": [],
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-14",
   "vocabMistakes": [
     {
       "confusion": "象形助记",
@@ -229,6 +229,27 @@
       "confusion": "易混：plain / plane 同音",
       "count": 1,
       "note": "默写时写成了 plain"
+    },
+    {
+      "confusion": "拼写：umbrella，中间双写 ll",
+      "count": 1,
+      "meaning": "n. 伞；保护伞",
+      "note": "/ʌm'brelə/，词库第 1814 行，2026-12-14 新词。默写错。",
+      "word": "umbrella"
+    },
+    {
+      "confusion": "拼写：scissors，开头 sc-，中间双写 s",
+      "count": 1,
+      "meaning": "n. 剪刀",
+      "note": "/'sɪzəz/，词库第 1818 行，2026-12-14 新词。默写错。",
+      "word": "scissors"
+    },
+    {
+      "confusion": "拼写：much，注意 -ch 结尾",
+      "count": 1,
+      "meaning": "adj. 大量的",
+      "note": "/mʌtʃ/，词库第 1837 行，2026-12-14 新词。默写错。",
+      "word": "much"
     }
   ],
   "priorityRetest": [
