@@ -14382,5 +14382,293 @@
     "meaning": "某人",
     "example": "\"I spot a helicopter!\" someone shouts.",
     "status": "0-新词"
+  },
+  {
+    "word": "bell",
+    "phonetic": "/bel/",
+    "pos": "n.",
+    "meaning": "钟；铃声",
+    "example": "On Saturday morning, the school bell rings early, and our class walks across the bridge to a grand exhibition hall near the river.",
+    "status": "0-新词"
+  },
+  {
+    "word": "wonderful",
+    "phonetic": "/ˈwʌndəfl/",
+    "pos": "adj.",
+    "meaning": "绝妙的",
+    "example": "My friend Tom says the universe is wonderful, and I agree with him.",
+    "status": "0-新词"
+  },
+  {
+    "word": "score",
+    "phonetic": "/skɔː/",
+    "pos": "n./v.",
+    "meaning": "成绩；得分",
+    "example": "My score is high, and Tom speaks highly of my drawing.",
+    "status": "0-新词"
+  },
+  {
+    "word": "ghost",
+    "phonetic": "/ɡəʊst/",
+    "pos": "n.",
+    "meaning": "鬼",
+    "example": "Tom whispers that a ghost lives there, but Miss Lin only laughs.",
+    "status": "0-新词"
+  },
+  {
+    "word": "photograph",
+    "phonetic": "/ˈfəʊtəɡrɑːf/",
+    "pos": "n.",
+    "meaning": "照片",
+    "example": "Inside the hall, a huge photograph of the universe hangs above the door.",
+    "status": "0-新词"
+  },
+  {
+    "word": "grade",
+    "phonetic": "/ɡreɪd/",
+    "pos": "n.",
+    "meaning": "成绩；评分；年级",
+    "example": "Before we leave, Miss Lin gives every student a grade for the day.",
+    "status": "0-新词"
+  },
+  {
+    "word": "crayon",
+    "phonetic": "/ˈkreɪən/",
+    "pos": "n.",
+    "meaning": "蜡笔",
+    "example": "In the next room, children draw with a crayon and cut paper with scissors.",
+    "status": "0-新词"
+  },
+  {
+    "word": "teach",
+    "phonetic": "/tiːtʃ/",
+    "pos": "v.",
+    "meaning": "教；教授；教育",
+    "example": "In the afternoon, Miss Lin asks us to teach each other one new thing.",
+    "status": "0-新词"
+  },
+  {
+    "word": "across",
+    "phonetic": "/əˈkrɒs/",
+    "pos": "prep.",
+    "meaning": "横穿；越过",
+    "example": "On Saturday morning, the school bell rings early, and our class walks across the bridge to a grand exhibition hall near the river.",
+    "status": "0-新词"
+  },
+  {
+    "word": "grand",
+    "phonetic": "/ɡrænd/",
+    "pos": "adj.",
+    "meaning": "壮观的",
+    "example": "On Saturday morning, the school bell rings early, and our class walks across the bridge to a grand exhibition hall near the river.",
+    "status": "0-新词"
+  },
+  {
+    "word": "relax",
+    "phonetic": "/rɪˈlæks/",
+    "pos": "v.",
+    "meaning": "放松；休息",
+    "example": "Our teacher, Miss Lin, is always calm and thoughtful, and she wants us to relax and enjoy the day.",
+    "status": "0-新词"
+  },
+  {
+    "word": "umbrella",
+    "phonetic": "/ʌmˈbrelə/",
+    "pos": "n.",
+    "meaning": "伞；保护伞",
+    "example": "At noon, the heat outside is strong, so we sit under a big umbrella by the river and eat lunch.",
+    "status": "0-新词"
+  },
+  {
+    "word": "thoughtful",
+    "phonetic": "/ˈθɔːtfl/",
+    "pos": "adj.",
+    "meaning": "体贴的",
+    "example": "Our teacher, Miss Lin, is always calm and thoughtful, and she wants us to relax and enjoy the day.",
+    "status": "0-新词"
+  },
+  {
+    "word": "always",
+    "phonetic": "/ˈɔːlweɪz/",
+    "pos": "adv.",
+    "meaning": "总是；一直",
+    "example": "Our teacher, Miss Lin, is always calm and thoughtful, and she wants us to relax and enjoy the day.",
+    "status": "0-新词"
+  },
+  {
+    "word": "calm",
+    "phonetic": "/kɑːm/",
+    "pos": "adj.",
+    "meaning": "安静的；平静的",
+    "example": "Our teacher, Miss Lin, is always calm and thoughtful, and she wants us to relax and enjoy the day.",
+    "status": "0-新词"
+  },
+  {
+    "word": "scissors",
+    "phonetic": "/ˈsɪzəz/",
+    "pos": "n.",
+    "meaning": "剪刀",
+    "example": "In the next room, children draw with a crayon and cut paper with scissors.",
+    "status": "0-新词"
+  },
+  {
+    "word": "river",
+    "phonetic": "/ˈrɪvə/",
+    "pos": "n.",
+    "meaning": "河；江",
+    "example": "On Saturday morning, the school bell rings early, and our class walks across the bridge to a grand exhibition hall near the river.",
+    "status": "0-新词"
+  },
+  {
+    "word": "timetable",
+    "phonetic": "/ˈtaɪmteɪbl/",
+    "pos": "n.",
+    "meaning": "时间表",
+    "example": "The timetable on the wall says the show opens at nine.",
+    "status": "0-新词"
+  },
+  {
+    "word": "candle",
+    "phonetic": "/ˈkændl/",
+    "pos": "n.",
+    "meaning": "蜡烛",
+    "example": "The room is dark and cool, and a candle burns on a small table.",
+    "status": "0-新词"
+  },
+  {
+    "word": "astronaut",
+    "phonetic": "/ˈæstrənɔːt/",
+    "pos": "n.",
+    "meaning": "宇航员",
+    "example": "An astronaut in the photo smiles at us, and below it we see a model rocket and a ton of books about space.",
+    "status": "0-新词"
+  },
+  {
+    "word": "heat",
+    "phonetic": "/hiːt/",
+    "pos": "n.",
+    "meaning": "高温；热",
+    "example": "At noon, the heat outside is strong, so we sit under a big umbrella by the river and eat lunch.",
+    "status": "0-新词"
+  },
+  {
+    "word": "neither",
+    "phonetic": "/ˈnaɪðə/",
+    "pos": "pron.",
+    "meaning": "两者都不",
+    "example": "A hen walks near our bags, and neither Tom nor I want to scare it.",
+    "status": "0-新词"
+  },
+  {
+    "word": "highly",
+    "phonetic": "/ˈhaɪli/",
+    "pos": "adv.",
+    "meaning": "高度地；极其地",
+    "example": "My score is high, and Tom speaks highly of my drawing.",
+    "status": "0-新词"
+  },
+  {
+    "word": "universe",
+    "phonetic": "/ˈjuːnɪvɜːs/",
+    "pos": "n.",
+    "meaning": "宇宙",
+    "example": "Inside the hall, a huge photograph of the universe hangs above the door.",
+    "status": "0-新词"
+  },
+  {
+    "word": "clean",
+    "phonetic": "/kliːn/",
+    "pos": "v./adj.",
+    "meaning": "打扫；干净的",
+    "example": "After lunch we clean the table and put the eraser and the pencils back into the box.",
+    "status": "0-新词"
+  },
+  {
+    "word": "eraser",
+    "phonetic": "/ɪˈreɪsə/",
+    "pos": "n.",
+    "meaning": "橡皮擦",
+    "example": "After lunch we clean the table and put the eraser and the pencils back into the box.",
+    "status": "0-新词"
+  },
+  {
+    "word": "hen",
+    "phonetic": "/hen/",
+    "pos": "n.",
+    "meaning": "母鸡",
+    "example": "A hen walks near our bags, and neither Tom nor I want to scare it.",
+    "status": "0-新词"
+  },
+  {
+    "word": "motorbike",
+    "phonetic": "/ˈməʊtəbaɪk/",
+    "pos": "n.",
+    "meaning": "摩托车",
+    "example": "Tom shows me a game about a motorbike, and I teach him how to draw a doggy with a crayon.",
+    "status": "0-新词"
+  },
+  {
+    "word": "last",
+    "phonetic": "/lɑːst/",
+    "pos": "adj.",
+    "meaning": "最近的；上一个的",
+    "example": "We take the last bus home, and I feel happy and tired.",
+    "status": "0-新词"
+  },
+  {
+    "word": "chocolate",
+    "phonetic": "/ˈtʃɒklət/",
+    "pos": "n.",
+    "meaning": "巧克力",
+    "example": "On the table there is much chocolate and a big piece of cheese for the young artists.",
+    "status": "0-新词"
+  },
+  {
+    "word": "underground",
+    "phonetic": "/ˌʌndəˈɡraʊnd/",
+    "pos": "adj.",
+    "meaning": "地下的",
+    "example": "Later, we visit an underground room under the hall.",
+    "status": "0-新词"
+  },
+  {
+    "word": "cheese",
+    "phonetic": "/tʃiːz/",
+    "pos": "n.",
+    "meaning": "乳酪",
+    "example": "On the table there is much chocolate and a big piece of cheese for the young artists.",
+    "status": "0-新词"
+  },
+  {
+    "word": "doggy",
+    "phonetic": "/ˈdɒɡi/",
+    "pos": "n.",
+    "meaning": "狗狗",
+    "example": "A little doggy sits beside a table and watches them.",
+    "status": "0-新词"
+  },
+  {
+    "word": "exhibition",
+    "phonetic": "/ˌeksɪˈbɪʃn/",
+    "pos": "n.",
+    "meaning": "展示",
+    "example": "On Saturday morning, the school bell rings early, and our class walks across the bridge to a grand exhibition hall near the river.",
+    "status": "0-新词"
+  },
+  {
+    "word": "much",
+    "phonetic": "/mʌtʃ/",
+    "pos": "adj.",
+    "meaning": "大量的",
+    "example": "On the table there is much chocolate and a big piece of cheese for the young artists.",
+    "status": "0-新词"
+  },
+  {
+    "word": "ton",
+    "phonetic": "/tʌn/",
+    "pos": "n.",
+    "meaning": "吨；许多",
+    "example": "An astronaut in the photo smiles at us, and below it we see a model rocket and a ton of books about space.",
+    "status": "0-新词"
   }
 ]
