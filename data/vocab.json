@@ -14670,5 +14670,533 @@
     "meaning": "吨；许多",
     "example": "An astronaut in the photo smiles at us, and below it we see a model rocket and a ton of books about space.",
     "status": "0-新词"
+  },
+  {
+    "word": "sadly",
+    "phonetic": "/ˈsædli/",
+    "pos": "adv.",
+    "meaning": "悲伤的；不幸的",
+    "example": "Sadly, the old school on the hill has no library.",
+    "status": "0-新词"
+  },
+  {
+    "word": "volunteer",
+    "phonetic": "/ˌvɒlənˈtɪə/",
+    "pos": "n.",
+    "meaning": "志愿者",
+    "example": "In June, I work as a volunteer in a village in the southeast of our province.",
+    "status": "0-新词"
+  },
+  {
+    "word": "pace",
+    "phonetic": "/peɪs/",
+    "pos": "n.",
+    "meaning": "节奏；速度",
+    "example": "Every morning, dew shines on the grass in front of our house, and we walk at a slow pace along the road to a green hill.",
+    "status": "0-新词"
+  },
+  {
+    "word": "find",
+    "phonetic": "/faɪnd/",
+    "pos": "v.",
+    "meaning": "找到；存在",
+    "example": "We find a clean classroom and deliver boxes of books to it.",
+    "status": "0-新词"
+  },
+  {
+    "word": "June",
+    "phonetic": "/dʒuːn/",
+    "pos": "n.",
+    "meaning": "六月",
+    "example": "In June, I work as a volunteer in a village in the southeast of our province.",
+    "status": "0-新词"
+  },
+  {
+    "word": "Pacific",
+    "phonetic": "/pəˈsɪfɪk/",
+    "pos": "adj.",
+    "meaning": "太平洋的",
+    "example": "I look at the Pacific Ocean on a map and dream of a trip there in June.",
+    "status": "0-新词"
+  },
+  {
+    "word": "road",
+    "phonetic": "/rəʊd/",
+    "pos": "n.",
+    "meaning": "道路；路线",
+    "example": "Every morning, dew shines on the grass in front of our house, and we walk at a slow pace along the road to a green hill.",
+    "status": "0-新词"
+  },
+  {
+    "word": "sentence",
+    "phonetic": "/ˈsentəns/",
+    "pos": "n.",
+    "meaning": "句子",
+    "example": "A third of the books are story books, and the children read sentence after sentence with big smiles.",
+    "status": "0-新词"
+  },
+  {
+    "word": "deliver",
+    "phonetic": "/dɪˈlɪvə/",
+    "pos": "v.",
+    "meaning": "递送",
+    "example": "We find a clean classroom and deliver boxes of books to it.",
+    "status": "0-新词"
+  },
+  {
+    "word": "third",
+    "phonetic": "/θɜːd/",
+    "pos": "n.",
+    "meaning": "三分之一；第三",
+    "example": "A third of the books are story books, and the children read sentence after sentence with big smiles.",
+    "status": "0-新词"
+  },
+  {
+    "word": "delicious",
+    "phonetic": "/dɪˈlɪʃəs/",
+    "pos": "adj.",
+    "meaning": "美味的",
+    "example": "At noon, we taste delicious peanut soup and a little meat, and then we take a cool shower.",
+    "status": "0-新词"
+  },
+  {
+    "word": "pyramid",
+    "phonetic": "/ˈpɪrəmɪd/",
+    "pos": "n.",
+    "meaning": "金字塔",
+    "example": "The engineer is humorous and fair, and he shows us a picture of a pyramid in Egypt.",
+    "status": "0-新词"
+  },
+  {
+    "word": "hill",
+    "phonetic": "/hɪl/",
+    "pos": "n.",
+    "meaning": "小山；山岗",
+    "example": "Every morning, dew shines on the grass in front of our house, and we walk at a slow pace along the road to a green hill.",
+    "status": "0-新词"
+  },
+  {
+    "word": "province",
+    "phonetic": "/ˈprɒvɪns/",
+    "pos": "n.",
+    "meaning": "省",
+    "example": "In June, I work as a volunteer in a village in the southeast of our province.",
+    "status": "0-新词"
+  },
+  {
+    "word": "shower",
+    "phonetic": "/ˈʃaʊə/",
+    "pos": "n.",
+    "meaning": "淋浴",
+    "example": "At noon, we taste delicious peanut soup and a little meat, and then we take a cool shower.",
+    "status": "0-新词"
+  },
+  {
+    "word": "meat",
+    "phonetic": "/miːt/",
+    "pos": "n.",
+    "meaning": "肉",
+    "example": "At noon, we taste delicious peanut soup and a little meat, and then we take a cool shower.",
+    "status": "0-新词"
+  },
+  {
+    "word": "engineer",
+    "phonetic": "/ˌendʒɪˈnɪə/",
+    "pos": "n.",
+    "meaning": "工程师",
+    "example": "An engineer from Canada and a Canadian fisherman come to help us.",
+    "status": "0-新词"
+  },
+  {
+    "word": "wildly",
+    "phonetic": "/ˈwaɪldli/",
+    "pos": "adv.",
+    "meaning": "失控地",
+    "example": "The river near the village can rise rapidly and run wildly after heavy rain.",
+    "status": "0-新词"
+  },
+  {
+    "word": "fisherman",
+    "phonetic": "/ˈfɪʃəmən/",
+    "pos": "n.",
+    "meaning": "渔民",
+    "example": "An engineer from Canada and a Canadian fisherman come to help us.",
+    "status": "0-新词"
+  },
+  {
+    "word": "Canadian",
+    "phonetic": "/kəˈneɪdiən/",
+    "pos": "adj.",
+    "meaning": "加拿大的",
+    "example": "An engineer from Canada and a Canadian fisherman come to help us.",
+    "status": "0-新词"
+  },
+  {
+    "word": "fair",
+    "phonetic": "/feə/",
+    "pos": "adj.",
+    "meaning": "合理的；公平的",
+    "example": "The engineer is humorous and fair, and he shows us a picture of a pyramid in Egypt.",
+    "status": "0-新词"
+  },
+  {
+    "word": "cool",
+    "phonetic": "/kuːl/",
+    "pos": "adj.",
+    "meaning": "很酷的；凉的",
+    "example": "At noon, we taste delicious peanut soup and a little meat, and then we take a cool shower.",
+    "status": "0-新词"
+  },
+  {
+    "word": "graduate",
+    "phonetic": "/ˈɡrædʒuət/",
+    "pos": "vi./n.",
+    "meaning": "毕业；大学毕业生",
+    "example": "One boy wants to graduate and become a teacher, but he is sometimes lazy.",
+    "status": "0-新词"
+  },
+  {
+    "word": "hall",
+    "phonetic": "/hɔːl/",
+    "pos": "n.",
+    "meaning": "大厅；礼堂",
+    "example": "In the school hall, they play classical music, and the children sing lively musical songs.",
+    "status": "0-新词"
+  },
+  {
+    "word": "classical",
+    "phonetic": "/ˈklæsɪkl/",
+    "pos": "adj.",
+    "meaning": "古典的",
+    "example": "In the school hall, they play classical music, and the children sing lively musical songs.",
+    "status": "0-新词"
+  },
+  {
+    "word": "lazy",
+    "phonetic": "/ˈleɪzi/",
+    "pos": "adj.",
+    "meaning": "懒惰的",
+    "example": "One boy wants to graduate and become a teacher, but he is sometimes lazy.",
+    "status": "0-新词"
+  },
+  {
+    "word": "none",
+    "phonetic": "/nʌn/",
+    "pos": "pron.",
+    "meaning": "没有",
+    "example": "None of us wants to disappoint him, so we read with him every day.",
+    "status": "0-新词"
+  },
+  {
+    "word": "sharp",
+    "phonetic": "/ʃɑːp/",
+    "pos": "adj.",
+    "meaning": "敏锐的；灵敏的",
+    "example": "His hobby is to draw sharp pictures of floodwater and wild rivers, not murder stories.",
+    "status": "0-新词"
+  },
+  {
+    "word": "hobby",
+    "phonetic": "/ˈhɒbi/",
+    "pos": "n.",
+    "meaning": "业余爱好",
+    "example": "His hobby is to draw sharp pictures of floodwater and wild rivers, not murder stories.",
+    "status": "0-新词"
+  },
+  {
+    "word": "peanut",
+    "phonetic": "/ˈpiːnʌt/",
+    "pos": "n.",
+    "meaning": "花生",
+    "example": "At noon, we taste delicious peanut soup and a little meat, and then we take a cool shower.",
+    "status": "0-新词"
+  },
+  {
+    "word": "murder",
+    "phonetic": "/ˈmɜːdə/",
+    "pos": "n.",
+    "meaning": "谋杀；凶杀",
+    "example": "His hobby is to draw sharp pictures of floodwater and wild rivers, not murder stories.",
+    "status": "0-新词"
+  },
+  {
+    "word": "read",
+    "phonetic": "/riːd/",
+    "pos": "v.",
+    "meaning": "读；朗读",
+    "example": "A third of the books are story books, and the children read sentence after sentence with big smiles.",
+    "status": "0-新词"
+  },
+  {
+    "word": "floodwater",
+    "phonetic": "/ˈflʌdwɔːtə/",
+    "pos": "n.",
+    "meaning": "洪水",
+    "example": "His hobby is to draw sharp pictures of floodwater and wild rivers, not murder stories.",
+    "status": "0-新词"
+  },
+  {
+    "word": "front",
+    "phonetic": "/frʌnt/",
+    "pos": "n.",
+    "meaning": "前面；正面",
+    "example": "Every morning, dew shines on the grass in front of our house, and we walk at a slow pace along the road to a green hill.",
+    "status": "0-新词"
+  },
+  {
+    "word": "dew",
+    "phonetic": "/djuː/",
+    "pos": "n.",
+    "meaning": "露水",
+    "example": "Every morning, dew shines on the grass in front of our house, and we walk at a slow pace along the road to a green hill.",
+    "status": "0-新词"
+  },
+  {
+    "word": "humorous",
+    "phonetic": "/ˈhjuːmərəs/",
+    "pos": "adj.",
+    "meaning": "幽默的",
+    "example": "The engineer is humorous and fair, and he shows us a picture of a pyramid in Egypt.",
+    "status": "0-新词"
+  },
+  {
+    "word": "disappoint",
+    "phonetic": "/ˌdɪsəˈpɔɪnt/",
+    "pos": "v.",
+    "meaning": "使失望",
+    "example": "None of us wants to disappoint him, so we read with him every day.",
+    "status": "0-新词"
+  },
+  {
+    "word": "lively",
+    "phonetic": "/ˈlaɪvli/",
+    "pos": "adj.",
+    "meaning": "热烈的；生动的",
+    "example": "In the school hall, they play classical music, and the children sing lively musical songs.",
+    "status": "0-新词"
+  },
+  {
+    "word": "studio",
+    "phonetic": "/ˈstjuːdiəʊ/",
+    "pos": "n.",
+    "meaning": "画室；演播室",
+    "example": "In February, our teacher will bring us to a studio in the city.",
+    "status": "0-新词"
+  },
+  {
+    "word": "bring",
+    "phonetic": "/brɪŋ/",
+    "pos": "v.",
+    "meaning": "带来；招致；引导",
+    "example": "In February, our teacher will bring us to a studio in the city.",
+    "status": "0-新词"
+  },
+  {
+    "word": "count",
+    "phonetic": "/kaʊnt/",
+    "pos": "v.",
+    "meaning": "数；数数",
+    "example": "We count our money and pay for the bus tickets together.",
+    "status": "0-新词"
+  },
+  {
+    "word": "February",
+    "phonetic": "/ˈfebruəri/",
+    "pos": "n.",
+    "meaning": "二月",
+    "example": "In February, our teacher will bring us to a studio in the city.",
+    "status": "0-新词"
+  },
+  {
+    "word": "pay",
+    "phonetic": "/peɪ/",
+    "pos": "v.",
+    "meaning": "支付；付钱；给予",
+    "example": "We count our money and pay for the bus tickets together.",
+    "status": "0-新词"
+  },
+  {
+    "word": "direction",
+    "phonetic": "/daɪˈrekʃn/",
+    "pos": "n.",
+    "meaning": "方向",
+    "example": "The studio is close to a museum about the republic, and we walk in that direction after lunch.",
+    "status": "0-新词"
+  },
+  {
+    "word": "close",
+    "phonetic": "/kləʊz/",
+    "pos": "adj./v.",
+    "meaning": "近的；关闭",
+    "example": "The studio is close to a museum about the republic, and we walk in that direction after lunch.",
+    "status": "0-新词"
+  },
+  {
+    "word": "republic",
+    "phonetic": "/rɪˈpʌblɪk/",
+    "pos": "n.",
+    "meaning": "共和国",
+    "example": "The studio is close to a museum about the republic, and we walk in that direction after lunch.",
+    "status": "0-新词"
+  },
+  {
+    "word": "musical",
+    "phonetic": "/ˈmjuːzɪkl/",
+    "pos": "adj.",
+    "meaning": "音乐的",
+    "example": "In the school hall, they play classical music, and the children sing lively musical songs.",
+    "status": "0-新词"
+  },
+  {
+    "word": "persuade",
+    "phonetic": "/pəˈsweɪd/",
+    "pos": "v.",
+    "meaning": "说服",
+    "example": "Our teacher can persuade the museum guide to let us in, but we must bring our passport cards.",
+    "status": "0-新词"
+  },
+  {
+    "word": "passport",
+    "phonetic": "/ˈpɑːspɔːt/",
+    "pos": "n.",
+    "meaning": "护照",
+    "example": "Our teacher can persuade the museum guide to let us in, but we must bring our passport cards.",
+    "status": "0-新词"
+  },
+  {
+    "word": "thought",
+    "phonetic": "/θɔːt/",
+    "pos": "n.",
+    "meaning": "想法；观点",
+    "example": "Her thought is simple: ninety percent of learning comes from healthy habits.",
+    "status": "0-新词"
+  },
+  {
+    "word": "according to",
+    "phonetic": "/əˈkɔːdɪŋ tuː/",
+    "pos": "phr.",
+    "meaning": "根据",
+    "example": "According to our teacher, a good book is a treasure for a lifetime.",
+    "status": "0-新词"
+  },
+  {
+    "word": "tool",
+    "phonetic": "/tuːl/",
+    "pos": "n.",
+    "meaning": "工具",
+    "example": "We use each book as a tool, and the tall trees near the school are older than the birth of the village.",
+    "status": "0-新词"
+  },
+  {
+    "word": "birth",
+    "phonetic": "/bɜːθ/",
+    "pos": "n.",
+    "meaning": "分娩；出生",
+    "example": "We use each book as a tool, and the tall trees near the school are older than the birth of the village.",
+    "status": "0-新词"
+  },
+  {
+    "word": "treasure",
+    "phonetic": "/ˈtreʒə/",
+    "pos": "n./v.",
+    "meaning": "珍品；珍视",
+    "example": "According to our teacher, a good book is a treasure for a lifetime.",
+    "status": "0-新词"
+  },
+  {
+    "word": "lifetime",
+    "phonetic": "/ˈlaɪftaɪm/",
+    "pos": "n.",
+    "meaning": "一生",
+    "example": "According to our teacher, a good book is a treasure for a lifetime.",
+    "status": "0-新词"
+  },
+  {
+    "word": "taste",
+    "phonetic": "/teɪst/",
+    "pos": "v.",
+    "meaning": "有…的味道",
+    "example": "At noon, we taste delicious peanut soup and a little meat, and then we take a cool shower.",
+    "status": "0-新词"
+  },
+  {
+    "word": "percent",
+    "phonetic": "/pəˈsent/",
+    "pos": "n.",
+    "meaning": "百分比",
+    "example": "Her thought is simple: ninety percent of learning comes from healthy habits.",
+    "status": "0-新词"
+  },
+  {
+    "word": "healthy",
+    "phonetic": "/ˈhelθi/",
+    "pos": "adj.",
+    "meaning": "健康的",
+    "example": "Her thought is simple: ninety percent of learning comes from healthy habits.",
+    "status": "0-新词"
+  },
+  {
+    "word": "tall",
+    "phonetic": "/tɔːl/",
+    "pos": "adj.",
+    "meaning": "高的",
+    "example": "We use each book as a tool, and the tall trees near the school are older than the birth of the village.",
+    "status": "0-新词"
+  },
+  {
+    "word": "southeast",
+    "phonetic": "/ˌsaʊθˈiːst/",
+    "pos": "adj.",
+    "meaning": "东南方的",
+    "example": "In June, I work as a volunteer in a village in the southeast of our province.",
+    "status": "0-新词"
+  },
+  {
+    "word": "whole",
+    "phonetic": "/həʊl/",
+    "pos": "adj./adv.",
+    "meaning": "全部的；整个",
+    "example": "The whole village loves the new library.",
+    "status": "0-新词"
+  },
+  {
+    "word": "rapidly",
+    "phonetic": "/ˈræpɪdli/",
+    "pos": "adv.",
+    "meaning": "迅速地",
+    "example": "The river near the village can rise rapidly and run wildly after heavy rain.",
+    "status": "0-新词"
+  },
+  {
+    "word": "better",
+    "phonetic": "/ˈbetə/",
+    "pos": "adj.",
+    "meaning": "更好的",
+    "example": "The worst day of rain cannot stop us, and the children now read better than before.",
+    "status": "0-新词"
+  },
+  {
+    "word": "arc",
+    "phonetic": "/ɑːk/",
+    "pos": "n.",
+    "meaning": "弓形",
+    "example": "On the last day, a kind man gives a donation of new chairs, and a rainbow makes a bright arc over the hill.",
+    "status": "0-新词"
+  },
+  {
+    "word": "worst",
+    "phonetic": "/wɜːst/",
+    "pos": "adj.",
+    "meaning": "最差的",
+    "example": "The worst day of rain cannot stop us, and the children now read better than before.",
+    "status": "0-新词"
+  },
+  {
+    "word": "donation",
+    "phonetic": "/dəʊˈneɪʃn/",
+    "pos": "n.",
+    "meaning": "捐赠物",
+    "example": "On the last day, a kind man gives a donation of new chairs, and a rainbow makes a bright arc over the hill.",
+    "status": "0-新词"
   }
 ]
