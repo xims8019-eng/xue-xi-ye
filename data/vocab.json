@@ -15198,5 +15198,165 @@
     "meaning": "捐赠物",
     "example": "On the last day, a kind man gives a donation of new chairs, and a rainbow makes a bright arc over the hill.",
     "status": "0-新词"
+  },
+  {
+    "word": "absentee",
+    "phonetic": "/ˌæbsənˈtiː/",
+    "pos": "n.",
+    "meaning": "缺席者；不在场者",
+    "example": "On Monday morning, our class had only one absentee.",
+    "status": "0-新词"
+  },
+  {
+    "word": "absently",
+    "phonetic": "/ˈæbsəntli/",
+    "pos": "adv.",
+    "meaning": "心不在焉地",
+    "example": "I sat absently by the window, and my absent-minded friend forgot to bring his English book again.",
+    "status": "0-新词"
+  },
+  {
+    "word": "absent-minded",
+    "phonetic": "/ˌæbsəntˈmaɪndɪd/",
+    "pos": "adj.",
+    "meaning": "心不在焉的；健忘的",
+    "example": "I sat absently by the window, and my absent-minded friend forgot to bring his English book again.",
+    "status": "0-新词"
+  },
+  {
+    "word": "absolute",
+    "phonetic": "/ˈæbsəluːt/",
+    "pos": "adj.",
+    "meaning": "完全的；绝对的；确实的",
+    "example": "Our teacher is strict, but she is not an absolute ruler in the classroom.",
+    "status": "0-新词"
+  },
+  {
+    "word": "absolutely",
+    "phonetic": "/ˈæbsəluːtli/",
+    "pos": "adv.",
+    "meaning": "完全地；绝对地；确实地",
+    "example": "She said, \"You must absolutely finish the homework by yourself.\" Her words were clear, and we all understood her meaning at once.",
+    "status": "0-新词"
+  },
+  {
+    "word": "absorb",
+    "phonetic": "/əbˈsɔːb/",
+    "pos": "vt.",
+    "meaning": "吸收；吸纳；吸引；理解",
+    "example": "A good student can absorb new knowledge like a sponge.",
+    "status": "0-新词"
+  },
+  {
+    "word": "absorbed",
+    "phonetic": "/əbˈsɔːbd/",
+    "pos": "adj.",
+    "meaning": "全神贯注的",
+    "example": "When I read an absorbing story, I often become absorbed in it and forget the time.",
+    "status": "0-新词"
+  },
+  {
+    "word": "absorbing",
+    "phonetic": "/əbˈsɔːbɪŋ/",
+    "pos": "adj.",
+    "meaning": "吸引人的；引人入胜的",
+    "example": "When I read an absorbing story, I often become absorbed in it and forget the time.",
+    "status": "0-新词"
+  },
+  {
+    "word": "abstract",
+    "phonetic": "/ˈæbstrækt/",
+    "pos": "adj./n.",
+    "meaning": "抽象的；摘要；概要",
+    "example": "Some ideas in the book are abstract, and abstraction is hard for many students.",
+    "status": "0-新词"
+  },
+  {
+    "word": "abstraction",
+    "phonetic": "/æbˈstrækʃn/",
+    "pos": "n.",
+    "meaning": "抽象；抽象概念",
+    "example": "Some ideas in the book are abstract, and abstraction is hard for many students.",
+    "status": "0-新词"
+  },
+  {
+    "word": "absurd",
+    "phonetic": "/əbˈsɜːd/",
+    "pos": "adj.",
+    "meaning": "荒唐的；荒谬的",
+    "example": "At first, I thought the lesson was absurd, but the teacher gave abundant examples, and the difficult idea became easy to understand.",
+    "status": "0-新词"
+  },
+  {
+    "word": "abundant",
+    "phonetic": "/əˈbʌndənt/",
+    "pos": "adj.",
+    "meaning": "大量的；丰富的",
+    "example": "At first, I thought the lesson was absurd, but the teacher gave abundant examples, and the difficult idea became easy to understand.",
+    "status": "0-新词"
+  },
+  {
+    "word": "abuse",
+    "phonetic": "/əˈbjuːz/",
+    "pos": "vt.",
+    "meaning": "滥用；虐待；辱骂",
+    "example": "We should never abuse our phones or say abusive words to others.",
+    "status": "0-新词"
+  },
+  {
+    "word": "abusive",
+    "phonetic": "/əˈbjuːsɪv/",
+    "pos": "adj.",
+    "meaning": "辱骂的；虐待的；滥用的",
+    "example": "We should never abuse our phones or say abusive words to others.",
+    "status": "0-新词"
+  },
+  {
+    "word": "academic",
+    "phonetic": "/ˌækəˈdemɪk/",
+    "pos": "adj.",
+    "meaning": "学术的；学业的",
+    "example": "My cousin does well academically, and his academic results are among the best in his school.",
+    "status": "0-新词"
+  },
+  {
+    "word": "academically",
+    "phonetic": "/ˌækəˈdemɪkli/",
+    "pos": "adv.",
+    "meaning": "学术上；学业上",
+    "example": "My cousin does well academically, and his academic results are among the best in his school.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accelerate",
+    "phonetic": "/əkˈseləreɪt/",
+    "pos": "v.",
+    "meaning": "加速；促进",
+    "example": "He told me that small steps can accelerate progress.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accent",
+    "phonetic": "/ˈæksent/",
+    "pos": "n.",
+    "meaning": "口音；腔调；重音；强调",
+    "example": "She speaks English with a soft accent, and her way of learning is accepted by everyone.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accepted",
+    "phonetic": "/əkˈseptɪd/",
+    "pos": "adj.",
+    "meaning": "公认的",
+    "example": "She speaks English with a soft accent, and her way of learning is accepted by everyone.",
+    "status": "0-新词"
+  },
+  {
+    "word": "acceptable",
+    "phonetic": "/əkˈseptəbl/",
+    "pos": "adj.",
+    "meaning": "可接受的；令人满意的",
+    "example": "The teacher said her answer was acceptable, and we all clapped for her.",
+    "status": "0-新词"
   }
 ]
