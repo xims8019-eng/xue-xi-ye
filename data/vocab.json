@@ -15358,5 +15358,245 @@
     "meaning": "可接受的；令人满意的",
     "example": "The teacher said her answer was acceptable, and we all clapped for her.",
     "status": "0-新词"
+  },
+  {
+    "word": "accessory",
+    "phonetic": "/əkˈsesəri/",
+    "pos": "n.",
+    "meaning": "配件；配饰；附件",
+    "example": "I bought a new accessory for my old guitar.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accidental",
+    "phonetic": "/ˌæksɪˈdentl/",
+    "pos": "adj.",
+    "meaning": "偶然的；意外的",
+    "example": "The meeting with the singer was accidental.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accidentally",
+    "phonetic": "/ˌæksɪˈdentəli/",
+    "pos": "adv.",
+    "meaning": "偶然地；意外地",
+    "example": "She accidentally dropped her notebook in the hall.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accommodate",
+    "phonetic": "/əˈkɒmədeɪt/",
+    "pos": "v.",
+    "meaning": "提供住处；容纳；适应",
+    "example": "Our school could accommodate fifty guests in the hall, and the accommodation for the singer was a quiet room near the library.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accommodation",
+    "phonetic": "/əˌkɒməˈdeɪʃn/",
+    "pos": "n.",
+    "meaning": "住处；住宿；和解",
+    "example": "Our school could accommodate fifty guests in the hall, and the accommodation for the singer was a quiet room near the library.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accompany",
+    "phonetic": "/əˈkʌmpəni/",
+    "pos": "vt.",
+    "meaning": "陪伴；伴随；伴奏",
+    "example": "I wanted to accompany her on the guitar.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accompaniment",
+    "phonetic": "/əˈkʌmpənimənt/",
+    "pos": "n.",
+    "meaning": "伴奏；伴随物",
+    "example": "The accompaniment was simple, but it sounded warm.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accomplish",
+    "phonetic": "/əˈkʌmplɪʃ/",
+    "pos": "vt.",
+    "meaning": "完成；实现；达到",
+    "example": "We hoped to accomplish something special that night.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accomplishment",
+    "phonetic": "/əˈkʌmplɪʃmənt/",
+    "pos": "n.",
+    "meaning": "成就；完成；才艺",
+    "example": "For me, it was a small accomplishment.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accord",
+    "phonetic": "/əˈkɔːd/",
+    "pos": "n./v.",
+    "meaning": "协议；一致；相符",
+    "example": "Our plan was in accord with the teacher's idea.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accordance",
+    "phonetic": "/əˈkɔːdns/",
+    "pos": "n.",
+    "meaning": "一致；依照",
+    "example": "In accordance with the school rules, we finished before nine.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accordingly",
+    "phonetic": "/əˈkɔːdɪŋli/",
+    "pos": "adv.",
+    "meaning": "相应地；因此",
+    "example": "Accordingly, we started the show early.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accountable",
+    "phonetic": "/əˈkaʊntəbl/",
+    "pos": "adj.",
+    "meaning": "应负责的；有责任的",
+    "example": "I was accountable for the money box.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accounting",
+    "phonetic": "/əˈkaʊntɪŋ/",
+    "pos": "n.",
+    "meaning": "会计；会计学",
+    "example": "My accounting teacher checked every coin with me.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accountant",
+    "phonetic": "/əˈkaʊntənt/",
+    "pos": "n.",
+    "meaning": "会计（师）",
+    "example": "She is not an accountant, but she is very careful.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accumulate",
+    "phonetic": "/əˈkjuːmjəleɪt/",
+    "pos": "v.",
+    "meaning": "积累；积聚",
+    "example": "Small coins can accumulate into a big sum.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accuracy",
+    "phonetic": "/ˈækjərəsi/",
+    "pos": "n.",
+    "meaning": "准确（性）；精确（度）",
+    "example": "Accuracy matters in money work.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accurate",
+    "phonetic": "/ˈækjərət/",
+    "pos": "adj.",
+    "meaning": "准确的；精确的",
+    "example": "Her record was accurate, and she counted accurately every time.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accurately",
+    "phonetic": "/ˈækjərətli/",
+    "pos": "adv.",
+    "meaning": "准确地；精确地",
+    "example": "Her record was accurate, and she counted accurately every time.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accuse",
+    "phonetic": "/əˈkjuːz/",
+    "pos": "vt.",
+    "meaning": "指责；控告",
+    "example": "After the show, a boy wanted to accuse me of losing ten yuan.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accusation",
+    "phonetic": "/ˌækjuˈzeɪʃn/",
+    "pos": "n.",
+    "meaning": "指控；指责",
+    "example": "The accusation made me angry.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accusing",
+    "phonetic": "/əˈkjuːzɪŋ/",
+    "pos": "adj.",
+    "meaning": "指责的；责备的",
+    "example": "His accusing eyes followed me all evening.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accustom",
+    "phonetic": "/əˈkʌstəm/",
+    "pos": "vt.",
+    "meaning": "使习惯于",
+    "example": "I had to accustom myself to calm answers.",
+    "status": "0-新词"
+  },
+  {
+    "word": "acceptance",
+    "phonetic": "/əkˈseptəns/",
+    "pos": "n.",
+    "meaning": "接受；接纳；认可",
+    "example": "In the end, his acceptance of my record ended the fight.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accessible",
+    "phonetic": "/əkˈsesəbl/",
+    "pos": "adj.",
+    "meaning": "易进入的；易得到的；通俗易懂的",
+    "example": "Our teacher said the record book must be accessible to everyone.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accessibility",
+    "phonetic": "/əkˌsesəˈbɪləti/",
+    "pos": "n.",
+    "meaning": "可及性；易得到",
+    "example": "The accessibility of the book made everyone trust us.",
+    "status": "0-新词"
+  },
+  {
+    "word": "accustomed",
+    "phonetic": "/əˈkʌstəmd/",
+    "pos": "adj.",
+    "meaning": "习惯的；通常的",
+    "example": "I am now accustomed to this kind of work.",
+    "status": "0-新词"
+  },
+  {
+    "word": "achievable",
+    "phonetic": "/əˈtʃiːvəbl/",
+    "pos": "adj.",
+    "meaning": "可达到的；可实现的",
+    "example": "A clear goal is achievable with small steps.",
+    "status": "0-新词"
+  },
+  {
+    "word": "achiever",
+    "phonetic": "/əˈtʃiːvə/",
+    "pos": "n.",
+    "meaning": "成功者；有成就的人",
+    "example": "I am not a great achiever yet.",
+    "status": "0-新词"
+  },
+  {
+    "word": "achievement",
+    "phonetic": "/əˈtʃiːvmənt/",
+    "pos": "n.",
+    "meaning": "成就；成绩；达到",
+    "example": "But that night was a real achievement for me.",
+    "status": "0-新词"
   }
 ]
