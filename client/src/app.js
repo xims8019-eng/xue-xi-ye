@@ -269,7 +269,7 @@ function flashCounts() {
 
 function setFlashFilter(f) {
   flashFilter = f;
-  clearReverseResume(); // 换范围就新开一轮，不恢复旧进度
+  clearAllResumes(); // 换范围就新开一轮，不恢复旧进度
   for (const [id, v] of [["flash-filter-all", "all"], ["flash-filter-new", "new"], ["flash-filter-familiar", "familiar"]]) {
     $(id).classList.toggle("active", v === f);
   }
@@ -302,25 +302,27 @@ async function ensureFlashDeck() {
     $("flash").classList.remove("hidden");
     $("flash").innerHTML = `<p>词库没加载出来，刷新页面再试一次。</p>`;
     btn.disabled = false;
-    btn.textContent = "开始刷单词";
+    btn.textContent = "开始练习";
     flashLoading = false;
     return false;
   }
   flashLoading = false;
   btn.disabled = false;
-  btn.textContent = "重新开始刷单词";
+  btn.textContent = "重新开始";
   return true;
 }
 
 async function startFlash() {
   if (!(await ensureFlashDeck())) return;
-  clearReverseResume(); // 重新开始：小测进度也一并清掉
+  clearAllResumes(); // 重新开始：小测进度也一并清掉
   flashDeck = shuffleDeck(flashFiltered());
   flashIdx = 0;
   showCurrentWordbookMode();
 }
 
-// 单词本第二种练法：看中文猜英文，按错词本小测验的样子——一轮 30 题选择题。
+// 单词本两种练法都是选择题：一轮 30 题。看中文猜英文是上面中文、
+// 下面四个英文选项；看英文猜中文是上面英文、下面四个中文选项
+// （2026-12-18 用户要求由翻卡片改成选择题）。
 // 答对的词记到待同步清单（复习记录同步），不传到错词本；换个范围或
 // 重新洗牌就新开一轮。
 // 同一天答对过的词，当天不再出题：答对一次记一次复习，同一天反复刷到
@@ -351,17 +353,12 @@ let reverseAnswered = 0;
 let reverseCorrect = 0;
 
 function showCurrentWordbookMode() {
-  if (wordbookMode === "reverse") {
-    $("flash").classList.add("hidden");
-    $("flash-bar").classList.add("hidden");
-    $("reverse").classList.remove("hidden");
-    startReverseRound();
-  } else {
-    $("reverse").classList.add("hidden");
-    $("flash").classList.remove("hidden");
-    $("flash-bar").classList.remove("hidden");
-    showFlashWord();
-  }
+  // 两种练法都是选择题（2026-12-18 用户要求看英文猜中文也改成
+  // 上面英文、下面四个中文选项），共用同一个答题容器。
+  $("flash").classList.add("hidden");
+  $("flash-bar").classList.add("hidden");
+  $("reverse").classList.remove("hidden");
+  startReverseRound();
 }
 
 async function setWordbookMode(m) {
@@ -370,7 +367,7 @@ async function setWordbookMode(m) {
   $("mode-reverse").classList.toggle("active", m === "reverse");
   if (!(await ensureFlashDeck())) return;
   // 开小测前先拉一次共享名单，另一边今天答对过的词这边也不再出。
-  if (m === "reverse") await refreshSharedSync();
+  await refreshSharedSync();
   showCurrentWordbookMode();
 }
 
@@ -379,9 +376,11 @@ async function setWordbookMode(m) {
 // 或点“再来一轮”/“重新开始”也不恢复。恢复时把后来已在别处答对的
 // 词从剩余题目里去掉，免得同一天重复记。
 const REVERSE_RESUME_KEY = "xuexiye_reverse_resume";
+const FLASH_RESUME_KEY = "xuexiye_flash_resume";
+function resumeKey() { return wordbookMode === "flash" ? FLASH_RESUME_KEY : REVERSE_RESUME_KEY; }
 function saveReverseResume(nextIdx) {
   try {
-    localStorage.setItem(REVERSE_RESUME_KEY, JSON.stringify({
+    localStorage.setItem(resumeKey(), JSON.stringify({
       date: todayStr(),
       filter: flashFilter,
       words: reverseRound.map((x) => x.word),
@@ -392,11 +391,17 @@ function saveReverseResume(nextIdx) {
   } catch (e) {}
 }
 function clearReverseResume() {
-  try { localStorage.removeItem(REVERSE_RESUME_KEY); } catch (e) {}
+  try { localStorage.removeItem(resumeKey()); } catch (e) {}
+}
+function clearAllResumes() {
+  try {
+    localStorage.removeItem(REVERSE_RESUME_KEY);
+    localStorage.removeItem(FLASH_RESUME_KEY);
+  } catch (e) {}
 }
 function loadReverseResume() {
   try {
-    const o = JSON.parse(localStorage.getItem(REVERSE_RESUME_KEY) || "null");
+    const o = JSON.parse(localStorage.getItem(resumeKey()) || "null");
     if (!o || o.date !== todayStr() || o.filter !== flashFilter) return null;
     if (!Array.isArray(o.words) || !o.words.length) return null;
     if (typeof o.idx !== "number" || o.idx < 0 || o.idx >= o.words.length) return null;
@@ -458,19 +463,35 @@ function showReverseQuestion() {
   const synonymGroups = [["remote", "far", "distant"], ["fear", "afraid"], ["reward", "prize"]];
   const isSynonym = (a, b) => synonymGroups.some((g) => g.includes(a) && g.includes(b));
   const okDistractor = (x) => x.word !== w.word && normMeaning(x.meaning) !== normMeaning(w.meaning) && !isSynonym(x.word, w.word);
+  const isFlash = wordbookMode === "flash";
   // 今天答对过的词连干扰项也不出；池子实在不够时才放宽这一条。
-  let distractors = shuffleDeck(flashDeck.filter((x) => okDistractor(x) && !todayCorrect.has(x.word))).slice(0, 3);
-  if (distractors.length < 3) {
-    const extra = shuffleDeck(flashDeck.filter((x) => okDistractor(x) && !distractors.includes(x))).slice(0, 3 - distractors.length);
-    distractors = distractors.concat(extra);
-  }
+  // 看英文猜中文时选项是中文意思，四个选项的意思互不重复。
+  const pickDistractors = (excludeToday) => {
+    const picked = [];
+    const seenMeanings = new Set([normMeaning(w.meaning)]);
+    for (const x of shuffleDeck(flashDeck.filter((x) => okDistractor(x) && (!excludeToday || !todayCorrect.has(x.word))))) {
+      if (isFlash && seenMeanings.has(normMeaning(x.meaning))) continue;
+      picked.push(x);
+      seenMeanings.add(normMeaning(x.meaning));
+      if (picked.length === 3) break;
+    }
+    return picked;
+  };
+  let distractors = pickDistractors(true);
+  if (distractors.length < 3) distractors = pickDistractors(false);
   const options = shuffleDeck([w, ...distractors]);
+  const promptHtml = isFlash
+    ? `<p class="flash-answer">选出这个英文单词对应的中文意思</p>
+    <p class="flash-word" style="font-size: 30px;">${esc(w.word)}<button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button>${w.phonetic ? ` <span class="flash-phonetic">${esc(w.phonetic)}</span>` : ""}</p>`
+    : `<p class="flash-answer">选出这个中文意思对应的英文单词</p>
+    <p class="flash-word" style="font-size: 30px;">${esc(w.pos || "")} ${esc(w.meaning || "")}</p>`;
+  const optionText = (o) => (isFlash ? `${esc(o.pos || "")} ${esc(o.meaning || "")}` : esc(o.word));
   $("reverse").innerHTML = `<p class="muted">小测验 · 第 ${reverseQIdx + 1} / ${reverseRound.length} 题 · 已答对 ${reverseCorrect} 个</p>
-    <p class="flash-answer">选出这个中文意思对应的英文单词</p>
-    <p class="flash-word" style="font-size: 30px;">${esc(w.pos || "")} ${esc(w.meaning || "")}</p>
-    <div class="reverse-opts">${options.map((o) => `<button type="button" class="quiz-option" data-word="${esc(o.word)}">${esc(o.word)}</button>`).join("")}</div>
+    ${promptHtml}
+    <div class="reverse-opts">${options.map((o) => `<button type="button" class="quiz-option" data-word="${esc(o.word)}">${optionText(o)}</button>`).join("")}</div>
     <p id="reverse-feedback" class="quiz-answer hidden"></p>
     <p class="quiz-btns hidden" id="reverse-next"><button id="reverse-next-btn" type="button">下一题</button></p>`;
+  bindSpeakButtons($("reverse"));
   $("reverse").querySelectorAll(".quiz-option").forEach((btn) => {
     btn.addEventListener("click", () => {
       const right = btn.dataset.word === w.word;
@@ -518,7 +539,7 @@ function nextReverse() {
 }
 
 // 复习记录同步：选择题答对一次，就给这个词记一次复习（词库复习次数 +1，
-// 下次复测日期按公式顺延）；答错不记，翻卡片不记。复制清单发给 Muse
+// 下次复测日期按公式顺延）；答错不记。两种练法都是选择题，答对都记。复制清单发给 Muse
 // 写回词库，用户自己过目，不自动写。
 // 清单不会再忘清：点“复制同步清单”只复制这次新答对的词，复制成功就
 // 自动清空这份清单；复制过的词会留一份备份（backup）以备找回，但备份
@@ -611,8 +632,8 @@ function renderSyncPanel() {
     ? "共享模式：和侧边栏共用一份名单，换设备练不重复。"
     : "本机模式：名单只存在这个浏览器里，不和任何人共用。";
   $("sync-desc").textContent = isOwner
-    ? "只有选择题答对才记一次复习，答错不记，翻卡片也不记。答对的词先记在这里，复制清单发给我，我写回词库（复习次数 +1，下次复测日期按公式顺延），再重新导给单词本。清单两边共用一份：侧边栏和独立网站、电脑和手机答对的词都记在同一份里，今天答对过的词换个地方练也不会再出。"
-    : "只有选择题答对才记一次复习，答错不记，翻卡片也不记。答对的词记在下面清单里，今天答对过的词当天不再出。";
+    ? "选择题答对才记一次复习，答错不记。答对的词先记在这里，复制清单发给我，我写回词库（复习次数 +1，下次复测日期按公式顺延），再重新导给单词本。清单两边共用一份：侧边栏和独立网站、电脑和手机答对的词都记在同一份里，今天答对过的词换个地方练也不会再出。"
+    : "选择题答对才记一次复习，答错不记。答对的词记在下面清单里，今天答对过的词当天不再出。";
   $("sync-list").textContent = total ? grouped.map(([w, n]) => (n > 1 ? `${w}×${n}` : w)).join("、") : "还没有待同步的词。";
   $("sync-backup").textContent = syncBackup.length
     ? (isOwner
@@ -802,52 +823,6 @@ function wordSizeClass(word) {
   if (n >= 14) return " xlong";
   if (n >= 12) return " long";
   return "";
-}
-
-function showFlashWord() {
-  if (!flashDeck.length) {
-    $("flash").innerHTML = `<p>这个范围里没有词。</p>`;
-    return;
-  }
-  if (flashIdx >= flashDeck.length) {
-    flashDeck = shuffleDeck(flashDeck);
-    flashIdx = 0;
-  }
-  const w = flashDeck[flashIdx];
-  $("flash-progress").textContent = `第 ${flashIdx + 1} / ${flashDeck.length} 个，还剩 ${flashDeck.length - flashIdx - 1} 个`;
-  $("flash-bar-fill").style.width = `${Math.round(((flashIdx + 1) / flashDeck.length) * 100)}%`;
-  $("flash").innerHTML = `<div class="flash-card" id="flash-card">
-      <div class="flash-inner" id="flash-inner">
-        <div class="flash-face flash-front">
-          <p class="flash-word${wordSizeClass(w.word)}">${esc(w.word)}<button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button></p>
-          ${w.phonetic ? `<p class="flash-phonetic">${esc(w.phonetic)}</p>` : ""}
-          <p class="flash-hint">点卡片看释义，左滑换下一个，点 🔊 听发音</p>
-        </div>
-        <div class="flash-face flash-back">
-          ${w.phonetic ? `<p class="flash-phonetic">${esc(w.phonetic)}<button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button></p>` : ""}
-          <p class="flash-answer">${esc(w.pos || "")} ${esc(w.meaning || "")}</p>
-          ${w.example ? `<p class="flash-example">${boldExample(w.example, w.word)}</p>` : ""}
-        </div>
-      </div>
-    </div>
-    <p class="quiz-btns" style="margin-top: 12px;">
-      <button id="flash-next" type="button">下一个</button>
-    </p>`;
-  bindSpeakButtons($("flash"));
-  const inner = $("flash-inner");
-  $("flash-card").addEventListener("click", () => inner.classList.toggle("flipped"));
-  let touchX = null;
-  $("flash-card").addEventListener("touchstart", (e) => { touchX = e.changedTouches[0].clientX; }, { passive: true });
-  $("flash-card").addEventListener("touchend", (e) => {
-    if (touchX === null) return;
-    const dx = e.changedTouches[0].clientX - touchX;
-    touchX = null;
-    if (dx < -50) { flashIdx++; showFlashWord(); }
-  }, { passive: true });
-  $("flash-next").addEventListener("click", () => {
-    flashIdx++;
-    showFlashWord();
-  });
 }
 
 async function load() {
