@@ -15598,5 +15598,245 @@
     "meaning": "成就；成绩；达到",
     "example": "But that night was a real achievement for me.",
     "status": "0-新词"
+  },
+  {
+    "word": "acid",
+    "phonetic": "/ˈæsɪd/",
+    "pos": "n./adj.",
+    "meaning": "酸；酸的；尖刻的",
+    "example": "He was an old farmer, and he had to acknowledge a hard fact: the soil on his land had too much acid in it.",
+    "status": "0-新词"
+  },
+  {
+    "word": "acidity",
+    "phonetic": "/əˈsɪdəti/",
+    "pos": "n.",
+    "meaning": "酸性；尖刻",
+    "example": "The acidity was so high that his vegetables grew slowly.",
+    "status": "0-新词"
+  },
+  {
+    "word": "acknowledge",
+    "phonetic": "/əkˈnɒlɪdʒ/",
+    "pos": "v.",
+    "meaning": "承认；感谢",
+    "example": "He was an old farmer, and he had to acknowledge a hard fact: the soil on his land had too much acid in it.",
+    "status": "0-新词"
+  },
+  {
+    "word": "acknowledgement",
+    "phonetic": "/əkˈnɒlɪdʒmənt/",
+    "pos": "n.",
+    "meaning": "承认；感谢",
+    "example": "I sent him a short letter of acknowledgement after he taught me how to test the soil.",
+    "status": "0-新词"
+  },
+  {
+    "word": "acquaintance",
+    "phonetic": "/əˈkweɪntəns/",
+    "pos": "n.",
+    "meaning": "熟人；认识",
+    "example": "Last spring, I made an acquaintance at a small farm near my school.",
+    "status": "0-新词"
+  },
+  {
+    "word": "acquire",
+    "phonetic": "/əˈkwaɪə(r)/",
+    "pos": "v.",
+    "meaning": "获得；购得",
+    "example": "He wanted to acquire one more acre of land, but the acquisition would cost almost all his money.",
+    "status": "0-新词"
+  },
+  {
+    "word": "acquisition",
+    "phonetic": "/ˌækwɪˈzɪʃn/",
+    "pos": "n.",
+    "meaning": "获得；收购",
+    "example": "He wanted to acquire one more acre of land, but the acquisition would cost almost all his money.",
+    "status": "0-新词"
+  },
+  {
+    "word": "acre",
+    "phonetic": "/ˈeɪkə(r)/",
+    "pos": "n.",
+    "meaning": "英亩",
+    "example": "He wanted to acquire one more acre of land, but the acquisition would cost almost all his money.",
+    "status": "0-新词"
+  },
+  {
+    "word": "acrobatics",
+    "phonetic": "/ˌækrəˈbætɪks/",
+    "pos": "n.",
+    "meaning": "杂技",
+    "example": "Every summer, children from the village would perform acrobatics there, and people would come to watch.",
+    "status": "0-新词"
+  },
+  {
+    "word": "acting",
+    "phonetic": "/ˈæktɪŋ/",
+    "pos": "n.",
+    "meaning": "表演；演技",
+    "example": "His daughter loved acting, and she was also an activist for clean rivers.",
+    "status": "0-新词"
+  },
+  {
+    "word": "activate",
+    "phonetic": "/ˈæktɪveɪt/",
+    "pos": "v.",
+    "meaning": "启动；激活",
+    "example": "When she pressed a button to activate the lights on the stage, the whole village seemed to wake up.",
+    "status": "0-新词"
+  },
+  {
+    "word": "activist",
+    "phonetic": "/ˈæktɪvɪst/",
+    "pos": "n.",
+    "meaning": "积极分子；活动家",
+    "example": "His daughter loved acting, and she was also an activist for clean rivers.",
+    "status": "0-新词"
+  },
+  {
+    "word": "actively",
+    "phonetic": "/ˈæktɪvli/",
+    "pos": "adv.",
+    "meaning": "积极地；主动地",
+    "example": "She would actively invite students to join her.",
+    "status": "0-新词"
+  },
+  {
+    "word": "actual",
+    "phonetic": "/ˈæktʃuəl/",
+    "pos": "adj.",
+    "meaning": "实际的；真实的",
+    "example": "The actual problem was acute: the river was getting dirty, and the farm had to adapt.",
+    "status": "0-新词"
+  },
+  {
+    "word": "acute",
+    "phonetic": "/əˈkjuːt/",
+    "pos": "adj.",
+    "meaning": "严重的；极度的；敏锐的",
+    "example": "The actual problem was acute: the river was getting dirty, and the farm had to adapt.",
+    "status": "0-新词"
+  },
+  {
+    "word": "adapt",
+    "phonetic": "/əˈdæpt/",
+    "pos": "v.",
+    "meaning": "适应；改编；调整",
+    "example": "The actual problem was acute: the river was getting dirty, and the farm had to adapt.",
+    "status": "0-新词"
+  },
+  {
+    "word": "adaptation",
+    "phonetic": "/ˌædæpˈteɪʃn/",
+    "pos": "n.",
+    "meaning": "适应；改编",
+    "example": "Her adaptation plan was simple.",
+    "status": "0-新词"
+  },
+  {
+    "word": "added",
+    "phonetic": "/ˈædɪd/",
+    "pos": "adj.",
+    "meaning": "额外的；附加的",
+    "example": "Then she added one more rule: no phones during dinner.",
+    "status": "0-新词"
+  },
+  {
+    "word": "addictive",
+    "phonetic": "/əˈdɪktɪv/",
+    "pos": "adj.",
+    "meaning": "使人上瘾的",
+    "example": "She warned us that phone games can be addictive.",
+    "status": "0-新词"
+  },
+  {
+    "word": "addict",
+    "phonetic": "/ˈædɪkt/",
+    "pos": "n.",
+    "meaning": "入迷的人；瘾君子",
+    "example": "Her younger brother was a game addict, and he was addicted to his phone day and night.",
+    "status": "0-新词"
+  },
+  {
+    "word": "addicted",
+    "phonetic": "/əˈdɪktɪd/",
+    "pos": "adj.",
+    "meaning": "上瘾的；入迷的",
+    "example": "Her younger brother was a game addict, and he was addicted to his phone day and night.",
+    "status": "0-新词"
+  },
+  {
+    "word": "addiction",
+    "phonetic": "/əˈdɪkʃn/",
+    "pos": "n.",
+    "meaning": "瘾；沉溺",
+    "example": "'This addiction will steal your time,' she said.",
+    "status": "0-新词"
+  },
+  {
+    "word": "addition",
+    "phonetic": "/əˈdɪʃn/",
+    "pos": "n.",
+    "meaning": "添加；附加物",
+    "example": "In addition to the stage, they built a small library.",
+    "status": "0-新词"
+  },
+  {
+    "word": "additional",
+    "phonetic": "/əˈdɪʃənl/",
+    "pos": "adj.",
+    "meaning": "额外的；附加的",
+    "example": "The additional room held old books and maps.",
+    "status": "0-新词"
+  },
+  {
+    "word": "additionally",
+    "phonetic": "/əˈdɪʃənəli/",
+    "pos": "adv.",
+    "meaning": "此外；另外",
+    "example": "Additionally, every book had a name card, so each addressee could find the right book quickly.",
+    "status": "0-新词"
+  },
+  {
+    "word": "addressee",
+    "phonetic": "/ˌædreˈsiː/",
+    "pos": "n.",
+    "meaning": "收信人；收件人",
+    "example": "Additionally, every book had a name card, so each addressee could find the right book quickly.",
+    "status": "0-新词"
+  },
+  {
+    "word": "adequate",
+    "phonetic": "/ˈædɪkwət/",
+    "pos": "adj.",
+    "meaning": "足够的；适当的",
+    "example": "By autumn, the farm had adequate water again, and the vegetables grew adequately.",
+    "status": "0-新词"
+  },
+  {
+    "word": "adequately",
+    "phonetic": "/ˈædɪkwətli/",
+    "pos": "adv.",
+    "meaning": "充分地；足够地",
+    "example": "By autumn, the farm had adequate water again, and the vegetables grew adequately.",
+    "status": "0-新词"
+  },
+  {
+    "word": "adjust",
+    "phonetic": "/əˈdʒʌst/",
+    "pos": "v.",
+    "meaning": "调整；适应",
+    "example": "The old farmer could adjust the new gate with one hand because it was adjustable.",
+    "status": "0-新词"
+  },
+  {
+    "word": "adjustable",
+    "phonetic": "/əˈdʒʌstəbl/",
+    "pos": "adj.",
+    "meaning": "可调整的",
+    "example": "The old farmer could adjust the new gate with one hand because it was adjustable.",
+    "status": "0-新词"
   }
 ]
