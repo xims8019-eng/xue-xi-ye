@@ -15838,5 +15838,37 @@
     "meaning": "可调整的",
     "example": "The old farmer could adjust the new gate with one hand because it was adjustable.",
     "status": "0-新词"
+  },
+  {
+    "word": "adjustment",
+    "phonetic": "/əˈdʒʌstmənt/",
+    "pos": "n.",
+    "meaning": "调节；调整",
+    "example": "A small adjustment to the plan made the whole day easier.",
+    "status": "0-新词"
+  },
+  {
+    "word": "administer",
+    "phonetic": "/ədˈmɪnɪstə(r)/",
+    "pos": "v.",
+    "meaning": "管理；施行",
+    "example": "The school will administer the test on Friday morning.",
+    "status": "0-新词"
+  },
+  {
+    "word": "administrator",
+    "phonetic": "/ədˈmɪnɪstreɪtə(r)/",
+    "pos": "n.",
+    "meaning": "行政人员；管理者",
+    "example": "The administrator answered our questions about the new rules.",
+    "status": "0-新词"
+  },
+  {
+    "word": "administration",
+    "phonetic": "/ədˌmɪnɪˈstreɪʃn/",
+    "pos": "n.",
+    "meaning": "管理；行政",
+    "example": "Good administration keeps a big school running well.",
+    "status": "0-新词"
   }
 ]
