@@ -3457,7 +3457,7 @@
  },
  {
   "word": "protect",
-  "phonetic": "/prə'tekt/",
+  "phonetic": "/prəˈtekt/",
   "pos": "v.",
   "meaning": "保护，防护",
   "example": "We must protect our eyes every day.",
@@ -3465,7 +3465,7 @@
  },
  {
   "word": "approach",
-  "phonetic": "/ə'proʊtʃ/",
+  "phonetic": "/əˈproʊtʃ/",
   "pos": "n.",
   "meaning": "方法，途径；接近",
   "example": "We need a new approach to this task.",
@@ -3481,7 +3481,7 @@
  },
  {
   "word": "occur",
-  "phonetic": "/ə'kɜ:r/",
+  "phonetic": "/əˈkɜːr/",
   "pos": "vi.",
   "meaning": "发生，出现；存在",
   "example": "Accidents can occur at any time.",
@@ -3489,7 +3489,7 @@
  },
  {
   "word": "popular",
-  "phonetic": "/'pɑ:pjələr/",
+  "phonetic": "/ˈpɑːpjələr/",
   "pos": "adj.",
   "meaning": "大众的，受欢迎的",
   "example": "This music is very popular now.",
@@ -3497,7 +3497,7 @@
  },
  {
   "word": "knowledge",
-  "phonetic": "/'nɑ:lɪdʒ/",
+  "phonetic": "/ˈnɑːlɪdʒ/",
   "pos": "n.",
   "meaning": "知识，学识",
   "example": "Books help us gain knowledge.",
@@ -3505,7 +3505,7 @@
  },
  {
   "word": "user",
-  "phonetic": "/'ju:zər/",
+  "phonetic": "/ˈjuːzər/",
   "pos": "n.",
   "meaning": "用户，使用者",
   "example": "Every user has an active account.",
@@ -3513,7 +3513,7 @@
  },
  {
   "word": "surf",
-  "phonetic": "/sɜ:rf/",
+  "phonetic": "/sɜːrf/",
   "pos": "v.",
   "meaning": "在……上冲浪；浏览",
   "example": "I often surf the web for study notes.",
@@ -3529,7 +3529,7 @@
  },
  {
   "word": "biology",
-  "phonetic": "/baɪ'ɑ:lədʒi/",
+  "phonetic": "/baɪˈɑːlədʒi/",
   "pos": "n.",
   "meaning": "生物学",
   "example": "Biology is an interesting science.",
@@ -3537,7 +3537,7 @@
  },
  {
   "word": "intelligence",
-  "phonetic": "/ɪn'telɪdʒəns/",
+  "phonetic": "/ɪnˈtelɪdʒəns/",
   "pos": "n.",
   "meaning": "智力，智慧；情报",
   "example": "Human intelligence solves complex problems.",
@@ -3545,7 +3545,7 @@
  },
  {
   "word": "dozen",
-  "phonetic": "/'dʌzn/",
+  "phonetic": "/ˈdʌzn/",
   "pos": "n.",
   "meaning": "一打，许多",
   "example": "He bought a dozen fresh eggs.",
@@ -3561,7 +3561,7 @@
  },
  {
   "word": "silver",
-  "phonetic": "/'sɪlvər/",
+  "phonetic": "/ˈsɪlvər/",
   "pos": "adj./n.",
   "meaning": "银色的；银",
   "example": "She wore a shiny silver ring.",
@@ -3569,7 +3569,7 @@
  },
  {
   "word": "born",
-  "phonetic": "/bɔ:rn/",
+  "phonetic": "/bɔːrn/",
   "pos": "v.",
   "meaning": "出生，出世",
   "example": "He was born in a beautiful city.",
@@ -3577,7 +3577,7 @@
  },
  {
   "word": "marriage",
-  "phonetic": "/'mærɪdʒ/",
+  "phonetic": "/ˈmærɪdʒ/",
   "pos": "n.",
   "meaning": "婚姻，婚礼",
   "example": "They celebrated their happy marriage.",
@@ -3585,7 +3585,7 @@
  },
  {
   "word": "bamboo",
-  "phonetic": "/bæm'bu:/",
+  "phonetic": "/bæmˈbuː/",
   "pos": "n.",
   "meaning": "竹子",
   "example": "Pandas like eating green bamboo.",
@@ -3593,7 +3593,7 @@
  },
  {
   "word": "Westerner",
-  "phonetic": "/'westərnər/",
+  "phonetic": "/ˈwestərnər/",
   "pos": "n.",
   "meaning": "西方人",
   "example": "He met a friendly Westerner.",
@@ -3601,7 +3601,7 @@
  },
  {
   "word": "climate",
-  "phonetic": "/'klaɪmət/",
+  "phonetic": "/ˈklaɪmət/",
   "pos": "n.",
   "meaning": "气候；氛围",
   "example": "The climate here is warm and wet.",
@@ -3609,7 +3609,7 @@
  },
  {
   "word": "article",
-  "phonetic": "/'ɑ:rtɪkl/",
+  "phonetic": "/ˈɑːrtɪkl/",
   "pos": "n.",
   "meaning": "文章，物品",
   "example": "I read an inspiring article today.",
@@ -3617,7 +3617,7 @@
  },
  {
   "word": "shoot",
-  "phonetic": "/ʃu:t/",
+  "phonetic": "/ʃuːt/",
   "pos": "v.",
   "meaning": "开枪，枪击；拍摄",
   "example": "He learned how to shoot videos.",
@@ -3625,7 +3625,7 @@
  },
  {
   "word": "east",
-  "phonetic": "/i:st/",
+  "phonetic": "/iːst/",
   "pos": "n./adj.",
   "meaning": "东方，东部的",
   "example": "The sun rises in the east.",
@@ -3641,7 +3641,7 @@
  },
  {
   "word": "scene",
-  "phonetic": "/si:n/",
+  "phonetic": "/siːn/",
   "pos": "n.",
   "meaning": "现场，场景，景色",
   "example": "The opening scene was dramatic.",
@@ -3649,7 +3649,7 @@
  },
  {
   "word": "stock",
-  "phonetic": "/stɑ:k/",
+  "phonetic": "/stɑːk/",
   "pos": "n.",
   "meaning": "存货商品，储备",
   "example": "The store has paper in stock.",
@@ -3665,7 +3665,7 @@
  },
  {
   "word": "beyond",
-  "phonetic": "/bɪ'jɑ:nd/",
+  "phonetic": "/bɪˈjɑːnd/",
   "pos": "prep.",
   "meaning": "超过，在……之外",
   "example": "The village lies beyond those hills.",
@@ -3673,7 +3673,7 @@
  },
  {
   "word": "terrific",
-  "phonetic": "/tə'rɪfɪk/",
+  "phonetic": "/təˈrɪfɪk/",
   "pos": "adj.",
   "meaning": "极好的",
   "example": "We had a terrific time yesterday.",
@@ -3697,7 +3697,7 @@
  },
  {
   "word": "biscuit",
-  "phonetic": "/'bɪskɪt/",
+  "phonetic": "/ˈbɪskɪt/",
   "pos": "n.",
   "meaning": "饼干",
   "example": "He enjoyed tea with a biscuit.",
@@ -3705,7 +3705,7 @@
  },
  {
   "word": "electronics",
-  "phonetic": "/ɪˌlek'trɑ:nɪks/",
+  "phonetic": "/ɪˌlekˈtrɑːnɪks/",
   "pos": "n.",
   "meaning": "电子学",
   "example": "He is interested in modern electronics.",
@@ -3713,7 +3713,7 @@
  },
  {
   "word": "suit",
-  "phonetic": "/su:t/",
+  "phonetic": "/suːt/",
   "pos": "n.",
   "meaning": "西服，套装",
   "example": "He wore a neat dark suit.",
@@ -3721,7 +3721,7 @@
  },
  {
   "word": "hungry",
-  "phonetic": "/'hʌŋɡri/",
+  "phonetic": "/ˈhʌŋɡri/",
   "pos": "adj.",
   "meaning": "饥饿的",
   "example": "The boy felt hungry after school.",
@@ -3729,7 +3729,7 @@
  },
  {
   "word": "festival",
-  "phonetic": "/'festɪvl/",
+  "phonetic": "/ˈfestɪvl/",
   "pos": "n.",
   "meaning": "节日",
   "example": "Spring is a time for festival.",
@@ -3737,7 +3737,7 @@
  },
  {
   "word": "picture",
-  "phonetic": "/'pɪktʃər/",
+  "phonetic": "/ˈpɪktʃər/",
   "pos": "n.",
   "meaning": "照片，图片",
   "example": "She took a clear picture here.",
@@ -3745,7 +3745,7 @@
  },
  {
   "word": "expose",
-  "phonetic": "/ɪk'spoʊz/",
+  "phonetic": "/ɪkˈspoʊz/",
   "pos": "vt.",
   "meaning": "使遭受",
   "example": "Do not expose skin to sun.",
@@ -3753,7 +3753,7 @@
  },
  {
   "word": "bored",
-  "phonetic": "/bɔ:rd/",
+  "phonetic": "/bɔːrd/",
   "pos": "adj.",
   "meaning": "感到无聊的",
   "example": "The students felt bored in class.",
@@ -3769,7 +3769,7 @@
  },
  {
   "word": "lovely",
-  "phonetic": "/'lʌvli/",
+  "phonetic": "/ˈlʌvli/",
   "pos": "adj.",
   "meaning": "美丽的",
   "example": "We spent a lovely afternoon together.",
@@ -3785,7 +3785,7 @@
  },
  {
   "word": "individual",
-  "phonetic": "/ˌɪndɪ'vɪdʒuəl/",
+  "phonetic": "/ˌɪndɪˈvɪdʒuəl/",
   "pos": "n.",
   "meaning": "个人",
   "example": "Every individual has unique skills.",
@@ -3793,7 +3793,7 @@
  },
  {
   "word": "quality",
-  "phonetic": "/'kwɑ:ləti/",
+  "phonetic": "/ˈkwɑːləti/",
   "pos": "n.",
   "meaning": "质量，优质",
   "example": "They always focus on product quality.",
@@ -3801,7 +3801,7 @@
  },
  {
   "word": "identify",
-  "phonetic": "/aɪ'dentɪfaɪ/",
+  "phonetic": "/aɪˈdentɪfaɪ/",
   "pos": "v.",
   "meaning": "识别",
   "example": "He can identify different birds easily.",
@@ -3809,7 +3809,7 @@
  },
  {
   "word": "determine",
-  "phonetic": "/dɪ'tɜ:rmɪn/",
+  "phonetic": "/dɪˈtɜːrmɪn/",
   "pos": "v.",
   "meaning": "确定",
   "example": "Your habits determine your future path.",
@@ -3817,7 +3817,7 @@
  },
  {
   "word": "prepare",
-  "phonetic": "/prɪ'per/",
+  "phonetic": "/prɪˈper/",
   "pos": "v.",
   "meaning": "准备",
   "example": "We need to prepare for lunch.",
@@ -3825,7 +3825,7 @@
  },
  {
   "word": "disease",
-  "phonetic": "/dɪ'zi:z/",
+  "phonetic": "/dɪˈziːz/",
   "pos": "n.",
   "meaning": "疾病",
   "example": "Regular exercise prevents heart disease.",
@@ -3833,7 +3833,7 @@
  },
  {
   "word": "whatever",
-  "phonetic": "/wət'evər/",
+  "phonetic": "/wətˈevər/",
   "pos": "det.",
   "meaning": "任何事物",
   "example": "Do whatever helps you learn best.",
@@ -3849,7 +3849,7 @@
  },
  {
   "word": "particularly",
-  "phonetic": "/pər'tɪkjələrli/",
+  "phonetic": "/pərˈtɪkjələrli/",
   "pos": "adv.",
   "meaning": "尤其",
   "example": "I love fruit, particularly sweet apples.",
@@ -3857,7 +3857,7 @@
  },
  {
   "word": "amount",
-  "phonetic": "/ə'maʊnt/",
+  "phonetic": "/əˈmaʊnt/",
   "pos": "n.",
   "meaning": "数量",
   "example": "A large amount of work remains.",
@@ -3865,7 +3865,7 @@
  },
  {
   "word": "ability",
-  "phonetic": "/ə'bɪləti/",
+  "phonetic": "/əˈbɪləti/",
   "pos": "n.",
   "meaning": "能力，技能",
   "example": "She showed great ability in math.",
@@ -3881,7 +3881,7 @@
  },
  {
   "word": "indicate",
-  "phonetic": "/'ɪndɪkeɪt/",
+  "phonetic": "/ˈɪndɪkeɪt/",
   "pos": "v.",
   "meaning": "表明",
   "example": "Recent tests indicate clear progress.",
@@ -3897,7 +3897,7 @@
  },
  {
   "word": "wonder",
-  "phonetic": "/'wʌndər/",
+  "phonetic": "/ˈwʌndər/",
   "pos": "v.",
   "meaning": "思索，请问",
   "example": "I wonder why he is late.",
@@ -3905,7 +3905,7 @@
  },
  {
   "word": "attack",
-  "phonetic": "/ə'tæk/",
+  "phonetic": "/əˈtæk/",
   "pos": "n.",
   "meaning": "攻击，进攻",
   "example": "The army launched a quick attack.",
@@ -3913,7 +3913,7 @@
  },
  {
   "word": "thirsty",
-  "phonetic": "/'θɜ:rsti/",
+  "phonetic": "/ˈθɜːrsti/",
   "pos": "adj.",
   "meaning": "口渴的",
   "example": "He felt thirsty after running.",
@@ -3921,7 +3921,7 @@
  },
  {
   "word": "cinema",
-  "phonetic": "/'sɪnəmə/",
+  "phonetic": "/ˈsɪnəmə/",
   "pos": "n.",
   "meaning": "电影院",
   "example": "We watched a movie at the cinema.",
@@ -3929,7 +3929,7 @@
  },
  {
   "word": "hero",
-  "phonetic": "/'hɪroʊ/",
+  "phonetic": "/ˈhɪroʊ/",
   "pos": "n.",
   "meaning": "英雄",
   "example": "He became a national hero.",
@@ -3937,7 +3937,7 @@
  },
  {
   "word": "compare",
-  "phonetic": "/kəm'per/",
+  "phonetic": "/kəmˈper/",
   "pos": "v.",
   "meaning": "比较",
   "example": "Compare these two options carefully.",
@@ -3945,7 +3945,7 @@
  },
  {
   "word": "start",
-  "phonetic": "/stɑ:rt/",
+  "phonetic": "/stɑːrt/",
   "pos": "v.",
   "meaning": "开始，发生",
   "example": "The class will start soon.",
@@ -3953,7 +3953,7 @@
  },
  {
   "word": "connection",
-  "phonetic": "/kə'nekʃn/",
+  "phonetic": "/kəˈnekʃn/",
   "pos": "n.",
   "meaning": "联系",
   "example": "There is a close connection between them.",
@@ -3961,7 +3961,7 @@
  },
  {
   "word": "usual",
-  "phonetic": "/'ju:ʒuəl/",
+  "phonetic": "/ˈjuːʒuəl/",
   "pos": "adj.",
   "meaning": "通常的",
   "example": "He arrived at the usual time.",
@@ -3969,7 +3969,7 @@
  },
  {
   "word": "foundation",
-  "phonetic": "/faʊn'deɪʃn/",
+  "phonetic": "/faʊnˈdeɪʃn/",
   "pos": "n.",
   "meaning": "基金会",
   "example": "She works for a charity foundation.",
@@ -3985,7 +3985,7 @@
  },
  {
   "word": "storm",
-  "phonetic": "/stɔ:rm/",
+  "phonetic": "/stɔːrm/",
   "pos": "n.",
   "meaning": "暴风雨",
   "example": "A heavy storm hit the coast.",
@@ -3993,7 +3993,7 @@
  },
  {
   "word": "presence",
-  "phonetic": "/'prezns/",
+  "phonetic": "/ˈprezns/",
   "pos": "n.",
   "meaning": "出席，存在",
   "example": "Your presence here is important.",
@@ -4001,7 +4001,7 @@
  },
  {
   "word": "first",
-  "phonetic": "/fɜ:rst/",
+  "phonetic": "/fɜːrst/",
   "pos": "det.",
   "meaning": "第一",
   "example": "This is his first trip abroad.",
@@ -4009,7 +4009,7 @@
  },
  {
   "word": "impossible",
-  "phonetic": "/ɪm'pɑ:səbl/",
+  "phonetic": "/ɪmˈpɑːsəbl/",
   "pos": "adj.",
   "meaning": "不可能",
   "example": "Nothing is impossible if you try.",
@@ -4017,7 +4017,7 @@
  },
  {
   "word": "region",
-  "phonetic": "/'ri:dʒən/",
+  "phonetic": "/ˈriːdʒən/",
   "pos": "n.",
   "meaning": "区域，地区",
   "example": "It is a peaceful rural region.",
@@ -4025,7 +4025,7 @@
  },
  {
   "word": "television",
-  "phonetic": "/'telɪvɪʒn/",
+  "phonetic": "/ˈtelɪvɪʒn/",
   "pos": "n.",
   "meaning": "电视台；电视",
   "example": "He watched the news on television.",
@@ -4033,7 +4033,7 @@
  },
  {
   "word": "pretty",
-  "phonetic": "/'prɪti/",
+  "phonetic": "/ˈprɪti/",
   "pos": "adv./adj.",
   "meaning": "相当；好看的",
   "example": "The weather is pretty good today.",
@@ -4049,7 +4049,7 @@
  },
  {
   "word": "physical",
-  "phonetic": "/'fɪzɪkl/",
+  "phonetic": "/ˈfɪzɪkl/",
   "pos": "adj.",
   "meaning": "身体的",
   "example": "Physical exercise keeps you healthy.",
@@ -4073,7 +4073,7 @@
  },
  {
   "word": "airport",
-  "phonetic": "/'erpɔ:rt/",
+  "phonetic": "/ˈerpɔːrt/",
   "pos": "n.",
   "meaning": "机场",
   "example": "We arrived at the airport on time.",
@@ -4089,7 +4089,7 @@
  },
  {
   "word": "crop",
-  "phonetic": "/krɑ:p/",
+  "phonetic": "/krɑːp/",
   "pos": "n.",
   "meaning": "作物，庄稼",
   "example": "Rice is an important food crop.",
@@ -4097,7 +4097,7 @@
  },
  {
   "word": "playground",
-  "phonetic": "/'pleɪgraʊnd/",
+  "phonetic": "/ˈpleɪgraʊnd/",
   "pos": "n.",
   "meaning": "游乐场",
   "example": "Children are playing in the playground.",
@@ -4105,7 +4105,7 @@
  },
  {
   "word": "plenty",
-  "phonetic": "/'plenti/",
+  "phonetic": "/ˈplenti/",
   "pos": "pron.",
   "meaning": "大量，丰富",
   "example": "We have plenty of fresh water.",
@@ -4113,7 +4113,7 @@
  },
  {
   "word": "anymore",
-  "phonetic": "/ˌeni'mɔ:r/",
+  "phonetic": "/ˌeniˈmɔːr/",
   "pos": "adv.",
   "meaning": "(不)再，也",
   "example": "He does not live here anymore.",
@@ -4121,7 +4121,7 @@
  },
  {
   "word": "criminal",
-  "phonetic": "/'krɪmɪnl/",
+  "phonetic": "/ˈkrɪmɪnl/",
   "pos": "adj./n.",
   "meaning": "犯罪的；罪犯",
   "example": "The police caught the dangerous criminal.",
@@ -4129,7 +4129,7 @@
  },
  {
   "word": "fire",
-  "phonetic": "/'faɪər/",
+  "phonetic": "/ˈfaɪər/",
   "pos": "n.",
   "meaning": "火，失火",
   "example": "Be careful with open fire here.",
@@ -4137,7 +4137,7 @@
  },
  {
   "word": "November",
-  "phonetic": "/noʊ'vembər/",
+  "phonetic": "/noʊˈvembər/",
   "pos": "n.",
   "meaning": "十一月",
   "example": "Leaves turn yellow in November.",
@@ -4145,7 +4145,7 @@
  },
  {
   "word": "danger",
-  "phonetic": "/'deɪndʒər/",
+  "phonetic": "/ˈdeɪndʒər/",
   "pos": "n.",
   "meaning": "危险，可能性",
   "example": "He was completely out of danger.",
@@ -4153,7 +4153,7 @@
  },
  {
   "word": "narrow",
-  "phonetic": "/'næroʊ/",
+  "phonetic": "/ˈnæroʊ/",
   "pos": "adj.",
   "meaning": "狭窄的",
   "example": "They walked down a narrow street.",
@@ -4161,7 +4161,7 @@
  },
  {
   "word": "meal",
-  "phonetic": "/mi:l/",
+  "phonetic": "/miːl/",
   "pos": "n.",
   "meaning": "一餐，一顿饭的",
   "example": "Breakfast is the most important meal.",
@@ -4169,7 +4169,7 @@
  },
  {
   "word": "hopeful",
-  "phonetic": "/'hoʊpfl/",
+  "phonetic": "/ˈhoʊpfl/",
   "pos": "adj.",
   "meaning": "怀有希望的",
   "example": "She remains hopeful about the future.",
@@ -4177,7 +4177,7 @@
  },
  {
   "word": "general",
-  "phonetic": "/'dʒenrəl/",
+  "phonetic": "/ˈdʒenrəl/",
   "pos": "adj.",
   "meaning": "普遍的，大致的",
   "example": "This is a matter of general interest.",
@@ -4185,7 +4185,7 @@
  },
  {
   "word": "feeling",
-  "phonetic": "/'fi:lɪŋ/",
+  "phonetic": "/ˈfiːlɪŋ/",
   "pos": "n.",
   "meaning": "感情；感触",
   "example": "I had a strange feeling today.",
@@ -4193,7 +4193,7 @@
  },
  {
   "word": "standard",
-  "phonetic": "/'stændərd/",
+  "phonetic": "/ˈstændərd/",
   "pos": "n.",
   "meaning": "标准",
   "example": "They work to a high standard.",
@@ -4201,7 +4201,7 @@
  },
  {
   "word": "message",
-  "phonetic": "/'mesɪdʒ/",
+  "phonetic": "/ˈmesɪdʒ/",
   "pos": "n.",
   "meaning": "信息",
   "example": "Please leave a clear message for me.",
@@ -4217,7 +4217,7 @@
  },
  {
   "word": "arrive",
-  "phonetic": "/ə'raɪv/",
+  "phonetic": "/əˈraɪv/",
   "pos": "vi.",
   "meaning": "到达，送达",
   "example": "What time will the train arrive?",
@@ -4225,7 +4225,7 @@
  },
  {
   "word": "analysis",
-  "phonetic": "/ə'næləsɪs/",
+  "phonetic": "/əˈnæləsɪs/",
   "pos": "n.",
   "meaning": "分析",
   "example": "The doctor did a careful analysis.",
@@ -4233,7 +4233,7 @@
  },
  {
   "word": "benefit",
-  "phonetic": "/'benɪfɪt/",
+  "phonetic": "/ˈbenɪfɪt/",
   "pos": "n./v.",
   "meaning": "好处；有益于",
   "example": "Exercise brings great benefit to health.",
@@ -4249,7 +4249,7 @@
  },
  {
   "word": "lawyer",
-  "phonetic": "/'lɔ:jər/",
+  "phonetic": "/ˈlɔːjər/",
   "pos": "n.",
   "meaning": "律师",
   "example": "She consulted an experienced lawyer yesterday.",
@@ -4257,7 +4257,7 @@
  },
  {
   "word": "wall",
-  "phonetic": "/wɔ:l/",
+  "phonetic": "/wɔːl/",
   "pos": "n.",
   "meaning": "墙，墙面",
   "example": "They painted the bedroom wall white.",
@@ -4265,7 +4265,7 @@
  },
  {
   "word": "central",
-  "phonetic": "/'sentrəl/",
+  "phonetic": "/ˈsentrəl/",
   "pos": "adj.",
   "meaning": "中央的，核心的",
   "example": "The hotel has a central location.",
@@ -4273,7 +4273,7 @@
  },
  {
   "word": "usually",
-  "phonetic": "/'ju:ʒuəli/",
+  "phonetic": "/ˈjuːʒuəli/",
   "pos": "adv.",
   "meaning": "通常",
   "example": "He usually walks to work early.",
@@ -4281,7 +4281,7 @@
  },
  {
   "word": "section",
-  "phonetic": "/'sekʃn/",
+  "phonetic": "/ˈsekʃn/",
   "pos": "n.",
   "meaning": "部分，章节",
   "example": "Read the first section of the book.",
@@ -4289,7 +4289,7 @@
  },
  {
   "word": "pronounce",
-  "phonetic": "/prə'naʊns/",
+  "phonetic": "/prəˈnaʊns/",
   "pos": "v.",
   "meaning": "发音，发表",
   "example": "How do you pronounce this word?",
@@ -4297,7 +4297,7 @@
  },
  {
   "word": "relaxing",
-  "phonetic": "/rɪ'læksɪŋ/",
+  "phonetic": "/rɪˈlæksɪŋ/",
   "pos": "adj.",
   "meaning": "令人放松的",
   "example": "Listening to music is very relaxing.",
@@ -4313,7 +4313,7 @@
  },
  {
   "word": "worse",
-  "phonetic": "/wɜ:rs/",
+  "phonetic": "/wɜːrs/",
   "pos": "adj.",
   "meaning": "更坏的",
   "example": "The weather got worse today.",
@@ -4329,7 +4329,7 @@
  },
  {
   "word": "quarrel",
-  "phonetic": "/'kwɔ:rəl/",
+  "phonetic": "/ˈkwɔːrəl/",
   "pos": "n./v.",
   "meaning": "争吵，分歧",
   "example": "They had a quarrel yesterday.",
@@ -4353,7 +4353,7 @@
  },
  {
   "word": "constant",
-  "phonetic": "/'kɑ:nstənt/",
+  "phonetic": "/ˈkɑːnstənt/",
   "pos": "adj.",
   "meaning": "不变的，持续的",
   "example": "He kept up constant practice.",
@@ -4361,7 +4361,7 @@
  },
  {
   "word": "weekend",
-  "phonetic": "/'wi:kend/",
+  "phonetic": "/ˈwiːkend/",
   "pos": "n.",
   "meaning": "周末",
   "example": "Have a nice weekend.",
@@ -4369,7 +4369,7 @@
  },
  {
   "word": "part-time",
-  "phonetic": "/ˌpɑ:rt'taɪm/",
+  "phonetic": "/ˌpɑːrtˈtaɪm/",
   "pos": "adj.",
   "meaning": "兼职的",
   "example": "He found a part-time job.",
@@ -4401,7 +4401,7 @@
  },
  {
   "word": "sister",
-  "phonetic": "/'sɪstər/",
+  "phonetic": "/ˈsɪstər/",
   "pos": "n.",
   "meaning": "姐妹",
   "example": "My sister is a college student.",
@@ -4409,7 +4409,7 @@
  },
  {
   "word": "professor",
-  "phonetic": "/prə'fesər/",
+  "phonetic": "/prəˈfesər/",
   "pos": "n.",
   "meaning": "教授",
   "example": "The professor gave a clear talk.",
@@ -4417,7 +4417,7 @@
  },
  {
   "word": "operation",
-  "phonetic": "/ˌɑ:pə'reɪʃn/",
+  "phonetic": "/ˌɑːpəˈreɪʃn/",
   "pos": "n.",
   "meaning": "手术；操作",
   "example": "The operation was very successful.",
@@ -4425,7 +4425,7 @@
  },
  {
   "word": "financial",
-  "phonetic": "/faɪ'nænʃl/",
+  "phonetic": "/faɪˈnænʃl/",
   "pos": "adj.",
   "meaning": "金融的，财务的",
   "example": "They offered financial support.",
@@ -4433,7 +4433,7 @@
  },
  {
   "word": "computer",
-  "phonetic": "/kəm'pju:tər/",
+  "phonetic": "/kəmˈpjuːtər/",
   "pos": "n.",
   "meaning": "计算机",
   "example": "I study on my computer daily.",
@@ -4457,7 +4457,7 @@
  },
  {
   "word": "authority",
-  "phonetic": "/ə'θɔ:rəti/",
+  "phonetic": "/əˈθɔːrəti/",
   "pos": "n.",
   "meaning": "权力，权威",
   "example": "He spoke with great authority.",
@@ -4473,7 +4473,7 @@
  },
  {
   "word": "station",
-  "phonetic": "/'steɪʃn/",
+  "phonetic": "/ˈsteɪʃn/",
   "pos": "n.",
   "meaning": "火车站，局",
   "example": "I will meet you at the station.",
@@ -4481,7 +4481,7 @@
  },
  {
   "word": "strategy",
-  "phonetic": "/'strætədʒi/",
+  "phonetic": "/ˈstrætədʒi/",
   "pos": "n.",
   "meaning": "策略",
   "example": "A good strategy saves time.",
@@ -4489,7 +4489,7 @@
  },
  {
   "word": "indeed",
-  "phonetic": "/ɪn'di:d/",
+  "phonetic": "/ɪnˈdiːd/",
   "pos": "adv.",
   "meaning": "确实",
   "example": "It is indeed a wise choice.",
@@ -4497,7 +4497,7 @@
  },
  {
   "word": "truth",
-  "phonetic": "/tru:θ/",
+  "phonetic": "/truːθ/",
   "pos": "n.",
   "meaning": "真相，真实性",
   "example": "Always tell the truth.",
@@ -4505,7 +4505,7 @@
  },
  {
   "word": "various",
-  "phonetic": "/'veriəs/",
+  "phonetic": "/ˈveriəs/",
   "pos": "adj.",
   "meaning": "多种的",
   "example": "We tried various learning methods.",
@@ -4513,7 +4513,7 @@
  },
  {
   "word": "rather",
-  "phonetic": "/'ræðər/",
+  "phonetic": "/ˈræðər/",
   "pos": "adv.",
   "meaning": "相当，宁愿",
   "example": "The task was rather difficult.",
@@ -4529,7 +4529,7 @@
  },
  {
   "word": "farm",
-  "phonetic": "/fɑ:rm/",
+  "phonetic": "/fɑːrm/",
   "pos": "n.",
   "meaning": "农场",
   "example": "They live and work on a farm.",
@@ -4537,7 +4537,7 @@
  },
  {
   "word": "Australian",
-  "phonetic": "/ɔ:'streɪliən/",
+  "phonetic": "/ɔːˈstreɪliən/",
   "pos": "adj./n.",
   "meaning": "澳大利亚的；澳大利亚人",
   "example": "She met an Australian friend.",
@@ -4553,7 +4553,7 @@
  },
  {
   "word": "beauty",
-  "phonetic": "/'bju:ti/",
+  "phonetic": "/ˈbjuːti/",
   "pos": "n.",
   "meaning": "美丽",
   "example": "Nature has endless beauty.",
@@ -4569,7 +4569,7 @@
  },
  {
   "word": "factory",
-  "phonetic": "/'fæktəri/",
+  "phonetic": "/ˈfæktəri/",
   "pos": "n.",
   "meaning": "工厂",
   "example": "He works in a modern factory.",
@@ -4577,7 +4577,7 @@
  },
  {
   "word": "influence",
-  "phonetic": "/'ɪnfluəns/",
+  "phonetic": "/ˈɪnfluəns/",
   "pos": "v./n.",
   "meaning": "影响，作用",
   "example": "Books greatly influence our thoughts.",
@@ -4585,7 +4585,7 @@
  },
  {
   "word": "generation",
-  "phonetic": "/ˌdʒenə'reɪʃn/",
+  "phonetic": "/ˌdʒenəˈreɪʃn/",
   "pos": "n.",
   "meaning": "一代人",
   "example": "Each generation faces new challenges.",
@@ -4593,7 +4593,7 @@
  },
  {
   "word": "sunglasses",
-  "phonetic": "/'sʌnglæsɪz/",
+  "phonetic": "/ˈsʌnglæsɪz/",
   "pos": "n.",
   "meaning": "太阳镜",
   "example": "Wear sunglasses on sunny days.",
@@ -4601,7 +4601,7 @@
  },
  {
   "word": "toothache",
-  "phonetic": "/'tu:θeɪk/",
+  "phonetic": "/ˈtuːθeɪk/",
   "pos": "n.",
   "meaning": "牙疼",
   "example": "He went to see a dentist for toothache.",
@@ -4609,7 +4609,7 @@
  },
  {
   "word": "exact",
-  "phonetic": "/ɪg'zækt/",
+  "phonetic": "/ɪgˈzækt/",
   "pos": "adj.",
   "meaning": "确切的",
   "example": "Tell me the exact time.",
@@ -4625,7 +4625,7 @@
  },
  {
   "word": "journey",
-  "phonetic": "/'dʒɜ:rni/",
+  "phonetic": "/ˈdʒɜːrni/",
   "pos": "n.",
   "meaning": "旅程",
   "example": "Life is a wonderful journey.",
@@ -4649,7 +4649,7 @@
  },
  {
   "word": "soccer",
-  "phonetic": "/'sɑ:kər/",
+  "phonetic": "/ˈsɑːkər/",
   "pos": "n.",
   "meaning": "足球",
   "example": "Boys love playing soccer after school.",
@@ -4657,7 +4657,7 @@
  },
  {
   "word": "experiment",
-  "phonetic": "/ɪk'sperɪmənt/",
+  "phonetic": "/ɪkˈsperɪmənt/",
   "pos": "n.",
   "meaning": "实验",
   "example": "They conducted a scientific experiment.",
@@ -4665,7 +4665,7 @@
  },
  {
   "word": "answer",
-  "phonetic": "/'ænsər/",
+  "phonetic": "/ˈænsər/",
   "pos": "n./v.",
   "meaning": "答案，回答",
   "example": "Can you answer my question?",
@@ -4689,7 +4689,7 @@
  },
  {
   "word": "apart",
-  "phonetic": "/ə'pɑ:rt/",
+  "phonetic": "/əˈpɑːrt/",
   "pos": "adv.",
   "meaning": "分离地",
   "example": "The two towns are miles apart.",
@@ -4697,7 +4697,7 @@
  },
  {
   "word": "riding",
-  "phonetic": "/'raɪdɪŋ/",
+  "phonetic": "/ˈraɪdɪŋ/",
   "pos": "n.",
   "meaning": "骑马",
   "example": "She goes horse riding on weekends.",
@@ -4705,7 +4705,7 @@
  },
  {
   "word": "cloth",
-  "phonetic": "/klɔ:θ/",
+  "phonetic": "/klɔːθ/",
   "pos": "n.",
   "meaning": "布料",
   "example": "Wipe the desk with a clean cloth.",
@@ -4713,7 +4713,7 @@
  },
  {
   "word": "moral",
-  "phonetic": "/'mɔ:rəl/",
+  "phonetic": "/ˈmɔːrəl/",
   "pos": "adj.",
   "meaning": "道德的",
   "example": "Honesty is a basic moral value.",
@@ -4721,7 +4721,7 @@
  },
  {
   "word": "hot",
-  "phonetic": "/hɑ:t/",
+  "phonetic": "/hɑːt/",
   "pos": "adj.",
   "meaning": "热的，烫的",
   "example": "The soup is still very hot.",
@@ -4753,7 +4753,7 @@
  },
  {
   "word": "traditional",
-  "phonetic": "/trə'dɪʃənl/",
+  "phonetic": "/trəˈdɪʃənl/",
   "pos": "adj.",
   "meaning": "传统的",
   "example": "They celebrated the traditional festival.",
@@ -4761,7 +4761,7 @@
  },
  {
   "word": "wildlife",
-  "phonetic": "/'waɪldlaɪf/",
+  "phonetic": "/ˈwaɪldlaɪf/",
   "pos": "n.",
   "meaning": "野生动植物",
   "example": "We must protect local wildlife.",
@@ -4769,7 +4769,7 @@
  },
  {
   "word": "Spanish",
-  "phonetic": "/'spænɪʃ/",
+  "phonetic": "/ˈspænɪʃ/",
   "pos": "n./adj.",
   "meaning": "西班牙语；西班牙的",
   "example": "He is learning to speak Spanish.",
@@ -4785,7 +4785,7 @@
  },
  {
   "word": "disabled",
-  "phonetic": "/dɪs'eɪbld/",
+  "phonetic": "/dɪsˈeɪbld/",
   "pos": "adj.",
   "meaning": "有残疾的",
   "example": "The bus provides seats for disabled people.",
@@ -4793,7 +4793,7 @@
  },
  {
   "word": "educate",
-  "phonetic": "/'edʒukeɪt/",
+  "phonetic": "/ˈedʒukeɪt/",
   "pos": "v.",
   "meaning": "教育",
   "example": "Schools help educate young students.",
@@ -4801,7 +4801,7 @@
  },
  {
   "word": "broken",
-  "phonetic": "/'broʊkən/",
+  "phonetic": "/ˈbroʊkən/",
   "pos": "adj.",
   "meaning": "破损的",
   "example": "He carefully fixed the broken chair.",
@@ -4817,7 +4817,7 @@
  },
  {
   "word": "kangaroo",
-  "phonetic": "/ˌkæŋgə'ru:/",
+  "phonetic": "/ˌkæŋgəˈruː/",
   "pos": "n.",
   "meaning": "袋鼠",
   "example": "The kangaroo jumped across the field.",
@@ -4833,7 +4833,7 @@
  },
  {
   "word": "cartoon",
-  "phonetic": "/kɑ:r'tu:n/",
+  "phonetic": "/kɑːrˈtuːn/",
   "pos": "n.",
   "meaning": "卡通",
   "example": "Children enjoy watching this funny cartoon.",
@@ -4841,7 +4841,7 @@
  },
  {
   "word": "calendar",
-  "phonetic": "/'kælɪndər/",
+  "phonetic": "/ˈkælɪndər/",
   "pos": "n.",
   "meaning": "日历",
   "example": "Check the date on the calendar.",
@@ -4849,7 +4849,7 @@
  },
  {
   "word": "pioneer",
-  "phonetic": "/ˌpaɪə'nɪr/",
+  "phonetic": "/ˌpaɪəˈnɪr/",
   "pos": "n.",
   "meaning": "先锋，先驱",
   "example": "He was a pioneer in computer science.",
@@ -4857,7 +4857,7 @@
  },
  {
   "word": "food",
-  "phonetic": "/fu:d/",
+  "phonetic": "/fuːd/",
   "pos": "n.",
   "meaning": "食物，食品",
   "example": "Fresh food is essential for health.",
@@ -4865,7 +4865,7 @@
  },
  {
   "word": "poster",
-  "phonetic": "/'poʊstər/",
+  "phonetic": "/ˈpoʊstər/",
   "pos": "n.",
   "meaning": "海报",
   "example": "They hung a colorful poster on the wall.",
@@ -4897,7 +4897,7 @@
  },
  {
   "word": "carrot",
-  "phonetic": "/'kærət/",
+  "phonetic": "/ˈkærət/",
   "pos": "n.",
   "meaning": "胡萝卜",
   "example": "Rabbits love eating fresh carrot.",
@@ -4905,7 +4905,7 @@
  },
  {
   "word": "fluent",
-  "phonetic": "/'flu:ənt/",
+  "phonetic": "/ˈfluːənt/",
   "pos": "adj.",
   "meaning": "流利的",
   "example": "She speaks fluent English now.",
@@ -4913,7 +4913,7 @@
  },
  {
   "word": "short",
-  "phonetic": "/ʃɔ:rt/",
+  "phonetic": "/ʃɔːrt/",
   "pos": "adj.",
   "meaning": "短的",
   "example": "He wrote a short message.",
@@ -4929,7 +4929,7 @@
  },
  {
   "word": "burn",
-  "phonetic": "/bɜ:rn/",
+  "phonetic": "/bɜːrn/",
   "pos": "v.",
   "meaning": "烧，燃烧",
   "example": "Dry wood burns very fast.",
@@ -4937,7 +4937,7 @@
  },
  {
   "word": "judgment",
-  "phonetic": "/'dʒʌdʒmənt/",
+  "phonetic": "/ˈdʒʌdʒmənt/",
   "pos": "n.",
   "meaning": "判断",
   "example": "Trust your own sound judgment.",
@@ -4953,7 +4953,7 @@
  },
  {
   "word": "soft",
-  "phonetic": "/sɔ:ft/",
+  "phonetic": "/sɔːft/",
   "pos": "adj.",
   "meaning": "软的",
   "example": "The pillow feels very soft.",
@@ -4969,7 +4969,7 @@
  },
  {
   "word": "almost",
-  "phonetic": "/'ɔ:lmoʊst/",
+  "phonetic": "/ˈɔːlmoʊst/",
   "pos": "adv.",
   "meaning": "几乎",
   "example": "Dinner is almost ready now.",
@@ -5001,7 +5001,7 @@
  },
  {
   "word": "comfort",
-  "phonetic": "/'kʌmfərt/",
+  "phonetic": "/ˈkʌmfərt/",
   "pos": "v./n.",
   "meaning": "安慰；舒适",
   "example": "Her warm words brought great comfort.",
@@ -5009,7 +5009,7 @@
  },
  {
   "word": "punish",
-  "phonetic": "/'pʌnɪʃ/",
+  "phonetic": "/ˈpʌnɪʃ/",
   "pos": "v.",
   "meaning": "惩罚，处罚",
   "example": "Teachers rarely punish students here.",
@@ -5033,7 +5033,7 @@
  },
  {
   "word": "mainly",
-  "phonetic": "/'meɪnli/",
+  "phonetic": "/ˈmeɪnli/",
   "pos": "adv.",
   "meaning": "主要地",
   "example": "The team consists mainly of students.",
@@ -5049,7 +5049,7 @@
  },
  {
   "word": "expand",
-  "phonetic": "/ɪk'spænd/",
+  "phonetic": "/ɪkˈspænd/",
   "pos": "v.",
   "meaning": "扩大",
   "example": "The company decided to expand its market.",
@@ -5065,7 +5065,7 @@
  },
  {
   "word": "connect",
-  "phonetic": "/kə'nekt/",
+  "phonetic": "/kəˈnekt/",
   "pos": "v.",
   "meaning": "连接",
   "example": "Connect your phone to the computer.",
@@ -5073,7 +5073,7 @@
  },
  {
   "word": "humor",
-  "phonetic": "/'hju:mər/",
+  "phonetic": "/ˈhjuːmər/",
   "pos": "n.",
   "meaning": "幽默",
   "example": "He has a great sense of humor.",
@@ -5081,7 +5081,7 @@
  },
  {
   "word": "download",
-  "phonetic": "/ˌdaʊn'loʊd/",
+  "phonetic": "/ˌdaʊnˈloʊd/",
   "pos": "v.",
   "meaning": "下载",
   "example": "Download the study file directly.",
@@ -5097,7 +5097,7 @@
  },
  {
   "word": "guitar",
-  "phonetic": "/gɪ'tɑ:r/",
+  "phonetic": "/gɪˈtɑːr/",
   "pos": "n.",
   "meaning": "吉他",
   "example": "He plays the acoustic guitar well.",
@@ -5105,7 +5105,7 @@
  },
  {
   "word": "pillow",
-  "phonetic": "/'pɪloʊ/",
+  "phonetic": "/ˈpɪloʊ/",
   "pos": "n.",
   "meaning": "枕头",
   "example": "Put your head on the soft pillow.",
@@ -5121,7 +5121,7 @@
  },
  {
   "word": "imperial",
-  "phonetic": "/ɪm'pɪriəl/",
+  "phonetic": "/ɪmˈpɪriəl/",
   "pos": "adj.",
   "meaning": "皇帝的，帝国的",
   "example": "They visited the ancient imperial palace.",
@@ -5129,7 +5129,7 @@
  },
  {
   "word": "without",
-  "phonetic": "/wɪ'ðaʊt/",
+  "phonetic": "/wɪˈðaʊt/",
   "pos": "prep.",
   "meaning": "没有，不",
   "example": "He left the room without a sound.",
@@ -5137,7 +5137,7 @@
  },
  {
   "word": "chicken",
-  "phonetic": "/'tʃɪkɪn/",
+  "phonetic": "/ˈtʃɪkɪn/",
   "pos": "n.",
   "meaning": "鸡肉；鸡",
   "example": "We cooked tasty roast chicken.",
@@ -5145,7 +5145,7 @@
  },
  {
   "word": "kickball",
-  "phonetic": "/'kɪkbɔ:l/",
+  "phonetic": "/ˈkɪkbɔːl/",
   "pos": "n.",
   "meaning": "踢足球；足球",
   "example": "The children played kickball together.",
@@ -5153,7 +5153,7 @@
  },
  {
   "word": "large",
-  "phonetic": "/lɑ:rdʒ/",
+  "phonetic": "/lɑːrdʒ/",
   "pos": "adj.",
   "meaning": "大的",
   "example": "They bought a large dining table.",
@@ -5161,7 +5161,7 @@
  },
  {
   "word": "harm",
-  "phonetic": "/hɑ:rm/",
+  "phonetic": "/hɑːrm/",
   "pos": "n./v.",
   "meaning": "伤害，损害",
   "example": "Too much sugar causes harm to teeth.",
@@ -5177,7 +5177,7 @@
  },
  {
   "word": "harvest",
-  "phonetic": "/'hɑ:rvɪst/",
+  "phonetic": "/ˈhɑːrvɪst/",
   "pos": "v./n.",
   "meaning": "收割；收获",
   "example": "Farmers harvest wheat in autumn.",
@@ -5209,7 +5209,7 @@
  },
  {
   "word": "Italian",
-  "phonetic": "/ɪ'tæliən/",
+  "phonetic": "/ɪˈtæliən/",
   "pos": "adj./n.",
   "meaning": "意大利的；意大利人",
   "example": "We had authentic Italian pasta.",
@@ -5217,7 +5217,7 @@
  },
  {
   "word": "gallery",
-  "phonetic": "/'gæləri/",
+  "phonetic": "/ˈgæləri/",
   "pos": "n.",
   "meaning": "画廊",
   "example": "They admired oil paintings in the gallery.",
@@ -5225,7 +5225,7 @@
  },
  {
   "word": "active",
-  "phonetic": "/'æktɪv/",
+  "phonetic": "/ˈæktɪv/",
   "pos": "adj.",
   "meaning": "积极的，活跃的",
   "example": "Stay active through daily exercise.",
@@ -5233,7 +5233,7 @@
  },
  {
   "word": "keep",
-  "phonetic": "/ki:p/",
+  "phonetic": "/kiːp/",
   "pos": "v.",
   "meaning": "保持，保留",
   "example": "Keep your desk clean and neat.",
@@ -5241,7 +5241,7 @@
  },
  {
   "word": "beat",
-  "phonetic": "/bi:t/",
+  "phonetic": "/biːt/",
   "pos": "v./n.",
   "meaning": "打；节拍",
   "example": "Listen to the steady drum beat.",
@@ -5257,7 +5257,7 @@
  },
  {
   "word": "opposite",
-  "phonetic": "/'ɑ:pəzɪt/",
+  "phonetic": "/ˈɑːpəzɪt/",
   "pos": "adj.",
   "meaning": "相反的",
   "example": "They walked in opposite directions.",
@@ -5265,7 +5265,7 @@
  },
  {
   "word": "real",
-  "phonetic": "/'ri:əl/",
+  "phonetic": "/ˈriːəl/",
   "pos": "adj.",
   "meaning": "真实的",
   "example": "This is a real gold coin.",
@@ -5273,7 +5273,7 @@
  },
  {
   "word": "daily",
-  "phonetic": "/'deɪli/",
+  "phonetic": "/ˈdeɪli/",
   "pos": "adj./n.",
   "meaning": "每日的；日报",
   "example": "Exercise is part of my daily routine.",
@@ -5281,7 +5281,7 @@
  },
  {
   "word": "charge",
-  "phonetic": "/tʃɑ:rdʒ/",
+  "phonetic": "/tʃɑːrdʒ/",
   "pos": "v./n.",
   "meaning": "充电；收费",
   "example": "Charge your mobile phone tonight.",
@@ -5297,7 +5297,7 @@
  },
  {
   "word": "occupy",
-  "phonetic": "/'ɑ:kjupaɪ/",
+  "phonetic": "/ˈɑːkjupaɪ/",
   "pos": "v.",
   "meaning": "占用，占据",
   "example": "Books occupy most of his desk.",
@@ -5313,7 +5313,7 @@
  },
  {
   "word": "group",
-  "phonetic": "/gru:p/",
+  "phonetic": "/gruːp/",
   "pos": "n.",
   "meaning": "群，组",
   "example": "Join our English study group.",
@@ -5321,7 +5321,7 @@
  },
  {
   "word": "bottle",
-  "phonetic": "/'bɑ:tl/",
+  "phonetic": "/ˈbɑːtl/",
   "pos": "n.",
   "meaning": "瓶子",
   "example": "Drink a bottle of fresh juice.",
@@ -5329,7 +5329,7 @@
  },
  {
   "word": "pity",
-  "phonetic": "/'pɪti/",
+  "phonetic": "/ˈpɪti/",
   "pos": "n.",
   "meaning": "遗憾，怜悯",
   "example": "It is a pity you cannot join us.",
@@ -5337,7 +5337,7 @@
  },
  {
   "word": "effectively",
-  "phonetic": "/ɪ'fektɪvli/",
+  "phonetic": "/ɪˈfektɪvli/",
   "pos": "adv.",
   "meaning": "有效地",
   "example": "Use your study time effectively.",
@@ -5345,7 +5345,7 @@
  },
  {
   "word": "begin",
-  "phonetic": "/bɪ'gɪn/",
+  "phonetic": "/bɪˈgɪn/",
   "pos": "v.",
   "meaning": "开始",
   "example": "Let us begin our daily practice.",
@@ -5361,7 +5361,7 @@
  },
  {
   "word": "virtual",
-  "phonetic": "/'vɜ:rtʃuəl/",
+  "phonetic": "/ˈvɜːrtʃuəl/",
   "pos": "adj.",
   "meaning": "虚拟的",
   "example": "They held an online virtual meeting.",
@@ -5369,7 +5369,7 @@
  },
  {
   "word": "nothing",
-  "phonetic": "/'nʌθɪŋ/",
+  "phonetic": "/ˈnʌθɪŋ/",
   "pos": "pron.",
   "meaning": "没有什么",
   "example": "There is nothing to worry about.",
@@ -5377,7 +5377,7 @@
  },
  {
   "word": "video",
-  "phonetic": "/'vɪdioʊ/",
+  "phonetic": "/ˈvɪdioʊ/",
   "pos": "n.",
   "meaning": "录像，视频",
   "example": "Watch this educational video carefully.",
@@ -5385,7 +5385,7 @@
  },
  {
   "word": "silly",
-  "phonetic": "/'sɪli/",
+  "phonetic": "/ˈsɪli/",
   "pos": "adj.",
   "meaning": "傻傻的",
   "example": "Do not make silly little mistakes.",
@@ -5393,7 +5393,7 @@
  },
  {
   "word": "drop",
-  "phonetic": "/drɑ:p/",
+  "phonetic": "/drɑːp/",
   "pos": "v./n.",
   "meaning": "落下；降低",
   "example": "Rain began to drop from the sky.",
@@ -5401,7 +5401,7 @@
  },
  {
   "word": "classroom",
-  "phonetic": "/'klæsru:m/",
+  "phonetic": "/ˈklæsruːm/",
   "pos": "n.",
   "meaning": "教室",
   "example": "Students study quietly in the classroom.",
@@ -5417,7 +5417,7 @@
  },
  {
   "word": "university",
-  "phonetic": "/ˌju:nɪ'vɜ:rsəti/",
+  "phonetic": "/ˌjuːnɪˈvɜːrsəti/",
   "pos": "n.",
   "meaning": "大学",
   "example": "He majors in science at university.",
@@ -5425,7 +5425,7 @@
  },
  {
   "word": "escape",
-  "phonetic": "/ɪ'skeɪp/",
+  "phonetic": "/ɪˈskeɪp/",
   "pos": "v./n.",
   "meaning": "逃跑",
   "example": "They managed to escape from danger.",
@@ -5441,7 +5441,7 @@
  },
  {
   "word": "opinion",
-  "phonetic": "/ə'pɪnjən/",
+  "phonetic": "/əˈpɪnjən/",
   "pos": "n.",
   "meaning": "意见，看法",
   "example": "In my opinion, health comes first.",
@@ -5457,7 +5457,7 @@
  },
  {
   "word": "pencil",
-  "phonetic": "/'pensl/",
+  "phonetic": "/ˈpensl/",
   "pos": "n.",
   "meaning": "铅笔",
   "example": "He took quick notes with a pencil.",
@@ -5473,7 +5473,7 @@
  },
  {
   "word": "proverb",
-  "phonetic": "/'prɑ:vɜ:rb/",
+  "phonetic": "/ˈprɑːvɜːrb/",
   "pos": "n.",
   "meaning": "谚语",
   "example": "Remember the ancient Chinese proverb.",
@@ -5489,7 +5489,7 @@
  },
  {
   "word": "reliable",
-  "phonetic": "/rɪ'laɪəbl/",
+  "phonetic": "/rɪˈlaɪəbl/",
   "pos": "adj.",
   "meaning": "可靠的",
   "example": "He is a reliable friend.",
@@ -5497,7 +5497,7 @@
  },
  {
   "word": "American",
-  "phonetic": "/ə'merɪkən/",
+  "phonetic": "/əˈmerɪkən/",
   "pos": "adj./n.",
   "meaning": "美国的；美国人",
   "example": "She likes American folk music.",
@@ -5505,7 +5505,7 @@
  },
  {
   "word": "island",
-  "phonetic": "/'aɪlənd/",
+  "phonetic": "/ˈaɪlənd/",
   "pos": "n.",
   "meaning": "岛",
   "example": "They spent holidays on a tropical island.",
@@ -5513,7 +5513,7 @@
  },
  {
   "word": "Asia",
-  "phonetic": "/'eɪʒə/",
+  "phonetic": "/ˈeɪʒə/",
   "pos": "n.",
   "meaning": "亚洲",
   "example": "China is located in eastern Asia.",
@@ -5529,7 +5529,7 @@
  },
  {
   "word": "sweep",
-  "phonetic": "/swi:p/",
+  "phonetic": "/swiːp/",
   "pos": "v.",
   "meaning": "打扫",
   "example": "Sweep the classroom floor clean.",
@@ -5537,7 +5537,7 @@
  },
  {
   "word": "environmental",
-  "phonetic": "/ɪnˌvaɪrən'mentl/",
+  "phonetic": "/ɪnˌvaɪrənˈmentl/",
   "pos": "adj.",
   "meaning": "环境的",
   "example": "We must solve environmental problems.",
@@ -5545,7 +5545,7 @@
  },
  {
   "word": "sadness",
-  "phonetic": "/'sædnəs/",
+  "phonetic": "/ˈsædnəs/",
   "pos": "n.",
   "meaning": "悲伤",
   "example": "Time will heal all deep sadness.",
@@ -5553,7 +5553,7 @@
  },
  {
   "word": "learn",
-  "phonetic": "/lɜ:rn/",
+  "phonetic": "/lɜːrn/",
   "pos": "v.",
   "meaning": "学习",
   "example": "Never stop trying to learn new skills.",
@@ -5561,7 +5561,7 @@
  },
  {
   "word": "somewhere",
-  "phonetic": "/'sʌmwer/",
+  "phonetic": "/ˈsʌmwer/",
   "pos": "adv.",
   "meaning": "某处",
   "example": "I left my keys somewhere here.",
@@ -5577,7 +5577,7 @@
  },
  {
   "word": "ago",
-  "phonetic": "/ə'goʊ/",
+  "phonetic": "/əˈgoʊ/",
   "pos": "adv.",
   "meaning": "以前",
   "example": "He started this project three years ago.",
@@ -5593,7 +5593,7 @@
  },
  {
   "word": "cause",
-  "phonetic": "/kɔ:z/",
+  "phonetic": "/kɔːz/",
   "pos": "v./n.",
   "meaning": "引起；原因",
   "example": "Careless mistakes often cause trouble.",
@@ -5601,7 +5601,7 @@
  },
  {
   "word": "generous",
-  "phonetic": "/'dʒenərəs/",
+  "phonetic": "/ˈdʒenərəs/",
   "pos": "adj.",
   "meaning": "慷慨大方的",
   "example": "He gave a generous gift to the school.",
@@ -5609,7 +5609,7 @@
  },
  {
   "word": "creative",
-  "phonetic": "/kri'eɪtɪv/",
+  "phonetic": "/kriˈeɪtɪv/",
   "pos": "adj.",
   "meaning": "创造性的",
   "example": "Find creative ways to solve difficulties.",
@@ -5633,7 +5633,7 @@
  },
  {
   "word": "stomachache",
-  "phonetic": "/'stʌməkeɪk/",
+  "phonetic": "/ˈstʌməkeɪk/",
   "pos": "n.",
   "meaning": "胃痛",
   "example": "Eating cold food caused a stomachache.",
@@ -5649,7 +5649,7 @@
  },
  {
   "word": "winner",
-  "phonetic": "/'wɪnər/",
+  "phonetic": "/ˈwɪnər/",
   "pos": "n.",
   "meaning": "获胜者",
   "example": "Congratulate the final winner warmly.",
@@ -5665,7 +5665,7 @@
  },
  {
   "word": "bottom",
-  "phonetic": "/'bɑ:təm/",
+  "phonetic": "/ˈbɑːtəm/",
   "pos": "n.",
   "meaning": "底部",
   "example": "Sign your name at the bottom of the page.",
@@ -5673,7 +5673,7 @@
  },
  {
   "word": "weekday",
-  "phonetic": "/'wi:kdeɪ/",
+  "phonetic": "/ˈwiːkdeɪ/",
   "pos": "n.",
   "meaning": "工作日",
   "example": "I get up early on every weekday.",
@@ -5681,7 +5681,7 @@
  },
  {
   "word": "adventure",
-  "phonetic": "/əd'ventʃər/",
+  "phonetic": "/ədˈventʃər/",
   "pos": "n.",
   "meaning": "冒险活动",
   "example": "They set out on a thrilling adventure.",
@@ -5697,7 +5697,7 @@
  },
  {
   "word": "candy",
-  "phonetic": "/'kændi/",
+  "phonetic": "/ˈkændi/",
   "pos": "n.",
   "meaning": "糖果",
   "example": "Do not eat too much sweet candy.",
@@ -5737,7 +5737,7 @@
  },
  {
   "word": "pancake",
-  "phonetic": "/'pænkeɪk/",
+  "phonetic": "/ˈpænkeɪk/",
   "pos": "n.",
   "meaning": "烙饼",
   "example": "She made a delicious breakfast pancake.",
@@ -5745,7 +5745,7 @@
  },
  {
   "word": "collapse",
-  "phonetic": "/kə'læps/",
+  "phonetic": "/kəˈlæps/",
   "pos": "v./n.",
   "meaning": "崩溃；倒塌",
   "example": "The old wooden bridge began to collapse.",
@@ -5753,7 +5753,7 @@
  },
  {
   "word": "failure",
-  "phonetic": "/'feɪljər/",
+  "phonetic": "/ˈfeɪljər/",
   "pos": "n.",
   "meaning": "失败",
   "example": "Failure is the mother of success.",
@@ -5761,7 +5761,7 @@
  },
  {
   "word": "regard",
-  "phonetic": "/rɪ'gɑ:rd/",
+  "phonetic": "/rɪˈgɑːrd/",
   "pos": "v.",
   "meaning": "看待，把...视为",
   "example": "Regard mistakes as valuable lessons.",
@@ -5777,7 +5777,7 @@
  },
  {
   "word": "worth",
-  "phonetic": "/wɜ:rθ/",
+  "phonetic": "/wɜːrθ/",
   "pos": "adj./n.",
   "meaning": "值得的；价值",
   "example": "Hard work is always worth the effort.",
@@ -5785,7 +5785,7 @@
  },
  {
   "word": "drama",
-  "phonetic": "/'drɑ:mə/",
+  "phonetic": "/ˈdrɑːmə/",
   "pos": "n.",
   "meaning": "戏剧",
   "example": "We watched an exciting stage drama.",
@@ -5793,7 +5793,7 @@
  },
  {
   "word": "intention",
-  "phonetic": "/ɪn'tenʃn/",
+  "phonetic": "/ɪnˈtenʃn/",
   "pos": "n.",
   "meaning": "目的，意图",
   "example": "He announced his intention clearly.",
@@ -5817,7 +5817,7 @@
  },
  {
   "word": "rabbit",
-  "phonetic": "/'ræbɪt/",
+  "phonetic": "/ˈræbɪt/",
   "pos": "n.",
   "meaning": "兔子",
   "example": "A cute white rabbit ate the carrot.",
@@ -5825,7 +5825,7 @@
  },
  {
   "word": "Korean",
-  "phonetic": "/kə'ri:ən/",
+  "phonetic": "/kəˈriːən/",
   "pos": "adj./n.",
   "meaning": "韩国人的；韩语",
   "example": "He enjoys watching Korean movies.",
@@ -6497,7 +6497,7 @@
  },
  {
   "word": "pollute",
-  "phonetic": "/pəˈluːt/ ",
+  "phonetic": "/pəˈluːt/",
   "pos": "v.",
   "meaning": "污染，弄脏",
   "example": "Chemical waste will pollute the fresh stream.",
@@ -10577,7 +10577,7 @@
  },
  {
   "word": "structure",
-  "phonetic": "/'strʌktʃər/",
+  "phonetic": "/ˈstrʌktʃər/",
   "pos": "n.",
   "meaning": "结构",
   "example": "",
@@ -10593,7 +10593,7 @@
  },
  {
   "word": "protein",
-  "phonetic": "/'prəʊtiːn/",
+  "phonetic": "/ˈprəʊtiːn/",
   "pos": "n.",
   "meaning": "蛋白质",
   "example": "",
@@ -10609,7 +10609,7 @@
  },
  {
   "word": "spirit",
-  "phonetic": "/'spɪrɪt/",
+  "phonetic": "/ˈspɪrɪt/",
   "pos": "n.",
   "meaning": "精神；态度",
   "example": "",
@@ -10625,7 +10625,7 @@
  },
  {
   "word": "detail",
-  "phonetic": "/'diːteɪl/",
+  "phonetic": "/ˈdiːteɪl/",
   "pos": "n.",
   "meaning": "细节",
   "example": "",
@@ -10641,7 +10641,7 @@
  },
  {
   "word": "total",
-  "phonetic": "/'təʊtl/",
+  "phonetic": "/ˈtəʊtl/",
   "pos": "n.",
   "meaning": "总数",
   "example": "",
@@ -10649,7 +10649,7 @@
  },
  {
   "word": "favorite",
-  "phonetic": "/'feɪvərɪt/",
+  "phonetic": "/ˈfeɪvərɪt/",
   "pos": "adj.",
   "meaning": "最爱的",
   "example": "",
@@ -10665,7 +10665,7 @@
  },
  {
   "word": "halfway",
-  "phonetic": "/,ˈhɑːfˈweɪ/",
+  "phonetic": "/ˌˈhɑːfˈweɪ/",
   "pos": "adv.",
   "meaning": "在中间",
   "example": "",
@@ -10681,7 +10681,7 @@
  },
  {
   "word": "story",
-  "phonetic": "/'stɔːri/",
+  "phonetic": "/ˈstɔːri/",
   "pos": "n.",
   "meaning": "故事",
   "example": "",
@@ -10697,7 +10697,7 @@
  },
  {
   "word": "breakfast",
-  "phonetic": "/'brekfəst/",
+  "phonetic": "/ˈbrekfəst/",
   "pos": "n.",
   "meaning": "早餐",
   "example": "",
@@ -10705,7 +10705,7 @@
  },
  {
   "word": "confidence",
-  "phonetic": "/'kɒnfɪdəns/",
+  "phonetic": "/ˈkɒnfɪdəns/",
   "pos": "n.",
   "meaning": "自信",
   "example": "",
@@ -10721,7 +10721,7 @@
  },
  {
   "word": "lyric",
-  "phonetic": "/'lɪrɪk/",
+  "phonetic": "/ˈlɪrɪk/",
   "pos": "n.",
   "meaning": "歌词",
   "example": "",
@@ -10729,7 +10729,7 @@
  },
  {
   "word": "careful",
-  "phonetic": "/'keəfl/",
+  "phonetic": "/ˈkeəfl/",
   "pos": "adj.",
   "meaning": "小心的",
   "example": "",
@@ -10737,7 +10737,7 @@
  },
  {
   "word": "digital",
-  "phonetic": "/'dɪdʒɪtl/",
+  "phonetic": "/ˈdɪdʒɪtl/",
   "pos": "adj.",
   "meaning": "数字的；数码的",
   "example": "",
@@ -10753,7 +10753,7 @@
  },
  {
   "word": "trouble",
-  "phonetic": "/'trʌbl/",
+  "phonetic": "/ˈtrʌbl/",
   "pos": "n.",
   "meaning": "问题；麻烦",
   "example": "",
@@ -10761,7 +10761,7 @@
  },
  {
   "word": "mostly",
-  "phonetic": "/'məʊstli/",
+  "phonetic": "/ˈməʊstli/",
   "pos": "adv.",
   "meaning": "主要的",
   "example": "",
@@ -10769,7 +10769,7 @@
  },
  {
   "word": "album",
-  "phonetic": "/'ælbəm/",
+  "phonetic": "/ˈælbəm/",
   "pos": "n.",
   "meaning": "专辑",
   "example": "",
@@ -10777,7 +10777,7 @@
  },
  {
   "word": "discuss",
-  "phonetic": "/dɪ'skʌs/",
+  "phonetic": "/dɪˈskʌs/",
   "pos": "v.",
   "meaning": "讨论，商量",
   "example": "",
@@ -10785,7 +10785,7 @@
  },
  {
   "word": "physics",
-  "phonetic": "/'fɪzɪks/",
+  "phonetic": "/ˈfɪzɪks/",
   "pos": "n.",
   "meaning": "物理（学）",
   "example": "",
@@ -10809,7 +10809,7 @@
  },
  {
   "word": "Chinese",
-  "phonetic": "/tʃaɪ'niːz/",
+  "phonetic": "/tʃaɪˈniːz/",
   "pos": "n./adj.",
   "meaning": "中国人；中国的",
   "example": "",
@@ -10817,7 +10817,7 @@
  },
  {
   "word": "apologize",
-  "phonetic": "/ə'pɒlədʒaɪz/",
+  "phonetic": "/əˈpɒlədʒaɪz/",
   "pos": "vi.",
   "meaning": "道歉",
   "example": "",
@@ -10833,7 +10833,7 @@
  },
  {
   "word": "storybook",
-  "phonetic": "/'stɔːribʊk/",
+  "phonetic": "/ˈstɔːribʊk/",
   "pos": "n.",
   "meaning": "故事书",
   "example": "",
@@ -10841,7 +10841,7 @@
  },
  {
   "word": "electricity",
-  "phonetic": "/ɪˌlek'trɪsəti/",
+  "phonetic": "/ɪˌlekˈtrɪsəti/",
   "pos": "n.",
   "meaning": "电",
   "example": "",
@@ -10857,7 +10857,7 @@
  },
  {
   "word": "successful",
-  "phonetic": "/sək'sesfl/",
+  "phonetic": "/səkˈsesfl/",
   "pos": "adj.",
   "meaning": "有成就的",
   "example": "",
@@ -10865,7 +10865,7 @@
  },
  {
   "word": "dialogue",
-  "phonetic": "/'daɪəlɒɡ/",
+  "phonetic": "/ˈdaɪəlɒɡ/",
   "pos": "n.",
   "meaning": "对话",
   "example": "",
@@ -10873,7 +10873,7 @@
  },
  {
   "word": "Japanese",
-  "phonetic": "/ˌdʒæpə'niːz/",
+  "phonetic": "/ˌdʒæpəˈniːz/",
   "pos": "adj.",
   "meaning": "日本的",
   "example": "",
@@ -10881,7 +10881,7 @@
  },
  {
   "word": "England",
-  "phonetic": "/'ɪŋɡlənd/",
+  "phonetic": "/ˈɪŋɡlənd/",
   "pos": "n.",
   "meaning": "英格兰",
   "example": "",
@@ -10889,7 +10889,7 @@
  },
  {
   "word": "fortunate",
-  "phonetic": "/'fɔːtʃənət/",
+  "phonetic": "/ˈfɔːtʃənət/",
   "pos": "adj.",
   "meaning": "幸运的",
   "example": "",
@@ -10905,7 +10905,7 @@
  },
  {
   "word": "clever",
-  "phonetic": "/'klevər/",
+  "phonetic": "/ˈklevər/",
   "pos": "adj.",
   "meaning": "聪明的",
   "example": "",
@@ -10913,7 +10913,7 @@
  },
  {
   "word": "dying",
-  "phonetic": "/'daɪɪŋ/",
+  "phonetic": "/ˈdaɪɪŋ/",
   "pos": "v.",
   "meaning": "垂死",
   "example": "",
@@ -10937,7 +10937,7 @@
  },
  {
   "word": "farther",
-  "phonetic": "/'fɑːðər/",
+  "phonetic": "/ˈfɑːðər/",
   "pos": "adj.",
   "meaning": "更远的",
   "example": "",
@@ -10969,7 +10969,7 @@
  },
  {
   "word": "impression",
-  "phonetic": "/ɪm'preʃn/",
+  "phonetic": "/ɪmˈpreʃn/",
   "pos": "n.",
   "meaning": "印象",
   "example": "",
@@ -10977,7 +10977,7 @@
  },
  {
   "word": "October",
-  "phonetic": "/ɑːk'toʊbər/",
+  "phonetic": "/ɑːkˈtoʊbər/",
   "pos": "n.",
   "meaning": "十月",
   "example": "",
@@ -10993,7 +10993,7 @@
  },
  {
   "word": "roommate",
-  "phonetic": "/'ruːmmeɪt/",
+  "phonetic": "/ˈruːmmeɪt/",
   "pos": "n.",
   "meaning": "室友",
   "example": "",
@@ -11017,7 +11017,7 @@
  },
  {
   "word": "tower",
-  "phonetic": "/'taʊər/",
+  "phonetic": "/ˈtaʊər/",
   "pos": "n.",
   "meaning": "塔，塔楼",
   "example": "",
@@ -11025,7 +11025,7 @@
  },
  {
   "word": "empty",
-  "phonetic": "/'empti/",
+  "phonetic": "/ˈempti/",
   "pos": "adj.",
   "meaning": "空的",
   "example": "",
@@ -11033,7 +11033,7 @@
  },
  {
   "word": "anxious",
-  "phonetic": "/'æŋkʃəs/",
+  "phonetic": "/ˈæŋkʃəs/",
   "pos": "adj.",
   "meaning": "焦虑的",
   "example": "",
@@ -11041,7 +11041,7 @@
  },
  {
   "word": "website",
-  "phonetic": "/'websaɪt/",
+  "phonetic": "/ˈwebsaɪt/",
   "pos": "n.",
   "meaning": "网站",
   "example": "",
@@ -11057,7 +11057,7 @@
  },
  {
   "word": "mobile phone",
-  "phonetic": "/ˌmoʊbəl 'foʊn/",
+  "phonetic": "/ˌmoʊbəl ˈfoʊn/",
   "pos": "n.",
   "meaning": "手机，电话",
   "example": "",
@@ -11073,7 +11073,7 @@
  },
  {
   "word": "account",
-  "phonetic": "/ə'kaʊnt/",
+  "phonetic": "/əˈkaʊnt/",
   "pos": "n.",
   "meaning": "账户",
   "example": "",
@@ -11081,7 +11081,7 @@
  },
  {
   "word": "nowadays",
-  "phonetic": "/'naʊədeɪz/",
+  "phonetic": "/ˈnaʊədeɪz/",
   "pos": "adv.",
   "meaning": "现在，现今",
   "example": "",
@@ -11097,7 +11097,7 @@
  },
  {
   "word": "sightseeing",
-  "phonetic": "/'saɪtsiːɪŋ/",
+  "phonetic": "/ˈsaɪtsiːɪŋ/",
   "pos": "n.",
   "meaning": "观光",
   "example": "",
@@ -11105,7 +11105,7 @@
  },
  {
   "word": "marry",
-  "phonetic": "/'mæri/",
+  "phonetic": "/ˈmæri/",
   "pos": "v.",
   "meaning": "结婚",
   "example": "",
@@ -11113,7 +11113,7 @@
  },
  {
   "word": "forever",
-  "phonetic": "/fər'evər/",
+  "phonetic": "/fərˈevər/",
   "pos": "adv.",
   "meaning": "永远",
   "example": "",
@@ -11137,7 +11137,7 @@
  },
  {
   "word": "payment",
-  "phonetic": "/'peɪmənt/",
+  "phonetic": "/ˈpeɪmənt/",
   "pos": "n.",
   "meaning": "费用；付款",
   "example": "",
@@ -11145,7 +11145,7 @@
  },
  {
   "word": "basic",
-  "phonetic": "/'beɪsɪk/",
+  "phonetic": "/ˈbeɪsɪk/",
   "pos": "adj.",
   "meaning": "基础的",
   "example": "",
@@ -11153,7 +11153,7 @@
  },
  {
   "word": "theory",
-  "phonetic": "/'θɪəri/",
+  "phonetic": "/ˈθɪəri/",
   "pos": "n.",
   "meaning": "理论，学说",
   "example": "",
@@ -11177,7 +11177,7 @@
  },
  {
   "word": "expensive",
-  "phonetic": "/ɪk'spensɪv/",
+  "phonetic": "/ɪkˈspensɪv/",
   "pos": "adj.",
   "meaning": "昂贵的",
   "example": "",
@@ -11185,7 +11185,7 @@
  },
  {
   "word": "memorize",
-  "phonetic": "/'meməraɪz/",
+  "phonetic": "/ˈmeməraɪz/",
   "pos": "vt.",
   "meaning": "记住",
   "example": "",
@@ -11401,7 +11401,7 @@
  },
  {
   "word": "doctor",
-  "phonetic": "/'dɒktər/",
+  "phonetic": "/ˈdɒktər/",
   "pos": "n.",
   "meaning": "医生；医师",
   "example": "",
@@ -11409,7 +11409,7 @@
  },
  {
   "word": "transport",
-  "phonetic": "/træns'pɔːt/",
+  "phonetic": "/trænsˈpɔːt/",
   "pos": "n.",
   "meaning": "运送",
   "example": "",
@@ -11417,7 +11417,7 @@
  },
  {
   "word": "habit",
-  "phonetic": "/'hæbɪt/",
+  "phonetic": "/ˈhæbɪt/",
   "pos": "n.",
   "meaning": "习惯",
   "example": "",
@@ -11425,7 +11425,7 @@
  },
  {
   "word": "poem",
-  "phonetic": "/'pəʊəm/",
+  "phonetic": "/ˈpəʊəm/",
   "pos": "n.",
   "meaning": "诗",
   "example": "",
@@ -11433,7 +11433,7 @@
  },
  {
   "word": "relationship",
-  "phonetic": "/rɪ'leɪʃnʃɪp/",
+  "phonetic": "/rɪˈleɪʃnʃɪp/",
   "pos": "n.",
   "meaning": "人际关系",
   "example": "",
@@ -11449,7 +11449,7 @@
  },
  {
   "word": "average",
-  "phonetic": "/'ævərɪdʒ/",
+  "phonetic": "/ˈævərɪdʒ/",
   "pos": "adj.",
   "meaning": "平均的",
   "example": "",
@@ -11457,7 +11457,7 @@
  },
  {
   "word": "onto",
-  "phonetic": "/'ɒntuː/",
+  "phonetic": "/ˈɒntuː/",
   "pos": "prep.",
   "meaning": "到…之上",
   "example": "",
@@ -11473,7 +11473,7 @@
  },
  {
   "word": "excitement",
-  "phonetic": "/ɪk'saɪtmənt/",
+  "phonetic": "/ɪkˈsaɪtmənt/",
   "pos": "n.",
   "meaning": "激动",
   "example": "",
@@ -11481,7 +11481,7 @@
  },
  {
   "word": "rescue",
-  "phonetic": "/'reskjuː/",
+  "phonetic": "/ˈreskjuː/",
   "pos": "n.",
   "meaning": "救援",
   "example": "",
@@ -11489,7 +11489,7 @@
  },
  {
   "word": "afraid",
-  "phonetic": "/ə'freɪd/",
+  "phonetic": "/əˈfreɪd/",
   "pos": "adj.",
   "meaning": "害怕的；担心的",
   "example": "",
@@ -11497,7 +11497,7 @@
  },
  {
   "word": "meter",
-  "phonetic": "/'miːtər/",
+  "phonetic": "/ˈmiːtər/",
   "pos": "n.",
   "meaning": "米；表",
   "example": "",
@@ -11505,7 +11505,7 @@
  },
  {
   "word": "lemon",
-  "phonetic": "/'lemən/",
+  "phonetic": "/ˈlemən/",
   "pos": "n.",
   "meaning": "柠檬",
   "example": "",
@@ -11513,7 +11513,7 @@
  },
  {
   "word": "talented",
-  "phonetic": "/'tæləntɪd/",
+  "phonetic": "/ˈtæləntɪd/",
   "pos": "adj.",
   "meaning": "才华横溢的",
   "example": "",
@@ -11521,7 +11521,7 @@
  },
  {
   "word": "abroad",
-  "phonetic": "/ə'brɔːd/",
+  "phonetic": "/əˈbrɔːd/",
   "pos": "adv.",
   "meaning": "到国外；在国外",
   "example": "",
@@ -11537,7 +11537,7 @@
  },
  {
   "word": "aggressive",
-  "phonetic": "/ə'ɡresɪv/",
+  "phonetic": "/əˈɡresɪv/",
   "pos": "adj.",
   "meaning": "好斗的",
   "example": "",
@@ -11545,7 +11545,7 @@
  },
  {
   "word": "listener",
-  "phonetic": "/'lɪsənər/",
+  "phonetic": "/ˈlɪsənər/",
   "pos": "n.",
   "meaning": "听众；听者",
   "example": "",
@@ -11561,7 +11561,7 @@
  },
  {
   "word": "stocking",
-  "phonetic": "/'stɒkɪŋ/",
+  "phonetic": "/ˈstɒkɪŋ/",
   "pos": "n.",
   "meaning": "长筒袜",
   "example": "",
@@ -11577,7 +11577,7 @@
  },
  {
   "word": "grammar",
-  "phonetic": "/'ɡræmər/",
+  "phonetic": "/ˈɡræmər/",
   "pos": "n.",
   "meaning": "语法",
   "example": "",
@@ -11585,7 +11585,7 @@
  },
  {
   "word": "researcher",
-  "phonetic": "/rɪ'sɜːtʃər/",
+  "phonetic": "/rɪˈsɜːtʃər/",
   "pos": "n.",
   "meaning": "研究员",
   "example": "",
@@ -11601,7 +11601,7 @@
  },
  {
   "word": "destroy",
-  "phonetic": "/dɪ'strɔɪ/",
+  "phonetic": "/dɪˈstrɔɪ/",
   "pos": "v.",
   "meaning": "破坏",
   "example": "",
@@ -11609,7 +11609,7 @@
  },
  {
   "word": "farmer",
-  "phonetic": "/'fɑːrmər/",
+  "phonetic": "/ˈfɑːrmər/",
   "pos": "n.",
   "meaning": "农民",
   "example": "",
@@ -11617,7 +11617,7 @@
  },
  {
   "word": "refrigerator",
-  "phonetic": "/rɪ'frɪdʒəreɪtər/",
+  "phonetic": "/rɪˈfrɪdʒəreɪtər/",
   "pos": "n.",
   "meaning": "冰箱",
   "example": "",
@@ -11625,7 +11625,7 @@
  },
  {
   "word": "able",
-  "phonetic": "/'eɪbl/",
+  "phonetic": "/ˈeɪbl/",
   "pos": "adj.",
   "meaning": "能够的；可以…的",
   "example": "",
@@ -11633,7 +11633,7 @@
  },
  {
   "word": "cloudy",
-  "phonetic": "/'klaʊdi/",
+  "phonetic": "/ˈklaʊdi/",
   "pos": "adj.",
   "meaning": "多云的",
   "example": "",
@@ -11641,7 +11641,7 @@
  },
  {
   "word": "emergency",
-  "phonetic": "/ɪ'mɜːdʒənsi/",
+  "phonetic": "/ɪˈmɜːdʒənsi/",
   "pos": "n.",
   "meaning": "紧急情况",
   "example": "",
@@ -11649,7 +11649,7 @@
  },
  {
   "word": "tire",
-  "phonetic": "/'taɪər/",
+  "phonetic": "/ˈtaɪər/",
   "pos": "v.",
   "meaning": "疲倦",
   "example": "",
@@ -11657,7 +11657,7 @@
  },
  {
   "word": "safety",
-  "phonetic": "/'seɪfti/",
+  "phonetic": "/ˈseɪfti/",
   "pos": "n.",
   "meaning": "安全；平安",
   "example": "",
@@ -11673,7 +11673,7 @@
  },
  {
   "word": "underline",
-  "phonetic": "/ˌʌndər'laɪn/",
+  "phonetic": "/ˌʌndərˈlaɪn/",
   "pos": "vt.",
   "meaning": "画线；强调",
   "example": "",
@@ -11689,7 +11689,7 @@
  },
  {
   "word": "era",
-  "phonetic": "/'ɪərə/",
+  "phonetic": "/ˈɪərə/",
   "pos": "n.",
   "meaning": "时代；阶段",
   "example": "",
@@ -11697,7 +11697,7 @@
  },
  {
   "word": "firefighter",
-  "phonetic": "/'faɪərfaɪtər/",
+  "phonetic": "/ˈfaɪərfaɪtər/",
   "pos": "n.",
   "meaning": "消防员",
   "example": "",
@@ -11705,7 +11705,7 @@
  },
  {
   "word": "decorate",
-  "phonetic": "/'dekəreɪt/",
+  "phonetic": "/ˈdekəreɪt/",
   "pos": "v.",
   "meaning": "装饰",
   "example": "",
@@ -11721,7 +11721,7 @@
  },
  {
   "word": "bathroom",
-  "phonetic": "/'bɑːθruːm/",
+  "phonetic": "/ˈbɑːθruːm/",
   "pos": "n.",
   "meaning": "浴室",
   "example": "",
@@ -11737,7 +11737,7 @@
  },
  {
   "word": "tugboat",
-  "phonetic": "/'tʌɡbəʊt/",
+  "phonetic": "/ˈtʌɡbəʊt/",
   "pos": "n.",
   "meaning": "拖船",
   "example": "",
@@ -11745,7 +11745,7 @@
  },
  {
   "word": "specific",
-  "phonetic": "/spə'sɪfɪk/",
+  "phonetic": "/spəˈsɪfɪk/",
   "pos": "adj.",
   "meaning": "特定的",
   "example": "",
@@ -11753,7 +11753,7 @@
  },
  {
   "word": "pupil",
-  "phonetic": "/'pjuːpl/",
+  "phonetic": "/ˈpjuːpl/",
   "pos": "n.",
   "meaning": "学生；小学生；瞳孔",
   "example": "",
@@ -11761,7 +11761,7 @@
  },
  {
   "word": "happiness",
-  "phonetic": "/'hæpinəs/",
+  "phonetic": "/ˈhæpinəs/",
   "pos": "n.",
   "meaning": "幸福；快乐",
   "example": "",
@@ -11769,7 +11769,7 @@
  },
  {
   "word": "below",
-  "phonetic": "/bɪ'ləʊ/",
+  "phonetic": "/bɪˈləʊ/",
   "pos": "adv.",
   "meaning": "在…下面",
   "example": "",
@@ -11777,7 +11777,7 @@
  },
  {
   "word": "minus",
-  "phonetic": "/'maɪnəs/",
+  "phonetic": "/ˈmaɪnəs/",
   "pos": "prep./n.",
   "meaning": "减去；减号",
   "example": "",
@@ -11793,7 +11793,7 @@
  },
  {
   "word": "expert",
-  "phonetic": "/'ekspɜːt/",
+  "phonetic": "/ˈekspɜːt/",
   "pos": "n.",
   "meaning": "专家",
   "example": "",
@@ -11801,7 +11801,7 @@
  },
  {
   "word": "learner",
-  "phonetic": "/'lɜːnər/",
+  "phonetic": "/ˈlɜːnər/",
   "pos": "n.",
   "meaning": "学习者",
   "example": "",
@@ -11809,7 +11809,7 @@
  },
  {
   "word": "bravely",
-  "phonetic": "/'breɪvli/",
+  "phonetic": "/ˈbreɪvli/",
   "pos": "adv.",
   "meaning": "勇敢的",
   "example": "",
@@ -11817,7 +11817,7 @@
  },
  {
   "word": "tiger",
-  "phonetic": "/'taɪɡər/",
+  "phonetic": "/ˈtaɪɡər/",
   "pos": "n.",
   "meaning": "老虎",
   "example": "",
@@ -11833,7 +11833,7 @@
  },
  {
   "word": "measure",
-  "phonetic": "/'meʒər/",
+  "phonetic": "/ˈmeʒər/",
   "pos": "v.",
   "meaning": "测量；措施",
   "example": "",
@@ -11841,7 +11841,7 @@
  },
  {
   "word": "summer",
-  "phonetic": "/'sʌmər/",
+  "phonetic": "/ˈsʌmər/",
   "pos": "n.",
   "meaning": "夏季；夏天",
   "example": "",
@@ -11849,7 +11849,7 @@
  },
  {
   "word": "fool",
-  "phonetic": "/fu:l/",
+  "phonetic": "/fuːl/",
   "pos": "v./n.",
   "meaning": "欺骗；蠢人",
   "example": "",
@@ -11857,7 +11857,7 @@
  },
  {
   "word": "dinner",
-  "phonetic": "/'dɪnər/",
+  "phonetic": "/ˈdɪnər/",
   "pos": "n.",
   "meaning": "正餐；主餐；晚餐",
   "example": "",
@@ -11865,7 +11865,7 @@
  },
  {
   "word": "convenient",
-  "phonetic": "/kən'vi:niənt/",
+  "phonetic": "/kənˈviːniənt/",
   "pos": "adj.",
   "meaning": "便利的",
   "example": "",
@@ -11873,7 +11873,7 @@
  },
  {
   "word": "along",
-  "phonetic": "/ə'lɔ:ŋ/",
+  "phonetic": "/əˈlɔːŋ/",
   "pos": "prep./adv.",
   "meaning": "沿着；一起",
   "example": "",
@@ -11889,7 +11889,7 @@
  },
  {
   "word": "form",
-  "phonetic": "/fɔ:rm/",
+  "phonetic": "/fɔːrm/",
   "pos": "n.",
   "meaning": "形式；形成",
   "example": "",
@@ -11897,7 +11897,7 @@
  },
  {
   "word": "defect",
-  "phonetic": "/'di:fekt/",
+  "phonetic": "/ˈdiːfekt/",
   "pos": "n.",
   "meaning": "毛病；缺点",
   "example": "",
@@ -11905,7 +11905,7 @@
  },
  {
   "word": "heart",
-  "phonetic": "/hɑ:rt/",
+  "phonetic": "/hɑːrt/",
   "pos": "n.",
   "meaning": "心脏；内心",
   "example": "",
@@ -11913,7 +11913,7 @@
  },
  {
   "word": "London",
-  "phonetic": "/'lʌndən/",
+  "phonetic": "/ˈlʌndən/",
   "pos": "n.",
   "meaning": "伦敦",
   "example": "",
@@ -11921,7 +11921,7 @@
  },
  {
   "word": "mark",
-  "phonetic": "/mɑ:rk/",
+  "phonetic": "/mɑːrk/",
   "pos": "v.",
   "meaning": "标志；纪念",
   "example": "",
@@ -11929,7 +11929,7 @@
  },
  {
   "word": "rubber",
-  "phonetic": "/'rʌbər/",
+  "phonetic": "/ˈrʌbər/",
   "pos": "n.",
   "meaning": "橡胶",
   "example": "",
@@ -11945,7 +11945,7 @@
  },
  {
   "word": "friendly",
-  "phonetic": "/'frendli/",
+  "phonetic": "/ˈfrendli/",
   "pos": "adj.",
   "meaning": "友好的",
   "example": "",
@@ -11953,7 +11953,7 @@
  },
  {
   "word": "headmaster",
-  "phonetic": "/hed'mɑ:stər/",
+  "phonetic": "/hedˈmɑːstər/",
   "pos": "n.",
   "meaning": "男校长",
   "example": "",
@@ -11969,7 +11969,7 @@
  },
  {
   "word": "proper",
-  "phonetic": "/'prɑ:pər/",
+  "phonetic": "/ˈprɑːpər/",
   "pos": "adj.",
   "meaning": "合适的",
   "example": "",
@@ -11977,7 +11977,7 @@
  },
  {
   "word": "meme",
-  "phonetic": "/mi:m/",
+  "phonetic": "/miːm/",
   "pos": "n.",
   "meaning": "表情包",
   "example": "",
@@ -11985,7 +11985,7 @@
  },
  {
   "word": "intend",
-  "phonetic": "/ɪn'tend/",
+  "phonetic": "/ɪnˈtend/",
   "pos": "v.",
   "meaning": "想要；计划",
   "example": "",
@@ -11993,7 +11993,7 @@
  },
  {
   "word": "cookie",
-  "phonetic": "/'kʊki/",
+  "phonetic": "/ˈkʊki/",
   "pos": "n.",
   "meaning": "曲奇饼",
   "example": "",
@@ -12001,7 +12001,7 @@
  },
  {
   "word": "downtown",
-  "phonetic": "/'daʊntaʊn/",
+  "phonetic": "/ˈdaʊntaʊn/",
   "pos": "adj.",
   "meaning": "市中心的",
   "example": "",
@@ -12009,7 +12009,7 @@
  },
  {
   "word": "travel",
-  "phonetic": "/'trævl/",
+  "phonetic": "/ˈtrævl/",
   "pos": "v.",
   "meaning": "旅行；行进",
   "example": "",
@@ -12033,7 +12033,7 @@
  },
  {
   "word": "dictation",
-  "phonetic": "/dɪk'teɪʃn/",
+  "phonetic": "/dɪkˈteɪʃn/",
   "pos": "n.",
   "meaning": "口述",
   "example": "",
@@ -12041,7 +12041,7 @@
  },
  {
   "word": "smart",
-  "phonetic": "/smɑ:rt/",
+  "phonetic": "/smɑːrt/",
   "pos": "adj.",
   "meaning": "聪明的",
   "example": "",
@@ -12049,7 +12049,7 @@
  },
  {
   "word": "camera",
-  "phonetic": "/'kæmərə/",
+  "phonetic": "/ˈkæmərə/",
   "pos": "n.",
   "meaning": "照相机",
   "example": "",
@@ -12057,7 +12057,7 @@
  },
  {
   "word": "baseball",
-  "phonetic": "/'beɪsbɔ:l/",
+  "phonetic": "/ˈbeɪsbɔːl/",
   "pos": "n.",
   "meaning": "棒球",
   "example": "",
@@ -12065,7 +12065,7 @@
  },
  {
   "word": "voluntary",
-  "phonetic": "/'vɑ:lənteri/",
+  "phonetic": "/ˈvɑːlənteri/",
   "pos": "adj.",
   "meaning": "自愿的",
   "example": "",
@@ -12089,7 +12089,7 @@
  },
  {
   "word": "explore",
-  "phonetic": "/ɪk'splɔ:r/",
+  "phonetic": "/ɪkˈsplɔːr/",
   "pos": "v.",
   "meaning": "探险",
   "example": "",
@@ -12105,7 +12105,7 @@
  },
  {
   "word": "long",
-  "phonetic": "/lɔ:ŋ/",
+  "phonetic": "/lɔːŋ/",
   "pos": "adj.",
   "meaning": "长的；远的",
   "example": "",
@@ -12121,7 +12121,7 @@
  },
  {
   "word": "valley",
-  "phonetic": "/'væli/",
+  "phonetic": "/ˈvæli/",
   "pos": "n.",
   "meaning": "山谷",
   "example": "",
@@ -12137,7 +12137,7 @@
  },
  {
   "word": "learned",
-  "phonetic": "/'lɜ:rnɪd/",
+  "phonetic": "/ˈlɜːrnɪd/",
   "pos": "adj.",
   "meaning": "博学的",
   "example": "",
@@ -12145,7 +12145,7 @@
  },
  {
   "word": "rock",
-  "phonetic": "/rɑ:k/",
+  "phonetic": "/rɑːk/",
   "pos": "n.",
   "meaning": "岩石；石头",
   "example": "",
@@ -12153,7 +12153,7 @@
  },
  {
   "word": "bedroom",
-  "phonetic": "/'bedru:m/",
+  "phonetic": "/ˈbedruːm/",
   "pos": "n.",
   "meaning": "卧室",
   "example": "",
@@ -12161,7 +12161,7 @@
  },
  {
   "word": "programmer",
-  "phonetic": "/'prəʊɡræmər/",
+  "phonetic": "/ˈprəʊɡræmər/",
   "pos": "n.",
   "meaning": "编程人员",
   "example": "",
@@ -12169,7 +12169,7 @@
  },
  {
   "word": "table",
-  "phonetic": "/'teɪbl/",
+  "phonetic": "/ˈteɪbl/",
   "pos": "n.",
   "meaning": "桌子；台子",
   "example": "",
@@ -12177,7 +12177,7 @@
  },
  {
   "word": "monkey",
-  "phonetic": "/'mʌŋki/",
+  "phonetic": "/ˈmʌŋki/",
   "pos": "n.",
   "meaning": "猴子",
   "example": "",
@@ -12185,7 +12185,7 @@
  },
  {
   "word": "academy",
-  "phonetic": "/ə'kædəmi/",
+  "phonetic": "/əˈkædəmi/",
   "pos": "n.",
   "meaning": "学院",
   "example": "",
@@ -12193,7 +12193,7 @@
  },
  {
   "word": "part",
-  "phonetic": "/pɑ:rt/",
+  "phonetic": "/pɑːrt/",
   "pos": "n.",
   "meaning": "部分；部位",
   "example": "",
@@ -12201,7 +12201,7 @@
  },
  {
   "word": "funny",
-  "phonetic": "/'fʌni/",
+  "phonetic": "/ˈfʌni/",
   "pos": "adj.",
   "meaning": "滑稽的",
   "example": "",
@@ -12233,7 +12233,7 @@
  },
  {
   "word": "leather",
-  "phonetic": "/'leðər/",
+  "phonetic": "/ˈleðər/",
   "pos": "n.",
   "meaning": "皮革",
   "example": "",
@@ -12241,7 +12241,7 @@
  },
  {
   "word": "devotion",
-  "phonetic": "/dɪ'vəʊʃn/",
+  "phonetic": "/dɪˈvəʊʃn/",
   "pos": "n.",
   "meaning": "忠诚",
   "example": "",
@@ -12265,7 +12265,7 @@
  },
  {
   "word": "metal",
-  "phonetic": "/'metl/",
+  "phonetic": "/ˈmetl/",
   "pos": "n.",
   "meaning": "金属",
   "example": "",
@@ -12281,7 +12281,7 @@
  },
  {
   "word": "working",
-  "phonetic": "/'wɜ:rkɪŋ/",
+  "phonetic": "/ˈwɜːrkɪŋ/",
   "pos": "adj.",
   "meaning": "工作的",
   "example": "",
@@ -12297,7 +12297,7 @@
  },
  {
   "word": "sugar",
-  "phonetic": "/'ʃʊɡər/",
+  "phonetic": "/ˈʃʊɡər/",
   "pos": "n.",
   "meaning": "食糖",
   "example": "",
@@ -12321,7 +12321,7 @@
  },
  {
   "word": "handsome",
-  "phonetic": "/'hænsəm/",
+  "phonetic": "/ˈhænsəm/",
   "pos": "adj.",
   "meaning": "帅气的",
   "example": "",
@@ -12329,7 +12329,7 @@
  },
  {
   "word": "painter",
-  "phonetic": "/'peɪntər/",
+  "phonetic": "/ˈpeɪntər/",
   "pos": "n.",
   "meaning": "画家",
   "example": "",
@@ -12345,7 +12345,7 @@
  },
  {
   "word": "copy",
-  "phonetic": "/'kɑ:pi/",
+  "phonetic": "/ˈkɑːpi/",
   "pos": "n./v.",
   "meaning": "副本；复制",
   "example": "",
@@ -12353,7 +12353,7 @@
  },
  {
   "word": "art",
-  "phonetic": "/ɑ:rt/",
+  "phonetic": "/ɑːrt/",
   "pos": "n.",
   "meaning": "艺术；美术；技艺",
   "example": "",
@@ -12361,7 +12361,7 @@
  },
  {
   "word": "Russian",
-  "phonetic": "/'rʌʃn/",
+  "phonetic": "/ˈrʌʃn/",
   "pos": "adj.",
   "meaning": "俄罗斯的",
   "example": "",
@@ -12385,7 +12385,7 @@
  },
  {
   "word": "network",
-  "phonetic": "/'netwɜ:rk/",
+  "phonetic": "/ˈnetwɜːrk/",
   "pos": "n.",
   "meaning": "网络",
   "example": "",
@@ -12393,7 +12393,7 @@
  },
  {
   "word": "September",
-  "phonetic": "/sep'tembər/",
+  "phonetic": "/sepˈtembər/",
   "pos": "n.",
   "meaning": "九月",
   "example": "",
@@ -12401,7 +12401,7 @@
  },
  {
   "word": "glasses",
-  "phonetic": "/'ɡlæsɪz/",
+  "phonetic": "/ˈɡlæsɪz/",
   "pos": "n.",
   "meaning": "眼镜",
   "example": "",
@@ -12409,7 +12409,7 @@
  },
  {
   "word": "ruler",
-  "phonetic": "/'ru:lər/",
+  "phonetic": "/ˈruːlər/",
   "pos": "n.",
   "meaning": "直尺",
   "example": "",
@@ -12417,7 +12417,7 @@
  },
  {
   "word": "palace",
-  "phonetic": "/'pæləs/",
+  "phonetic": "/ˈpæləs/",
   "pos": "n.",
   "meaning": "宫殿",
   "example": "",
@@ -12425,7 +12425,7 @@
  },
  {
   "word": "gentle",
-  "phonetic": "/'dʒentl/",
+  "phonetic": "/ˈdʒentl/",
   "pos": "adj.",
   "meaning": "温和的",
   "example": "",
@@ -12433,7 +12433,7 @@
  },
  {
   "word": "conference",
-  "phonetic": "/'kɑ:nsərəns/",
+  "phonetic": "/ˈkɑːnsərəns/",
   "pos": "n.",
   "meaning": "会议",
   "example": "",
@@ -12449,7 +12449,7 @@
  },
  {
   "word": "uncle",
-  "phonetic": "/'ʌŋkl/",
+  "phonetic": "/ˈʌŋkl/",
   "pos": "n.",
   "meaning": "伯父；姑父",
   "example": "",
@@ -12457,7 +12457,7 @@
  },
  {
   "word": "juice",
-  "phonetic": "/dʒu:s/",
+  "phonetic": "/dʒuːs/",
   "pos": "n.",
   "meaning": "果汁",
   "example": "",
@@ -12465,7 +12465,7 @@
  },
  {
   "word": "paragraph",
-  "phonetic": "/'pærəɡrɑ:f/",
+  "phonetic": "/ˈpærəɡrɑːf/",
   "pos": "n.",
   "meaning": "段；节",
   "example": "",
@@ -12481,7 +12481,7 @@
  },
  {
   "word": "chopsticks",
-  "phonetic": "/'tʃɑ:pstɪks/",
+  "phonetic": "/ˈtʃɑːpstɪks/",
   "pos": "n.",
   "meaning": "筷子",
   "example": "",
@@ -12489,7 +12489,7 @@
  },
  {
   "word": "memory",
-  "phonetic": "/'meməri/",
+  "phonetic": "/ˈmeməri/",
   "pos": "n.",
   "meaning": "回忆；记性",
   "example": "",
@@ -12497,7 +12497,7 @@
  },
  {
   "word": "exchange",
-  "phonetic": "/ɪks'tʃeɪndʒ/",
+  "phonetic": "/ɪksˈtʃeɪndʒ/",
   "pos": "v.",
   "meaning": "交换",
   "example": "",
@@ -12505,7 +12505,7 @@
  },
  {
   "word": "careless",
-  "phonetic": "/'keərləs/",
+  "phonetic": "/ˈkeərləs/",
   "pos": "adj.",
   "meaning": "粗心的",
   "example": "",
@@ -12513,7 +12513,7 @@
  },
  {
   "word": "snowy",
-  "phonetic": "/'snoʊi/",
+  "phonetic": "/ˈsnoʊi/",
   "pos": "adj.",
   "meaning": "多雪的",
   "example": "",
@@ -12521,7 +12521,7 @@
  },
  {
   "word": "fast",
-  "phonetic": "/fɑ:st/",
+  "phonetic": "/fɑːst/",
   "pos": "adj.",
   "meaning": "快速的；迅速的",
   "example": "",
@@ -12529,7 +12529,7 @@
  },
  {
   "word": "exist",
-  "phonetic": "/ɪɡ'zɪst/",
+  "phonetic": "/ɪɡˈzɪst/",
   "pos": "vi./v.",
   "meaning": "存在；出现",
   "example": "",
@@ -12537,7 +12537,7 @@
  },
  {
   "word": "alone",
-  "phonetic": "/ə'loʊn/",
+  "phonetic": "/əˈloʊn/",
   "pos": "adj.",
   "meaning": "单独的；孤独的",
   "example": "",
@@ -12545,7 +12545,7 @@
  },
  {
   "word": "theater",
-  "phonetic": "/'θi:ətər/",
+  "phonetic": "/ˈθiːətər/",
   "pos": "n.",
   "meaning": "戏剧",
   "example": "",
@@ -12553,7 +12553,7 @@
  },
  {
   "word": "awake",
-  "phonetic": "/ə'weɪk/",
+  "phonetic": "/əˈweɪk/",
   "pos": "adj.",
   "meaning": "醒着的",
   "example": "",
@@ -12561,7 +12561,7 @@
  },
  {
   "word": "Tuesday",
-  "phonetic": "/'tu:zdeɪ/",
+  "phonetic": "/ˈtuːzdeɪ/",
   "pos": "n.",
   "meaning": "星期二",
   "example": "",
@@ -12569,7 +12569,7 @@
  },
  {
   "word": "exercise",
-  "phonetic": "/'eksəsaɪz/",
+  "phonetic": "/ˈeksəsaɪz/",
   "pos": "v.",
   "meaning": "锻炼",
   "example": "",
@@ -12585,7 +12585,7 @@
  },
  {
   "word": "manager",
-  "phonetic": "/'mænɪdʒər/",
+  "phonetic": "/ˈmænɪdʒər/",
   "pos": "n.",
   "meaning": "经理",
   "example": "",
@@ -12593,7 +12593,7 @@
  },
  {
   "word": "autumn",
-  "phonetic": "/'ɔ:təm/",
+  "phonetic": "/ˈɔːtəm/",
   "pos": "n.",
   "meaning": "秋天",
   "example": "",
@@ -12601,7 +12601,7 @@
  },
  {
   "word": "recently",
-  "phonetic": "/'ri:sntli/",
+  "phonetic": "/ˈriːsntli/",
   "pos": "adv.",
   "meaning": "最近",
   "example": "",
@@ -12617,7 +12617,7 @@
  },
  {
   "word": "unusual",
-  "phonetic": "/ʌn'ju:ʒuəl/",
+  "phonetic": "/ʌnˈjuːʒuəl/",
   "pos": "adj.",
   "meaning": "不寻常的",
   "example": "",
@@ -12625,7 +12625,7 @@
  },
  {
   "word": "flour",
-  "phonetic": "/'flaʊər/",
+  "phonetic": "/ˈflaʊər/",
   "pos": "n.",
   "meaning": "面粉",
   "example": "",
@@ -12641,7 +12641,7 @@
  },
  {
   "word": "borrow",
-  "phonetic": "/'bɒrəʊ/",
+  "phonetic": "/ˈbɒrəʊ/",
   "pos": "vt.",
   "meaning": "借；借入；借用",
   "example": "",
@@ -12649,7 +12649,7 @@
  },
  {
   "word": "mathematics",
-  "phonetic": "/ˌmæθə'mætɪks/",
+  "phonetic": "/ˌmæθəˈmætɪks/",
   "pos": "n.",
   "meaning": "数学；运算",
   "example": "",
@@ -12657,7 +12657,7 @@
  },
  {
   "word": "northwest",
-  "phonetic": "/ˌnɔ:θ'west/",
+  "phonetic": "/ˌnɔːθˈwest/",
   "pos": "adj./n./adv.",
   "meaning": "在西北的；西北方；西北",
   "example": "",
@@ -12665,7 +12665,7 @@
  },
  {
   "word": "stupid",
-  "phonetic": "/'stju:pɪd/",
+  "phonetic": "/ˈstjuːpɪd/",
   "pos": "adj./n.",
   "meaning": "愚蠢的；笨的；笨蛋",
   "example": "",
@@ -12673,7 +12673,7 @@
  },
  {
   "word": "labor",
-  "phonetic": "/'leɪbər/",
+  "phonetic": "/ˈleɪbər/",
   "pos": "n./v./adj.",
   "meaning": "劳动；劳力；劳工；工作",
   "example": "",
@@ -12697,7 +12697,7 @@
  },
  {
   "word": "talkative",
-  "phonetic": "/'tɔ:kətɪv/",
+  "phonetic": "/ˈtɔːkətɪv/",
   "pos": "adj.",
   "meaning": "健谈的；爱说话的",
   "example": "",
@@ -12705,7 +12705,7 @@
  },
  {
   "word": "yesterday",
-  "phonetic": "/'jestərdeɪ/",
+  "phonetic": "/ˈjestərdeɪ/",
   "pos": "adv./n./adj.",
   "meaning": "在昨天；昨天；过时的",
   "example": "",
@@ -12721,7 +12721,7 @@
  },
  {
   "word": "Saturday",
-  "phonetic": "/'sætərdeɪ/",
+  "phonetic": "/ˈsætərdeɪ/",
   "pos": "n.",
   "meaning": "星期六",
   "example": "",
@@ -12737,7 +12737,7 @@
  },
  {
   "word": "sausage",
-  "phonetic": "/'sɔ:sɪdʒ/",
+  "phonetic": "/ˈsɔːsɪdʒ/",
   "pos": "n.",
   "meaning": "香肠；干熏香肠",
   "example": "",
@@ -12753,7 +12753,7 @@
  },
  {
   "word": "defeat",
-  "phonetic": "/dɪ'fi:t/",
+  "phonetic": "/dɪˈfiːt/",
   "pos": "v./n.",
   "meaning": "打败；失败",
   "example": "",
@@ -12761,7 +12761,7 @@
  },
  {
   "word": "modern",
-  "phonetic": "/'mɒdərn/",
+  "phonetic": "/ˈmɒdərn/",
   "pos": "adj.",
   "meaning": "当今的",
   "example": "",
@@ -12769,7 +12769,7 @@
  },
  {
   "word": "cousin",
-  "phonetic": "/'kʌzn/",
+  "phonetic": "/ˈkʌzn/",
   "pos": "n.",
   "meaning": "表兄；表弟；表姐；表妹",
   "example": "",
@@ -12785,7 +12785,7 @@
  },
  {
   "word": "disaster",
-  "phonetic": "/dɪ'zɑ:stər/",
+  "phonetic": "/dɪˈzɑːstər/",
   "pos": "n.",
   "meaning": "灾难",
   "example": "",
@@ -12793,7 +12793,7 @@
  },
  {
   "word": "knee",
-  "phonetic": "/ni:/",
+  "phonetic": "/niː/",
   "pos": "n.",
   "meaning": "膝盖",
   "example": "",
@@ -12817,7 +12817,7 @@
  },
  {
   "word": "written",
-  "phonetic": "/'rɪtn/",
+  "phonetic": "/ˈrɪtn/",
   "pos": "adj.",
   "meaning": "书面的",
   "example": "",
@@ -12825,7 +12825,7 @@
  },
  {
   "word": "finish",
-  "phonetic": "/'fɪnɪʃ/",
+  "phonetic": "/ˈfɪnɪʃ/",
   "pos": "v./n.",
   "meaning": "完成；结束",
   "example": "",
@@ -12841,7 +12841,7 @@
  },
  {
   "word": "Paris",
-  "phonetic": "/'pærɪs/",
+  "phonetic": "/ˈpærɪs/",
   "pos": "n.",
   "meaning": "巴黎（法国首都）",
   "example": "",
@@ -12849,7 +12849,7 @@
  },
  {
   "word": "tailor",
-  "phonetic": "/'teɪlər/",
+  "phonetic": "/ˈteɪlər/",
   "pos": "n.",
   "meaning": "裁缝",
   "example": "",
@@ -12873,7 +12873,7 @@
  },
  {
   "word": "starve",
-  "phonetic": "/stɑ:v/",
+  "phonetic": "/stɑːv/",
   "pos": "v.",
   "meaning": "挨饿",
   "example": "",
@@ -12889,7 +12889,7 @@
  },
  {
   "word": "friendship",
-  "phonetic": "/'frendʃɪp/",
+  "phonetic": "/ˈfrendʃɪp/",
   "pos": "n.",
   "meaning": "友谊",
   "example": "",
@@ -12897,7 +12897,7 @@
  },
  {
   "word": "wooden",
-  "phonetic": "/'wʊdn/",
+  "phonetic": "/ˈwʊdn/",
   "pos": "adj.",
   "meaning": "木制的",
   "example": "",
@@ -12905,7 +12905,7 @@
  },
  {
   "word": "useful",
-  "phonetic": "/'ju:sfʊl/",
+  "phonetic": "/ˈjuːsfʊl/",
   "pos": "adj.",
   "meaning": "有用的",
   "example": "",
@@ -12921,7 +12921,7 @@
  },
  {
   "word": "succeed",
-  "phonetic": "/sək'si:d/",
+  "phonetic": "/səkˈsiːd/",
   "pos": "v.",
   "meaning": "成功",
   "example": "",
@@ -12937,7 +12937,7 @@
  },
  {
   "word": "deed",
-  "phonetic": "/di:d/",
+  "phonetic": "/diːd/",
   "pos": "n.",
   "meaning": "行为",
   "example": "",
@@ -12945,7 +12945,7 @@
  },
  {
   "word": "guilty",
-  "phonetic": "/'gɪlti/",
+  "phonetic": "/ˈgɪlti/",
   "pos": "adj.",
   "meaning": "内疚的",
   "example": "",
@@ -12953,7 +12953,7 @@
  },
  {
   "word": "order",
-  "phonetic": "/'ɔ:rdər/",
+  "phonetic": "/ˈɔːrdər/",
   "pos": "n.",
   "meaning": "目的；顺序",
   "example": "",
@@ -12961,7 +12961,7 @@
  },
  {
   "word": "besides",
-  "phonetic": "/bɪ'saɪdz/",
+  "phonetic": "/bɪˈsaɪdz/",
   "pos": "adv.",
   "meaning": "此外；另外",
   "example": "",
@@ -12969,7 +12969,7 @@
  },
  {
   "word": "organizer",
-  "phonetic": "/'ɔ:rgənaɪzər/",
+  "phonetic": "/ˈɔːrgənaɪzər/",
   "pos": "n.",
   "meaning": "组织者",
   "example": "",
@@ -12977,7 +12977,7 @@
  },
  {
   "word": "internet",
-  "phonetic": "/'ɪntərnet/",
+  "phonetic": "/ˈɪntərnet/",
   "pos": "n.",
   "meaning": "互联网",
   "example": "",
@@ -12985,7 +12985,7 @@
  },
  {
   "word": "goldfish",
-  "phonetic": "/'gəʊldfɪʃ/",
+  "phonetic": "/ˈgəʊldfɪʃ/",
   "pos": "n.",
   "meaning": "金鱼",
   "example": "",
@@ -12993,7 +12993,7 @@
  },
  {
   "word": "silence",
-  "phonetic": "/'saɪləns/",
+  "phonetic": "/ˈsaɪləns/",
   "pos": "n.",
   "meaning": "沉默",
   "example": "",
@@ -13009,7 +13009,7 @@
  },
  {
   "word": "correct",
-  "phonetic": "/kə'rekt/",
+  "phonetic": "/kəˈrekt/",
   "pos": "adj.",
   "meaning": "正确的",
   "example": "",
@@ -13017,7 +13017,7 @@
  },
  {
   "word": "satellite",
-  "phonetic": "/'sætəlaɪt/",
+  "phonetic": "/ˈsætəlaɪt/",
   "pos": "n.",
   "meaning": "卫星",
   "example": "",
@@ -13025,7 +13025,7 @@
  },
  {
   "word": "disappearance",
-  "phonetic": "/ˌdɪsə'pɪərəns/",
+  "phonetic": "/ˌdɪsəˈpɪərəns/",
   "pos": "n.",
   "meaning": "消失",
   "example": "",
@@ -13041,7 +13041,7 @@
  },
  {
   "word": "subway",
-  "phonetic": "/'sʌbweɪ/",
+  "phonetic": "/ˈsʌbweɪ/",
   "pos": "n.",
   "meaning": "地铁",
   "example": "",
@@ -13057,7 +13057,7 @@
  },
  {
   "word": "field",
-  "phonetic": "/fi:ld/",
+  "phonetic": "/fiːld/",
   "pos": "n.",
   "meaning": "田野；田地",
   "example": "",
@@ -13081,7 +13081,7 @@
  },
  {
   "word": "honest",
-  "phonetic": "/'ɒnɪst/",
+  "phonetic": "/ˈɒnɪst/",
   "pos": "adj.",
   "meaning": "诚实的",
   "example": "",
@@ -13089,7 +13089,7 @@
  },
  {
   "word": "Europe",
-  "phonetic": "/'jʊərəp/",
+  "phonetic": "/ˈjʊərəp/",
   "pos": "n.",
   "meaning": "欧洲",
   "example": "",
@@ -13105,7 +13105,7 @@
  },
  {
   "word": "access",
-  "phonetic": "/'ækses/",
+  "phonetic": "/ˈækses/",
   "pos": "n.",
   "meaning": "访问",
   "example": "",
@@ -13113,7 +13113,7 @@
  },
  {
   "word": "credit",
-  "phonetic": "/'kredɪt/",
+  "phonetic": "/ˈkredɪt/",
   "pos": "n.",
   "meaning": "信贷；信用",
   "example": "",
@@ -13121,7 +13121,7 @@
  },
  {
   "word": "object",
-  "phonetic": "/'ɒbdʒekt/",
+  "phonetic": "/ˈɒbdʒekt/",
   "pos": "n.",
   "meaning": "物品",
   "example": "",
@@ -13129,7 +13129,7 @@
  },
  {
   "word": "northern",
-  "phonetic": "/'nɔ:ðərn/",
+  "phonetic": "/ˈnɔːðərn/",
   "pos": "adj.",
   "meaning": "北部的",
   "example": "",
@@ -13137,7 +13137,7 @@
  },
  {
   "word": "beef",
-  "phonetic": "/bi:f/",
+  "phonetic": "/biːf/",
   "pos": "n.",
   "meaning": "牛肉",
   "example": "",
@@ -13145,7 +13145,7 @@
  },
  {
   "word": "queue",
-  "phonetic": "/kju:/",
+  "phonetic": "/kjuː/",
   "pos": "v.",
   "meaning": "排队等候",
   "example": "",
@@ -13153,7 +13153,7 @@
  },
  {
   "word": "Friday",
-  "phonetic": "/'fraɪdeɪ/",
+  "phonetic": "/ˈfraɪdeɪ/",
   "pos": "n.",
   "meaning": "星期五",
   "example": "",
@@ -13161,7 +13161,7 @@
  },
  {
   "word": "panda",
-  "phonetic": "/'pændə/",
+  "phonetic": "/ˈpændə/",
   "pos": "n.",
   "meaning": "熊猫",
   "example": "",
@@ -13169,7 +13169,7 @@
  },
  {
   "word": "rule",
-  "phonetic": "/ru:l/",
+  "phonetic": "/ruːl/",
   "pos": "n.",
   "meaning": "规则；规定",
   "example": "",
@@ -13177,7 +13177,7 @@
  },
  {
   "word": "fragile",
-  "phonetic": "/'frædʒl/",
+  "phonetic": "/ˈfrædʒl/",
   "pos": "adj.",
   "meaning": "易碎的",
   "example": "",
@@ -13185,7 +13185,7 @@
  },
  {
   "word": "penny",
-  "phonetic": "/'peni/",
+  "phonetic": "/ˈpeni/",
   "pos": "n.",
   "meaning": "便士",
   "example": "",
@@ -13201,7 +13201,7 @@
  },
  {
   "word": "robot",
-  "phonetic": "/'rəʊbɒt/",
+  "phonetic": "/ˈrəʊbɒt/",
   "pos": "n.",
   "meaning": "机器人",
   "example": "",
@@ -13209,7 +13209,7 @@
  },
  {
   "word": "July",
-  "phonetic": "/dʒu'laɪ/",
+  "phonetic": "/dʒuˈlaɪ/",
   "pos": "n.",
   "meaning": "七月",
   "example": "",
@@ -13225,7 +13225,7 @@
  },
  {
   "word": "heavily",
-  "phonetic": "/'hevɪli/",
+  "phonetic": "/ˈhevɪli/",
   "pos": "adv.",
   "meaning": "沉重地",
   "example": "",
@@ -13233,7 +13233,7 @@
  },
  {
   "word": "shyness",
-  "phonetic": "/'ʃaɪnəs/",
+  "phonetic": "/ˈʃaɪnəs/",
   "pos": "n.",
   "meaning": "羞怯",
   "example": "",
@@ -13241,7 +13241,7 @@
  },
  {
   "word": "envy",
-  "phonetic": "/'envi/",
+  "phonetic": "/ˈenvi/",
   "pos": "v.",
   "meaning": "忌妒",
   "example": "",
@@ -13249,7 +13249,7 @@
  },
  {
   "word": "bully",
-  "phonetic": "/'bʊli/",
+  "phonetic": "/ˈbʊli/",
   "pos": "v.",
   "meaning": "侮辱",
   "example": "",
@@ -13257,7 +13257,7 @@
  },
  {
   "word": "whenever",
-  "phonetic": "/wen'evər/",
+  "phonetic": "/wenˈevər/",
   "pos": "conj.",
   "meaning": "无论何时",
   "example": "",
@@ -13265,7 +13265,7 @@
  },
  {
   "word": "impolite",
-  "phonetic": "/ˌɪmpə'laɪt/",
+  "phonetic": "/ˌɪmpəˈlaɪt/",
   "pos": "adj.",
   "meaning": "不礼貌的",
   "example": "",
@@ -13281,7 +13281,7 @@
  },
  {
   "word": "natural",
-  "phonetic": "/'nætʃrəl/",
+  "phonetic": "/ˈnætʃrəl/",
   "pos": "adj.",
   "meaning": "天然的",
   "example": "",
@@ -13289,7 +13289,7 @@
  },
  {
   "word": "listen",
-  "phonetic": "/'lɪsn/",
+  "phonetic": "/ˈlɪsn/",
   "pos": "v.",
   "meaning": "听；倾听",
   "example": "",
@@ -13297,7 +13297,7 @@
  },
  {
   "word": "sheep",
-  "phonetic": "/ʃi:p/",
+  "phonetic": "/ʃiːp/",
   "pos": "n.",
   "meaning": "绵羊",
   "example": "",
@@ -13305,7 +13305,7 @@
  },
  {
   "word": "bicycle",
-  "phonetic": "/'baɪsɪkl/",
+  "phonetic": "/ˈbaɪsɪkl/",
   "pos": "n.",
   "meaning": "自行车",
   "example": "",
@@ -13313,7 +13313,7 @@
  },
  {
   "word": "virus",
-  "phonetic": "/'vaɪrəs/",
+  "phonetic": "/ˈvaɪrəs/",
   "pos": "n.",
   "meaning": "病毒",
   "example": "",
@@ -13321,7 +13321,7 @@
  },
  {
   "word": "distance",
-  "phonetic": "/'dɪstəns/",
+  "phonetic": "/ˈdɪstəns/",
   "pos": "n.",
   "meaning": "距离",
   "example": "",
@@ -13329,7 +13329,7 @@
  },
  {
   "word": "gentleman",
-  "phonetic": "/'dʒentlmən/",
+  "phonetic": "/ˈdʒentlmən/",
   "pos": "n.",
   "meaning": "绅士；有教养的人",
   "example": "",
@@ -13337,7 +13337,7 @@
  },
  {
   "word": "curious",
-  "phonetic": "/'kjʊəriəs/",
+  "phonetic": "/ˈkjʊəriəs/",
   "pos": "adj.",
   "meaning": "好奇的",
   "example": "",
@@ -13353,7 +13353,7 @@
  },
  {
   "word": "war",
-  "phonetic": "/wɔ:r/",
+  "phonetic": "/wɔːr/",
   "pos": "n.",
   "meaning": "战争",
   "example": "",
@@ -13361,7 +13361,7 @@
  },
  {
   "word": "corner",
-  "phonetic": "/'kɔ:rnər/",
+  "phonetic": "/ˈkɔːrnər/",
   "pos": "n.",
   "meaning": "角落；角",
   "example": "",
@@ -13369,7 +13369,7 @@
  },
  {
   "word": "Macao",
-  "phonetic": "/mə'kaʊ/",
+  "phonetic": "/məˈkaʊ/",
   "pos": "n.",
   "meaning": "中国澳门",
   "example": "",
@@ -13385,7 +13385,7 @@
  },
  {
   "word": "quarter",
-  "phonetic": "/'kwɔ:rtər/",
+  "phonetic": "/ˈkwɔːrtər/",
   "pos": "n.",
   "meaning": "四分之一",
   "example": "",
@@ -13393,7 +13393,7 @@
  },
  {
   "word": "solar",
-  "phonetic": "/'səʊlər/",
+  "phonetic": "/ˈsəʊlər/",
   "pos": "adj.",
   "meaning": "太阳的",
   "example": "",
@@ -13401,7 +13401,7 @@
  },
  {
   "word": "litter",
-  "phonetic": "/'lɪtər/",
+  "phonetic": "/ˈlɪtər/",
   "pos": "n.",
   "meaning": "垃圾",
   "example": "",
@@ -13409,7 +13409,7 @@
  },
  {
   "word": "hardly",
-  "phonetic": "/'hɑ:rdli/",
+  "phonetic": "/ˈhɑːrdli/",
   "pos": "adv.",
   "meaning": "几乎不",
   "example": "",
@@ -13417,7 +13417,7 @@
  },
  {
   "word": "shoe",
-  "phonetic": "/ʃu:/",
+  "phonetic": "/ʃuː/",
   "pos": "n.",
   "meaning": "鞋",
   "example": "",
@@ -13425,7 +13425,7 @@
  },
  {
   "word": "progress",
-  "phonetic": "/'prəʊɡres/",
+  "phonetic": "/ˈprəʊɡres/",
   "pos": "n.",
   "meaning": "进步；进展",
   "example": "",
@@ -13433,7 +13433,7 @@
  },
  {
   "word": "suspect",
-  "phonetic": "/'sʌspekt/",
+  "phonetic": "/ˈsʌspekt/",
   "pos": "adj.",
   "meaning": "可疑的",
   "example": "",
@@ -13441,7 +13441,7 @@
  },
  {
   "word": "include",
-  "phonetic": "/ɪn'klu:d/",
+  "phonetic": "/ɪnˈkluːd/",
   "pos": "v.",
   "meaning": "包括；包含",
   "example": "",
@@ -13449,7 +13449,7 @@
  },
  {
   "word": "sock",
-  "phonetic": "/sɑ:k/",
+  "phonetic": "/sɑːk/",
   "pos": "n.",
   "meaning": "短袜",
   "example": "",
@@ -13457,7 +13457,7 @@
  },
  {
   "word": "cuisine",
-  "phonetic": "/kwɪ'zi:n/",
+  "phonetic": "/kwɪˈziːn/",
   "pos": "n.",
   "meaning": "菜肴",
   "example": "",
@@ -13473,7 +13473,7 @@
  },
  {
   "word": "lately",
-  "phonetic": "/'leɪtli/",
+  "phonetic": "/ˈleɪtli/",
   "pos": "adv.",
   "meaning": "最近",
   "example": "",
@@ -15641,7 +15641,7 @@
  },
  {
   "word": "acquire",
-  "phonetic": "/əˈkwaɪə(r)/",
+  "phonetic": "/əˈkwaɪər/",
   "pos": "v.",
   "meaning": "获得；购得",
   "example": "He wanted to acquire one more acre of land, but the acquisition would cost almost all his money.",
@@ -15657,7 +15657,7 @@
  },
  {
   "word": "acre",
-  "phonetic": "/ˈeɪkə(r)/",
+  "phonetic": "/ˈeɪkər/",
   "pos": "n.",
   "meaning": "英亩",
   "example": "He wanted to acquire one more acre of land, but the acquisition would cost almost all his money.",
@@ -15849,7 +15849,7 @@
  },
  {
   "word": "administer",
-  "phonetic": "/ədˈmɪnɪstə(r)/",
+  "phonetic": "/ədˈmɪnɪstər/",
   "pos": "v.",
   "meaning": "管理；施行",
   "example": "The school will administer the test on Friday morning.",
@@ -15857,7 +15857,7 @@
  },
  {
   "word": "administrator",
-  "phonetic": "/ədˈmɪnɪstreɪtə(r)/",
+  "phonetic": "/ədˈmɪnɪstreɪtər/",
   "pos": "n.",
   "meaning": "行政人员；管理者",
   "example": "The administrator answered our questions about the new rules.",
@@ -15889,7 +15889,7 @@
  },
  {
   "word": "admire",
-  "phonetic": "/ədˈmaɪə(r)/",
+  "phonetic": "/ədˈmaɪər/",
   "pos": "v.",
   "meaning": "羡慕；欣赏；钦佩",
   "example": "Lin began to admire her, and his admiration grew every day.",
@@ -16025,7 +16025,7 @@
  },
  {
   "word": "adventurer",
-  "phonetic": "/ədˈventʃərə(r)/",
+  "phonetic": "/ədˈventʃərər/",
   "pos": "n.",
   "meaning": "冒险家",
   "example": "Lin was an adolescent in his last year of adolescence, and he had one dream: to become an adventurer.",
@@ -16057,7 +16057,7 @@
  },
  {
   "word": "advertiser",
-  "phonetic": "/ˈædvətaɪzə(r)/",
+  "phonetic": "/ˈædvətaɪzər/",
   "pos": "n.",
   "meaning": "广告商",
   "example": "A local advertiser saw his advertisement on the school wall and offered help with advertising.",
@@ -16089,7 +16089,7 @@
  },
  {
   "word": "advisor",
-  "phonetic": "/ədˈvaɪzə(r)/",
+  "phonetic": "/ədˈvaɪzər/",
   "pos": "n.",
   "meaning": "顾问",
   "example": "One day, the school advisor called him to the administrative office.",
