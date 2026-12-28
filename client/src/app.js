@@ -734,7 +734,7 @@ function showWordDetail(w) {
   const typeClass = { "前缀": "part-prefix", "词根": "part-root", "后缀": "part-suffix", "单词": "part-root" };
   const parts = Array.isArray(w.parts) ? w.parts : [];
   const partsHtml = parts.length
-    ? `<div class="word-parts">${parts.map((pt, i) => `${i ? '<span class="part-join">-</span>' : ""}<span class="word-part"><span class="part-text ${typeClass[pt.type] || "part-root"}">${esc(pt.text)}</span><span class="part-type">${esc(pt.type)}</span><span class="part-meaning">${esc(pt.meaning)}</span></span>`).join("")}</div>`
+    ? `<div class="word-parts">${parts.map((pt, i) => `${i ? '<span class="part-join">-</span>' : ""}<span class="word-part"><span class="part-text ${typeClass[pt.type] || "part-root"}">${esc(pt.text)}</span><span class="part-type">${esc(pt.type)}</span></span>`).join("")}</div>`
     : "";
   const overlay = document.createElement("div");
   overlay.className = "word-detail-overlay";
@@ -742,9 +742,7 @@ function showWordDetail(w) {
     <button type="button" class="word-detail-close" aria-label="关闭">✕</button>
     <p class="word-detail-syllables${(w.syllables || w.word).length >= 15 ? " long" : ""}">${esc(w.syllables || w.word)}</p>
     <p class="word-detail-phonetic">${esc(w.phonetic || "")}<button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button></p>
-    <p class="word-detail-meaning">${esc(w.pos || "")} ${esc(w.meaning || "")}</p>
     ${partsHtml}
-    ${w.note ? `<p class="word-detail-note">${esc(w.note)}</p>` : ""}
     ${w.example ? `<p class="flash-example">${boldExample(w.example, w.word)}</p>` : ""}
   </div>`;
   const close = () => { overlay.remove(); document.body.style.overflow = ""; document.removeEventListener("keydown", onKey); };
