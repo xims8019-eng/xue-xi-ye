@@ -75,7 +75,7 @@
   "word": "idiom",
   "phonetic": "/ˈɪdiəm/",
   "pos": "n.",
-  "meaning": "成语，方言",
+  "meaning": "习语；成语",
   "example": "The teacher explained a common English idiom in class.",
   "status": "3-已掌握"
  },
@@ -299,7 +299,7 @@
   "word": "later",
   "phonetic": "/ˈleɪtər/",
   "pos": "adv./adj.",
-  "meaning": "以后，再次；后来的",
+  "meaning": "以后；后来的",
   "example": "Two weeks later, the director explained the plan.",
   "status": "3-已掌握"
  },
@@ -347,7 +347,7 @@
   "word": "several",
   "phonetic": "/ˈsevrəl/",
   "pos": "det./adj.",
-  "meaning": "几个；不同的",
+  "meaning": "几个；若干",
   "example": "We noticed several strange footprints on the ground.",
   "status": "3-已掌握"
  },
@@ -836,7 +836,7 @@
   "phonetic": "/ˈpreznt/",
   "pos": "v./n./adj.",
   "meaning": "赠送；礼物/现在；出席的",
-  "example": "They presented a special gift to the former teacher.",
+  "example": "They gave a present to the former teacher.",
   "status": "2-熟悉"
  },
  {
@@ -1036,7 +1036,7 @@
   "phonetic": "/ˈmʌndeɪ/",
   "pos": "n.",
   "meaning": "星期一",
-  "example": "Learn and master the word Monday in context.",
+  "example": "We have an English class on Monday morning.",
   "status": "2-熟悉"
  },
  {
@@ -1139,7 +1139,7 @@
   "word": "person",
   "phonetic": "/ˈpɜːsn/",
   "pos": "n.",
-  "meaning": "人，人格",
+  "meaning": "人",
   "example": "He is a very responsible and trustworthy person.",
   "status": "2-熟悉"
  },
@@ -1452,7 +1452,7 @@
   "phonetic": "/ˈdʒænjuəri/",
   "pos": "n.",
   "meaning": "一月",
-  "example": "Learn and master the word January in context.",
+  "example": "January is the coldest month in my hometown.",
   "status": "2-熟悉"
  },
  {
@@ -1812,7 +1812,7 @@
   "phonetic": "/ˈenədʒi/",
   "pos": "n.",
   "meaning": "能量，活力",
-  "example": "Solar panels convert sunshine into clean electricity energy.",
+  "example": "Solar panels convert sunshine into clean energy.",
   "status": "3-已掌握"
  },
  {
@@ -2308,7 +2308,7 @@
   "phonetic": "/ˈsɪmpli/",
   "pos": "adv.",
   "meaning": "简单地，简明地",
-  "example": "Explain the concept in simply clear terms.",
+  "example": "Simply explain the concept in clear terms.",
   "status": "2-熟悉"
  },
  {
@@ -2810,7 +2810,7 @@
  {
   "word": "current",
   "phonetic": "/ˈkʌrənt/",
-  "pos": "adj.",
+  "pos": "adj./n.",
   "meaning": "当前的；水流",
   "example": "The current economic policy helps create more jobs.",
   "status": "2-熟悉"
@@ -2876,7 +2876,7 @@
   "phonetic": "/west/",
   "pos": "n./adj.",
   "meaning": "西方，西边的",
-  "example": "Look at the dark clouds in the western sky.",
+  "example": "The sun sets in the west every evening.",
   "status": "2-熟悉"
  },
  {
@@ -3732,7 +3732,7 @@
   "phonetic": "/ˈfestɪvl/",
   "pos": "n.",
   "meaning": "节日",
-  "example": "Spring is a time for festival.",
+  "example": "The Spring Festival is the most important festival in China.",
   "status": "2-熟悉"
  },
  {
@@ -3978,7 +3978,7 @@
  {
   "word": "smile",
   "phonetic": "/smaɪl/",
-  "pos": "v.",
+  "pos": "v./n.",
   "meaning": "微笑",
   "example": "She gave me a warm smile.",
   "status": "2-熟悉"
@@ -4041,7 +4041,7 @@
  },
  {
   "word": "trade",
-  "phonetic": "/trade/",
+  "phonetic": "/treɪd/",
   "pos": "n.",
   "meaning": "贸易，行业",
   "example": "International trade expanded rapidly.",
@@ -4060,7 +4060,7 @@
   "phonetic": "/leɪ/",
   "pos": "v.",
   "meaning": "轻轻放下，铺开",
-  "example": "He lay the book on the table.",
+  "example": "Please lay the book on the table.",
   "status": "2-熟悉"
  },
  {
@@ -4900,7 +4900,7 @@
   "phonetic": "/ˈkærət/",
   "pos": "n.",
   "meaning": "胡萝卜",
-  "example": "Rabbits love eating fresh carrot.",
+  "example": "A rabbit loves eating a fresh carrot.",
   "status": "2-熟悉"
  },
  {
@@ -5147,7 +5147,7 @@
   "word": "kickball",
   "phonetic": "/ˈkɪkbɔːl/",
   "pos": "n.",
-  "meaning": "踢足球；足球",
+  "meaning": "踢球游戏（类似棒球规则的踢球运动）",
   "example": "The children played kickball together.",
   "status": "2-熟悉"
  },
@@ -5572,7 +5572,7 @@
   "phonetic": "/draʊn/",
   "pos": "v.",
   "meaning": "淹死",
-  "example": "Always wear life jackets not to drown.",
+  "example": "Always wear a life jacket so you do not drown.",
   "status": "2-熟悉"
  },
  {
@@ -5867,7 +5867,7 @@
   "word": "divide",
   "phonetic": "/dɪˈvaɪd/",
   "pos": "v./n.",
-  "meaning": "分，划分；不同",
+  "meaning": "分，划分；分歧",
   "example": "Divide the effort within the team.",
   "status": "2-熟悉"
  },
@@ -5892,7 +5892,7 @@
   "phonetic": "/doʊˈneɪt/",
   "pos": "v.",
   "meaning": "捐献",
-  "example": "They decide to donate money to reduce hurt.",
+  "example": "They decided to donate money to help poor children.",
   "status": "2-熟悉"
  },
  {
@@ -5916,7 +5916,7 @@
   "phonetic": "/ˈsepəreɪt/",
   "pos": "v.",
   "meaning": "分割",
-  "example": "Separate the chemical from the kitchen.",
+  "example": "Separate the eggs from the flour before mixing.",
   "status": "2-熟悉"
  },
  {
@@ -5932,7 +5932,7 @@
   "phonetic": "/ˈriːəlaɪz/",
   "pos": "v.",
   "meaning": "认识到",
-  "example": "I realize the role is very major.",
+  "example": "I realize the role is very important.",
   "status": "2-熟悉"
  },
  {
@@ -6076,7 +6076,7 @@
   "phonetic": "/əˈsliːp/",
   "pos": "adj.",
   "meaning": "睡着的",
-  "example": "The coach fell asleep in the tone of quiet.",
+  "example": "The coach fell asleep in the quiet room.",
   "status": "2-熟悉"
  },
  {
@@ -6084,7 +6084,7 @@
   "phonetic": "/ˈsɪŋər/",
   "pos": "n.",
   "meaning": "歌手",
-  "example": "The famous singer decided to roll the song.",
+  "example": "The famous singer decided to sing the song again.",
   "status": "2-熟悉"
  },
  {
@@ -6138,7 +6138,7 @@
  {
   "word": "instead",
   "phonetic": "/ɪnˈsted/",
-  "pos": "prep.",
+  "pos": "adv.",
   "meaning": "而不是",
   "example": "Study hard instead of staring around.",
   "status": "2-熟悉"
@@ -6372,7 +6372,7 @@
   "phonetic": "/ˈæksɪdənt/",
   "pos": "n.",
   "meaning": "事故",
-  "example": "The traffic accident caused no hurt.",
+  "example": "The traffic accident caused no serious injuries.",
   "status": "2-熟悉"
  },
  {
@@ -6395,7 +6395,7 @@
   "word": "suppose",
   "phonetic": "/səˈpoʊz/",
   "pos": "v.",
-  "meaning": "应该，料想",
+  "meaning": "料想；认为",
   "example": "I suppose the plan will succeed.",
   "status": "2-熟悉"
  },
@@ -6794,8 +6794,8 @@
  {
   "word": "multiply",
   "phonetic": "/ˈmʌltɪplaɪ/",
-  "pos": "v./adv.",
-  "meaning": "乘；多样地",
+  "pos": "v.",
+  "meaning": "乘；增加",
   "example": "Efforts multiply the joy of success.",
   "status": "2-熟悉"
  },
@@ -7099,7 +7099,7 @@
   "word": "shake",
   "phonetic": "/ʃeɪk/",
   "pos": "v./n.",
-  "meaning": "使改变；握手；奶昔",
+  "meaning": "摇动，震动；握手；奶昔",
   "example": "He drank a cold sweet milk shake.",
   "status": "2-熟悉"
  },
@@ -8316,7 +8316,7 @@
   "phonetic": "/ˈdʌmplɪŋ/",
   "pos": "n.",
   "meaning": "饺子",
-  "example": "Grandma made delicious hot dumpling for lunch.",
+  "example": "Grandma put a hot dumpling on my plate for lunch.",
   "status": "2-熟悉"
  },
  {
@@ -9923,8 +9923,8 @@
   "word": "caller",
   "phonetic": "/ˈkɔːlər/",
   "pos": "n.",
-  "meaning": "来访者",
-  "example": "The caller at the door was my kind neighbour.",
+  "meaning": "来电者；打电话的人",
+  "example": "The caller asked to speak to my father.",
   "status": "2-熟悉"
  },
  {
@@ -10299,7 +10299,7 @@
   "word": "luckily",
   "phonetic": "/ˈlʌkɪli/",
   "pos": "adv.",
-  "meaning": "幸运的",
+  "meaning": "幸运地",
   "example": "Luckily, we caught the last bus home last night.",
   "status": "2-熟悉"
  },
@@ -10427,7 +10427,7 @@
   "word": "excitedly",
   "phonetic": "/ɪkˈsaɪtɪdli/",
   "pos": "adv.",
-  "meaning": "兴奋的",
+  "meaning": "兴奋地",
   "example": "The children ran excitedly toward the new playground.",
   "status": "2-熟悉"
  },
@@ -10531,7 +10531,7 @@
   "word": "correctly",
   "phonetic": "/kəˈrektli/",
   "pos": "adv.",
-  "meaning": "正确的",
+  "meaning": "正确地",
   "example": "Please answer the question correctly and write it down.",
   "status": "2-熟悉"
  },
@@ -10763,7 +10763,7 @@
   "word": "mostly",
   "phonetic": "/ˈməʊstli/",
   "pos": "adv.",
-  "meaning": "主要的",
+  "meaning": "主要地；大多数",
   "example": "The students here are mostly from small towns.",
   "status": "0-新词"
  },
@@ -11131,7 +11131,7 @@
   "word": "well",
   "phonetic": "/wel/",
   "pos": "adv.",
-  "meaning": "很好的",
+  "meaning": "好地",
   "example": "She speaks English very well for her age.",
   "status": "0-新词"
  },
@@ -11323,7 +11323,7 @@
   "word": "cheer",
   "phonetic": "/tʃɪər/",
   "pos": "v.",
-  "meaning": "鼓励",
+  "meaning": "欢呼；鼓励",
   "example": "Fans cheer loudly for their team during the game.",
   "status": "0-新词"
  },
@@ -11379,7 +11379,7 @@
   "word": "army",
   "phonetic": "/ˈɑːrmi/",
   "pos": "n.",
-  "meaning": "军人，部队",
+  "meaning": "军队；陆军",
   "example": "His brother joined the army after finishing high school.",
   "status": "0-新词"
  },
@@ -11409,7 +11409,7 @@
  },
  {
   "word": "transport",
-  "phonetic": "/trænsˈpɔːt/",
+  "phonetic": "/ˈtrænspɔːt/",
   "pos": "n.",
   "meaning": "运送",
   "example": "Buses are a cheap form of transport here.",
@@ -11811,7 +11811,7 @@
   "word": "bravely",
   "phonetic": "/ˈbreɪvli/",
   "pos": "adv.",
-  "meaning": "勇敢的",
+  "meaning": "勇敢地",
   "example": "The young soldier fought bravely to protect his country.",
   "status": "0-新词"
  },
@@ -11834,7 +11834,7 @@
  {
   "word": "measure",
   "phonetic": "/ˈmeʒər/",
-  "pos": "v.",
+  "pos": "v./n.",
   "meaning": "测量；措施",
   "example": "Use a ruler to measure the length of the desk.",
   "status": "0-新词"
@@ -12371,7 +12371,7 @@
   "word": "brick",
   "phonetic": "/brɪk/",
   "pos": "n./v.",
-  "meaning": "砖；积木；敷砖",
+  "meaning": "砖；砖块",
   "example": "This old house is made of red brick.",
   "status": "0-新词"
  },
@@ -12547,7 +12547,7 @@
   "word": "theater",
   "phonetic": "/ˈθiːətər/",
   "pos": "n.",
-  "meaning": "戏剧",
+  "meaning": "剧院；戏剧",
   "example": "We watched a funny play at the theater.",
   "status": "0-新词"
  },
@@ -12955,14 +12955,14 @@
   "word": "order",
   "phonetic": "/ˈɔːrdər/",
   "pos": "n.",
-  "meaning": "目的；顺序",
+  "meaning": "顺序；命令",
   "example": "Put these books in order on the desk.",
   "status": "0-新词"
  },
  {
   "word": "besides",
   "phonetic": "/bɪˈsaɪdz/",
-  "pos": "adv.",
+  "pos": "adv./prep.",
   "meaning": "此外；另外",
   "example": "Besides English, she also studies math and computer science.",
   "status": "0-新词"
@@ -13251,7 +13251,7 @@
   "word": "bully",
   "phonetic": "/ˈbʊli/",
   "pos": "v.",
-  "meaning": "侮辱",
+  "meaning": "欺负；霸凌",
   "example": "Never bully weaker students at school or anywhere else.",
   "status": "0-新词"
  },
@@ -13659,7 +13659,7 @@
   "word": "valuable",
   "phonetic": "/ˈvæljuəbl/",
   "pos": "adj.",
-  "meaning": "重要的",
+  "meaning": "有价值的；贵重的",
   "example": "Time is valuable, so do not waste it carelessly.",
   "status": "0-新词"
  },
@@ -13866,8 +13866,8 @@
  {
   "word": "cook",
   "phonetic": "/kʊk/",
-  "pos": "v.",
-  "meaning": "烹饪",
+  "pos": "n./v.",
+  "meaning": "厨师；烹饪",
   "example": "The cook makes it in an instant.",
   "status": "0-新词"
  },
@@ -14084,7 +14084,7 @@
   "phonetic": "/ˈvɪlɪdʒər/",
   "pos": "n.",
   "meaning": "村民",
-  "example": "Every villager knows each other.",
+  "example": "Every villager in this small village knows his neighbours.",
   "status": "0-新词"
  },
  {
@@ -14115,7 +14115,7 @@
   "word": "softly",
   "phonetic": "/ˈsɔːftli/",
   "pos": "adv.",
-  "meaning": "轻声的",
+  "meaning": "轻声地",
   "example": "An old man speaks softly to the children.",
   "status": "0-新词"
  },
@@ -14675,7 +14675,7 @@
   "word": "sadly",
   "phonetic": "/ˈsædli/",
   "pos": "adv.",
-  "meaning": "悲伤的；不幸的",
+  "meaning": "悲伤地；不幸地",
   "example": "Sadly, the old school on the hill has no library.",
   "status": "0-新词"
  },
@@ -14891,7 +14891,7 @@
   "word": "sharp",
   "phonetic": "/ʃɑːp/",
   "pos": "adj.",
-  "meaning": "敏锐的；灵敏的",
+  "meaning": "敏锐的；清晰的",
   "example": "His hobby is to draw sharp pictures of floodwater and wild rivers, not murder stories.",
   "status": "0-新词"
  },
@@ -15025,7 +15025,7 @@
  },
  {
   "word": "close",
-  "phonetic": "/kləʊz/",
+  "phonetic": "/kləʊs/",
   "pos": "adj./v.",
   "meaning": "近的；关闭",
   "example": "The studio is close to a museum about the republic, and we walk in that direction after lunch.",
@@ -15060,7 +15060,7 @@
   "phonetic": "/ˈpɑːspɔːt/",
   "pos": "n.",
   "meaning": "护照",
-  "example": "Our teacher can persuade the museum guide to let us in, but we must bring our passport cards.",
+  "example": "Our teacher can persuade the museum guide to let us in, but each of us must bring a passport.",
   "status": "0-新词"
  },
  {
@@ -15115,7 +15115,7 @@
   "word": "taste",
   "phonetic": "/teɪst/",
   "pos": "v.",
-  "meaning": "有…的味道",
+  "meaning": "品尝；有…的味道",
   "example": "At noon, we taste delicious peanut soup and a little meat, and then we take a cool shower.",
   "status": "0-新词"
  },
@@ -15740,7 +15740,7 @@
   "phonetic": "/ˈædɪd/",
   "pos": "adj.",
   "meaning": "额外的；附加的",
-  "example": "Then she added one more rule: no phones during dinner.",
+  "example": "The added rule made the game fairer.",
   "status": "0-新词"
  },
  {
