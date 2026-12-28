@@ -1170,7 +1170,7 @@
  {
   "word": "result",
   "phonetic": "/rɪˈzʌlt/",
-  "pos": "n./vi.",
+  "pos": "n./v.",
   "meaning": "结果；产生",
   "example": "Hard work and discipline will produce a positive result.",
   "status": "2-熟悉"
@@ -2498,7 +2498,7 @@
  {
   "word": "charm",
   "phonetic": "/tʃɑːrm/",
-  "pos": "n./vt.",
+  "pos": "n./v.",
   "meaning": "魅力；吸引",
   "example": "The quiet ancient town has a unique natural charm.",
   "status": "2-熟悉"
@@ -2506,7 +2506,7 @@
  {
   "word": "guard",
   "phonetic": "/ɡɑːrd/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "保卫，守护",
   "example": "Two loyal dogs guard the front gate every night.",
   "status": "2-熟悉"
@@ -3482,7 +3482,7 @@
  {
   "word": "occur",
   "phonetic": "/əˈkɜːr/",
-  "pos": "vi.",
+  "pos": "v.",
   "meaning": "发生，出现；存在",
   "example": "Accidents can occur at any time.",
   "status": "2-熟悉"
@@ -3746,7 +3746,7 @@
  {
   "word": "expose",
   "phonetic": "/ɪkˈspoʊz/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "使遭受",
   "example": "Do not expose skin to sun.",
   "status": "2-熟悉"
@@ -4218,7 +4218,7 @@
  {
   "word": "arrive",
   "phonetic": "/əˈraɪv/",
-  "pos": "vi.",
+  "pos": "v.",
   "meaning": "到达，送达",
   "example": "What time will the train arrive?",
   "status": "2-熟悉"
@@ -9620,7 +9620,7 @@
   "phonetic": "/ruːd/",
   "pos": "adj.",
   "meaning": "粗鲁的；无礼的",
-  "example": "",
+  "example": "It is rude to talk loudly in the library.",
   "status": "2-熟悉"
  },
  {
@@ -9628,7 +9628,7 @@
   "phonetic": "/tʃɑːns/",
   "pos": "n.",
   "meaning": "机会；可能性",
-  "example": "",
+  "example": "This is a good chance to practice your English speaking.",
   "status": "2-熟悉"
  },
  {
@@ -9636,7 +9636,7 @@
   "phonetic": "/ˈdɒlər/",
   "pos": "n.",
   "meaning": "美元",
-  "example": "",
+  "example": "This book costs only one dollar in the shop.",
   "status": "2-熟悉"
  },
  {
@@ -9644,7 +9644,7 @@
   "phonetic": "/ˈhɑːdwɜːkɪŋ/",
   "pos": "adj.",
   "meaning": "勤奋的",
-  "example": "",
+  "example": "My hardworking sister studies English every evening after dinner.",
   "status": "2-熟悉"
  },
  {
@@ -9652,7 +9652,7 @@
   "phonetic": "/ˈdʌbl/",
   "pos": "v.",
   "meaning": "使翻倍",
-  "example": "",
+  "example": "We can double the number of words this month.",
   "status": "2-熟悉"
  },
  {
@@ -9660,7 +9660,7 @@
   "phonetic": "/best/",
   "pos": "adj.",
   "meaning": "最好的",
-  "example": "",
+  "example": "She is the best student in our class.",
   "status": "2-熟悉"
  },
  {
@@ -9668,7 +9668,7 @@
   "phonetic": "/aɪˈdɪə/",
   "pos": "n.",
   "meaning": "想法；主意",
-  "example": "",
+  "example": "That is a good idea for our school trip.",
   "status": "2-熟悉"
  },
  {
@@ -9676,7 +9676,7 @@
   "phonetic": "/θrəʊt/",
   "pos": "n.",
   "meaning": "咽喉",
-  "example": "",
+  "example": "My throat hurts, so I need to drink warm water.",
   "status": "2-熟悉"
  },
  {
@@ -9684,7 +9684,7 @@
   "phonetic": "/ˈheɪvn/",
   "pos": "n.",
   "meaning": "避难所",
-  "example": "",
+  "example": "The small library is a haven for quiet readers.",
   "status": "2-熟悉"
  },
  {
@@ -9692,7 +9692,7 @@
   "phonetic": "/ˈpreʃər/",
   "pos": "n.",
   "meaning": "压力",
-  "example": "",
+  "example": "Students often feel great pressure before important exams.",
   "status": "2-熟悉"
  },
  {
@@ -9700,7 +9700,7 @@
   "phonetic": "/maɪn/",
   "pos": "pron./n.",
   "meaning": "我的；矿山",
-  "example": "",
+  "example": "This blue notebook is mine, not my roommate's book.",
   "status": "2-熟悉"
  },
  {
@@ -9708,7 +9708,7 @@
   "phonetic": "/ˈfɒləʊər/",
   "pos": "n.",
   "meaning": "追随者",
-  "example": "",
+  "example": "Every follower of the team cheered at the game.",
   "status": "2-熟悉"
  },
  {
@@ -9716,7 +9716,7 @@
   "phonetic": "/raɪt/",
   "pos": "adj.",
   "meaning": "正确的",
-  "example": "",
+  "example": "Your answer is right, so please sit down now.",
   "status": "2-熟悉"
  },
  {
@@ -9724,7 +9724,7 @@
   "phonetic": "/prɪˈvent/",
   "pos": "v.",
   "meaning": "防止",
-  "example": "",
+  "example": "Washing hands can prevent many common illnesses in winter.",
   "status": "2-熟悉"
  },
  {
@@ -9732,7 +9732,7 @@
   "phonetic": "/ɪnˈtaɪər/",
   "pos": "adj.",
   "meaning": "完整的",
-  "example": "",
+  "example": "We spent the entire day at the beach.",
   "status": "2-熟悉"
  },
  {
@@ -9740,7 +9740,7 @@
   "phonetic": "/ˈkemɪst/",
   "pos": "n.",
   "meaning": "化学家",
-  "example": "",
+  "example": "The chemist works in a lab near our school.",
   "status": "2-熟悉"
  },
  {
@@ -9748,7 +9748,7 @@
   "phonetic": "/ˈmɪnɪt/",
   "pos": "n.",
   "meaning": "分；分钟",
-  "example": "",
+  "example": "Please wait one minute while I find my key.",
   "status": "2-熟悉"
  },
  {
@@ -9756,7 +9756,7 @@
   "phonetic": "/krɒs/",
   "pos": "v.",
   "meaning": "穿越",
-  "example": "",
+  "example": "Look both ways before you cross the street.",
   "status": "2-熟悉"
  },
  {
@@ -9764,7 +9764,7 @@
   "phonetic": "/lænd/",
   "pos": "n.",
   "meaning": "陆地",
-  "example": "",
+  "example": "Farmers grow rice on this land every year.",
   "status": "2-熟悉"
  },
  {
@@ -9772,7 +9772,7 @@
   "phonetic": "/kəmˈpliːtli/",
   "pos": "adv.",
   "meaning": "完全地",
-  "example": "",
+  "example": "I completely forgot to bring my homework this morning.",
   "status": "2-熟悉"
  },
  {
@@ -9780,7 +9780,7 @@
   "phonetic": "/ˈbɜːθdeɪ/",
   "pos": "n.",
   "meaning": "生日",
-  "example": "",
+  "example": "My birthday is in June, and I feel happy.",
   "status": "2-熟悉"
  },
  {
@@ -9788,7 +9788,7 @@
   "phonetic": "/ˈtɪkɪt/",
   "pos": "n.",
   "meaning": "票",
-  "example": "",
+  "example": "I bought a ticket for the train to Beijing.",
   "status": "2-熟悉"
  },
  {
@@ -9796,15 +9796,15 @@
   "phonetic": "/ˈpɑːdn/",
   "pos": "v.",
   "meaning": "赦免；原谅",
-  "example": "",
+  "example": "The king decided to pardon the poor old man.",
   "status": "2-熟悉"
  },
  {
   "word": "wrap",
   "phonetic": "/ræp/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "包；用……包",
-  "example": "",
+  "example": "Please wrap this gift in blue paper for me.",
   "status": "2-熟悉"
  },
  {
@@ -9812,7 +9812,7 @@
   "phonetic": "/ðen/",
   "pos": "adv.",
   "meaning": "当时；然后",
-  "example": "",
+  "example": "We had lunch first, and then we went home.",
   "status": "2-熟悉"
  },
  {
@@ -9820,7 +9820,7 @@
   "phonetic": "/ˈkaɪndnəs/",
   "pos": "n.",
   "meaning": "仁慈；好意",
-  "example": "",
+  "example": "Her kindness made the new student feel very welcome.",
   "status": "2-熟悉"
  },
  {
@@ -9828,7 +9828,7 @@
   "phonetic": "/ˈɒfɪsər/",
   "pos": "n.",
   "meaning": "官员",
-  "example": "",
+  "example": "The officer helped the old man cross the road.",
   "status": "2-熟悉"
  },
  {
@@ -9836,7 +9836,7 @@
   "phonetic": "/baʊ/",
   "pos": "v.",
   "meaning": "鞠躬；让步",
-  "example": "",
+  "example": "The actor will bow to the audience after singing.",
   "status": "2-熟悉"
  },
  {
@@ -9844,7 +9844,7 @@
   "phonetic": "/tɔɪ/",
   "pos": "n.",
   "meaning": "玩具",
-  "example": "",
+  "example": "The little boy lost his favorite toy at school.",
   "status": "2-熟悉"
  },
  {
@@ -9852,7 +9852,7 @@
   "phonetic": "/rɪˈplaɪ/",
   "pos": "v.",
   "meaning": "答复；回应",
-  "example": "",
+  "example": "Please reply to my email before Friday evening.",
   "status": "2-熟悉"
  },
  {
@@ -9860,7 +9860,7 @@
   "phonetic": "/ʃɔːts/",
   "pos": "n.",
   "meaning": "短裤",
-  "example": "",
+  "example": "He wears blue shorts when he plays basketball outside.",
   "status": "2-熟悉"
  },
  {
@@ -9868,7 +9868,7 @@
   "phonetic": "/ˈeksələnt/",
   "pos": "adj.",
   "meaning": "极好的",
-  "example": "",
+  "example": "You did an excellent job on the English test.",
   "status": "2-熟悉"
  },
  {
@@ -9876,7 +9876,7 @@
   "phonetic": "/ˈwɜːri/",
   "pos": "v.",
   "meaning": "担心；操心",
-  "example": "",
+  "example": "Do not worry about the test tomorrow morning.",
   "status": "2-熟悉"
  },
  {
@@ -9884,7 +9884,7 @@
   "phonetic": "/mɑːtʃ/",
   "pos": "n.",
   "meaning": "三月",
-  "example": "",
+  "example": "Our school sports meeting is in March this year.",
   "status": "2-熟悉"
  },
  {
@@ -9892,7 +9892,7 @@
   "phonetic": "/ækt/",
   "pos": "n.",
   "meaning": "行为；行动",
-  "example": "",
+  "example": "Helping others is a kind act in daily life.",
   "status": "2-熟悉"
  },
  {
@@ -9900,7 +9900,7 @@
   "phonetic": "/mɪks/",
   "pos": "v.",
   "meaning": "使结合；混合",
-  "example": "",
+  "example": "Mix the flour and water in a big bowl.",
   "status": "2-熟悉"
  },
  {
@@ -9908,7 +9908,7 @@
   "phonetic": "/jʌŋ/",
   "pos": "adj.",
   "meaning": "年轻的",
-  "example": "",
+  "example": "The young teacher is friendly to all her students.",
   "status": "2-熟悉"
  },
  {
@@ -9916,7 +9916,7 @@
   "phonetic": "/ˈpɒzətɪv/",
   "pos": "adj.",
   "meaning": "积极向上的",
-  "example": "",
+  "example": "Keep a positive attitude when you face hard problems.",
   "status": "2-熟悉"
  },
  {
@@ -9924,7 +9924,7 @@
   "phonetic": "/ˈkɔːlər/",
   "pos": "n.",
   "meaning": "来访者",
-  "example": "",
+  "example": "The caller at the door was my kind neighbour.",
   "status": "2-熟悉"
  },
  {
@@ -9932,7 +9932,7 @@
   "phonetic": "/bɪˈheɪvjər/",
   "pos": "n.",
   "meaning": "行为",
-  "example": "",
+  "example": "Good behavior is important at school and at home.",
   "status": "2-熟悉"
  },
  {
@@ -9940,7 +9940,7 @@
   "phonetic": "/ɪɡˌzæmɪˈneɪʃn/",
   "pos": "n.",
   "meaning": "考试",
-  "example": "",
+  "example": "The final examination will start at nine tomorrow morning.",
   "status": "2-熟悉"
  },
  {
@@ -9948,7 +9948,7 @@
   "phonetic": "/ˈæktrəs/",
   "pos": "n.",
   "meaning": "女演员",
-  "example": "",
+  "example": "The actress smiled and waved to her fans.",
   "status": "2-熟悉"
  },
  {
@@ -9956,7 +9956,7 @@
   "phonetic": "/rɪˈpleɪs/",
   "pos": "v.",
   "meaning": "代替；接替",
-  "example": "",
+  "example": "A new worker will replace him next Monday morning.",
   "status": "2-熟悉"
  },
  {
@@ -9964,7 +9964,7 @@
   "phonetic": "/əˈnʌðər/",
   "pos": "det.",
   "meaning": "另一的",
-  "example": "",
+  "example": "Can I have another cup of tea, please?",
   "status": "2-熟悉"
  },
  {
@@ -9972,7 +9972,7 @@
   "phonetic": "/ˈmelədi/",
   "pos": "n.",
   "meaning": "旋律",
-  "example": "",
+  "example": "This melody is soft and easy to remember.",
   "status": "2-熟悉"
  },
  {
@@ -9980,7 +9980,7 @@
   "phonetic": "/tɑːsk/",
   "pos": "n.",
   "meaning": "任务；工作",
-  "example": "",
+  "example": "Our first task today is to clean the classroom.",
   "status": "2-熟悉"
  },
  {
@@ -9988,7 +9988,7 @@
   "phonetic": "/ˌɪntrəˈdjuːs/",
   "pos": "v.",
   "meaning": "介绍",
-  "example": "",
+  "example": "Let me introduce my good friend to you today.",
   "status": "2-熟悉"
  },
  {
@@ -9996,7 +9996,7 @@
   "phonetic": "/ɡɪv/",
   "pos": "v.",
   "meaning": "给；提供",
-  "example": "",
+  "example": "Please give me your book for a minute.",
   "status": "2-熟悉"
  },
  {
@@ -10004,7 +10004,7 @@
   "phonetic": "/ˈbeɡər/",
   "pos": "n.",
   "meaning": "乞丐",
-  "example": "",
+  "example": "The old beggar sat quietly near the station gate.",
   "status": "2-熟悉"
  },
  {
@@ -10012,7 +10012,7 @@
   "phonetic": "/ˈfjuːnərəl/",
   "pos": "n.",
   "meaning": "葬礼",
-  "example": "",
+  "example": "Many people came to the funeral to say goodbye.",
   "status": "2-熟悉"
  },
  {
@@ -10020,7 +10020,7 @@
   "phonetic": "/dɪɡ/",
   "pos": "v.",
   "meaning": "挖掘；挖出",
-  "example": "",
+  "example": "The dog likes to dig in the garden.",
   "status": "2-熟悉"
  },
  {
@@ -10028,7 +10028,7 @@
   "phonetic": "/ˈprɒfɪt/",
   "pos": "n.",
   "meaning": "利润；益处",
-  "example": "",
+  "example": "The small shop made a good profit last month.",
   "status": "2-熟悉"
  },
  {
@@ -10036,7 +10036,7 @@
   "phonetic": "/wɔːrn/",
   "pos": "v.",
   "meaning": "告诫",
-  "example": "",
+  "example": "Teachers warn students not to run in the hallway.",
   "status": "2-熟悉"
  },
  {
@@ -10044,7 +10044,7 @@
   "phonetic": "/juːθ/",
   "pos": "n.",
   "meaning": "青年人",
-  "example": "",
+  "example": "Every youth should learn a useful skill early.",
   "status": "2-熟悉"
  },
  {
@@ -10052,15 +10052,15 @@
   "phonetic": "/nɒk/",
   "pos": "v.",
   "meaning": "敲打；碰撞",
-  "example": "",
+  "example": "Please knock on the door before you come in.",
   "status": "2-熟悉"
  },
  {
   "word": "react",
   "phonetic": "/rɪˈækt/",
-  "pos": "vi.",
+  "pos": "v.",
   "meaning": "反应",
-  "example": "",
+  "example": "How will he react when he hears the news?",
   "status": "2-熟悉"
  },
  {
@@ -10068,7 +10068,7 @@
   "phonetic": "/ˈɒprə/",
   "pos": "n.",
   "meaning": "歌剧",
-  "example": "",
+  "example": "We watched a famous opera at the theatre last night.",
   "status": "2-熟悉"
  },
  {
@@ -10076,7 +10076,7 @@
   "phonetic": "/ˈtʃærəti/",
   "pos": "n.",
   "meaning": "慈善",
-  "example": "",
+  "example": "She gives money to charity to help poor children.",
   "status": "2-熟悉"
  },
  {
@@ -10084,7 +10084,7 @@
   "phonetic": "/ˈempaɪər/",
   "pos": "n.",
   "meaning": "帝国",
-  "example": "",
+  "example": "The old empire fell after many years of war.",
   "status": "2-熟悉"
  },
  {
@@ -10092,7 +10092,7 @@
   "phonetic": "/tʃes/",
   "pos": "n.",
   "meaning": "国际象棋",
-  "example": "",
+  "example": "My grandfather teaches me chess every Sunday afternoon.",
   "status": "2-熟悉"
  },
  {
@@ -10100,7 +10100,7 @@
   "phonetic": "/ˈkwaɪətli/",
   "pos": "adv.",
   "meaning": "安静地；悄悄地",
-  "example": "",
+  "example": "The baby slept quietly in her mother's arms.",
   "status": "2-熟悉"
  },
  {
@@ -10108,7 +10108,7 @@
   "phonetic": "/ˈɡaɪdns/",
   "pos": "n.",
   "meaning": "指导；领导；引导",
-  "example": "",
+  "example": "With her guidance, I finished the difficult task well.",
   "status": "2-熟悉"
  },
  {
@@ -10116,7 +10116,7 @@
   "phonetic": "/ˈdaɪnɪŋ/",
   "pos": "n.",
   "meaning": "吃饭；进餐",
-  "example": "",
+  "example": "Dining together helps our family talk and laugh.",
   "status": "2-熟悉"
  },
  {
@@ -10124,7 +10124,7 @@
   "phonetic": "/əˈplaɪ/",
   "pos": "v.",
   "meaning": "应用；申请",
-  "example": "",
+  "example": "You can apply this rule to many English sentences.",
   "status": "2-熟悉"
  },
  {
@@ -10132,7 +10132,7 @@
   "phonetic": "/ˈbæləns/",
   "pos": "n./v.",
   "meaning": "平衡；协调",
-  "example": "",
+  "example": "It is hard to balance study and rest well.",
   "status": "2-熟悉"
  },
  {
@@ -10140,7 +10140,7 @@
   "phonetic": "/ədˈvaɪs/",
   "pos": "n.",
   "meaning": "劝告；意见",
-  "example": "",
+  "example": "Her advice helped me solve the hard problem.",
   "status": "2-熟悉"
  },
  {
@@ -10148,7 +10148,7 @@
   "phonetic": "/ˈpɒrɪdʒ/",
   "pos": "n.",
   "meaning": "粥",
-  "example": "",
+  "example": "Grandma cooks hot porridge for breakfast every morning.",
   "status": "2-熟悉"
  },
  {
@@ -10156,7 +10156,7 @@
   "phonetic": "/rɪŋ/",
   "pos": "v./n.",
   "meaning": "鸣响；环",
-  "example": "",
+  "example": "Please ring the bell when you arrive at school.",
   "status": "2-熟悉"
  },
  {
@@ -10164,7 +10164,7 @@
   "phonetic": "/ˈtʃælɪndʒ/",
   "pos": "n.",
   "meaning": "挑战",
-  "example": "",
+  "example": "Learning English is a challenge, but I enjoy it.",
   "status": "2-熟悉"
  },
  {
@@ -10172,7 +10172,7 @@
   "phonetic": "/ˈdaɪəlɒɡ/",
   "pos": "n./v.",
   "meaning": "对话",
-  "example": "",
+  "example": "We practiced a short dialog in English class today.",
   "status": "2-熟悉"
  },
  {
@@ -10180,7 +10180,7 @@
   "phonetic": "/skɑːrf/",
   "pos": "n.",
   "meaning": "围巾",
-  "example": "",
+  "example": "She wore a red scarf on the cold morning.",
   "status": "2-熟悉"
  },
  {
@@ -10188,7 +10188,7 @@
   "phonetic": "/smɒɡ/",
   "pos": "n.",
   "meaning": "烟雾",
-  "example": "",
+  "example": "Thick smog covered the city this cold morning.",
   "status": "2-熟悉"
  },
  {
@@ -10196,7 +10196,7 @@
   "phonetic": "/ˈraɪtɪŋ/",
   "pos": "n.",
   "meaning": "写作；书写",
-  "example": "",
+  "example": "Her writing is clear and easy to read.",
   "status": "2-熟悉"
  },
  {
@@ -10204,7 +10204,7 @@
   "phonetic": "/ˈmaɪti/",
   "pos": "adj.",
   "meaning": "强大的",
-  "example": "",
+  "example": "The mighty river flows through the wide green valley.",
   "status": "2-熟悉"
  },
  {
@@ -10212,7 +10212,7 @@
   "phonetic": "/ˈkʌntrisaɪd/",
   "pos": "n.",
   "meaning": "乡村",
-  "example": "",
+  "example": "We spent a quiet weekend in the countryside.",
   "status": "2-熟悉"
  },
  {
@@ -10220,7 +10220,7 @@
   "phonetic": "/prəˈtekʃn/",
   "pos": "n.",
   "meaning": "保护",
-  "example": "",
+  "example": "Trees give protection to small animals in summer.",
   "status": "2-熟悉"
  },
  {
@@ -10228,7 +10228,7 @@
   "phonetic": "/sɒŋ/",
   "pos": "n.",
   "meaning": "歌曲",
-  "example": "",
+  "example": "This song always makes me think of my hometown.",
   "status": "2-熟悉"
  },
  {
@@ -10236,7 +10236,7 @@
   "phonetic": "/weˈrevər/",
   "pos": "conj.",
   "meaning": "无论在哪里",
-  "example": "",
+  "example": "Wherever you go, I will always support you.",
   "status": "2-熟悉"
  },
  {
@@ -10244,7 +10244,7 @@
   "phonetic": "/ˈkɒnsət/",
   "pos": "n.",
   "meaning": "音乐会",
-  "example": "",
+  "example": "We listened to beautiful music at the concert yesterday.",
   "status": "2-熟悉"
  },
  {
@@ -10252,7 +10252,7 @@
   "phonetic": "/ˈsætɪsfaɪ/",
   "pos": "v.",
   "meaning": "满足",
-  "example": "",
+  "example": "A good meal can satisfy a hungry traveler quickly.",
   "status": "2-熟悉"
  },
  {
@@ -10260,7 +10260,7 @@
   "phonetic": "/ˈlaɪbreri/",
   "pos": "n.",
   "meaning": "图书馆",
-  "example": "",
+  "example": "I borrow English books from the library weekly.",
   "status": "2-熟悉"
  },
  {
@@ -10268,7 +10268,7 @@
   "phonetic": "/ˈfɪŋɡər/",
   "pos": "n./v.",
   "meaning": "手指；触摸",
-  "example": "",
+  "example": "He hurt his finger when he closed the door.",
   "status": "2-熟悉"
  },
  {
@@ -10276,7 +10276,7 @@
   "phonetic": "/ˈsænwɪtʃ/",
   "pos": "n.",
   "meaning": "三明治",
-  "example": "",
+  "example": "I made a cheese sandwich for lunch this morning.",
   "status": "2-熟悉"
  },
  {
@@ -10284,7 +10284,7 @@
   "phonetic": "/liːk/",
   "pos": "v.",
   "meaning": "漏",
-  "example": "",
+  "example": "The old pipe may leak during heavy rain.",
   "status": "2-熟悉"
  },
  {
@@ -10292,7 +10292,7 @@
   "phonetic": "/θɪŋk/",
   "pos": "v.",
   "meaning": "认为；思考",
-  "example": "",
+  "example": "I think this book is interesting and useful.",
   "status": "2-熟悉"
  },
  {
@@ -10300,7 +10300,7 @@
   "phonetic": "/ˈlʌkɪli/",
   "pos": "adv.",
   "meaning": "幸运的",
-  "example": "",
+  "example": "Luckily, we caught the last bus home last night.",
   "status": "2-熟悉"
  },
  {
@@ -10308,7 +10308,7 @@
   "phonetic": "/zuː/",
   "pos": "n.",
   "meaning": "动物园",
-  "example": "",
+  "example": "Children love watching pandas at the zoo together.",
   "status": "2-熟悉"
  },
  {
@@ -10316,7 +10316,7 @@
   "phonetic": "/trəˈdɪʃn/",
   "pos": "n.",
   "meaning": "传统",
-  "example": "",
+  "example": "Eating dumplings is a tradition in my family.",
   "status": "2-熟悉"
  },
  {
@@ -10324,7 +10324,7 @@
   "phonetic": "/dʒɒb/",
   "pos": "n.",
   "meaning": "工作",
-  "example": "",
+  "example": "He found a new job in a big city.",
   "status": "2-熟悉"
  },
  {
@@ -10332,7 +10332,7 @@
   "phonetic": "/fænˈtæstɪk/",
   "pos": "adj.",
   "meaning": "极好的",
-  "example": "",
+  "example": "We had a fantastic trip to the mountains.",
   "status": "2-熟悉"
  },
  {
@@ -10340,15 +10340,15 @@
   "phonetic": "/ˈɒnlaɪn/",
   "pos": "adv./adj.",
   "meaning": "在网上；网上的",
-  "example": "",
+  "example": "Many students learn English online after school now.",
   "status": "2-熟悉"
  },
  {
   "word": "mention",
   "phonetic": "/ˈmenʃn/",
-  "pos": "vt./n.",
+  "pos": "v./n.",
   "meaning": "提到；提及",
-  "example": "",
+  "example": "Please mention my name when you meet the teacher.",
   "status": "2-熟悉"
  },
  {
@@ -10356,7 +10356,7 @@
   "phonetic": "/mæd/",
   "pos": "adj.",
   "meaning": "生气的",
-  "example": "",
+  "example": "Mum was mad because I broke her cup.",
   "status": "2-熟悉"
  },
  {
@@ -10364,7 +10364,7 @@
   "phonetic": "/ˈnuːdl/",
   "pos": "n.",
   "meaning": "面条",
-  "example": "",
+  "example": "I like a bowl of noodle soup for lunch.",
   "status": "2-熟悉"
  },
  {
@@ -10372,7 +10372,7 @@
   "phonetic": "/ˈɔːlsəʊ/",
   "pos": "adv.",
   "meaning": "也；同样",
-  "example": "",
+  "example": "She can speak English and also a little French.",
   "status": "2-熟悉"
  },
  {
@@ -10380,7 +10380,7 @@
   "phonetic": "/ˈpaɪlət/",
   "pos": "n.",
   "meaning": "飞行员",
-  "example": "",
+  "example": "The pilot landed the plane safely in rain.",
   "status": "2-熟悉"
  },
  {
@@ -10388,7 +10388,7 @@
   "phonetic": "/ˈtekstbʊk/",
   "pos": "n.",
   "meaning": "课本，教科书",
-  "example": "",
+  "example": "Please open your textbook and read page ten.",
   "status": "2-熟悉"
  },
  {
@@ -10396,7 +10396,7 @@
   "phonetic": "/ˈnəʊtbʊk/",
   "pos": "n.",
   "meaning": "笔记本",
-  "example": "",
+  "example": "I write new words in my notebook every day.",
   "status": "2-熟悉"
  },
  {
@@ -10404,7 +10404,7 @@
   "phonetic": "/ˈvɪktəri/",
   "pos": "n.",
   "meaning": "胜利，成功",
-  "example": "",
+  "example": "Our team celebrated victory after the final match.",
   "status": "2-熟悉"
  },
  {
@@ -10412,7 +10412,7 @@
   "phonetic": "/ˈkəʊlə/",
   "pos": "n.",
   "meaning": "可乐",
-  "example": "",
+  "example": "He drinks a cold cola after playing football.",
   "status": "2-熟悉"
  },
  {
@@ -10420,7 +10420,7 @@
   "phonetic": "/laɪf/",
   "pos": "n.",
   "meaning": "生活，生存，人生",
-  "example": "",
+  "example": "College life is busy but full of new experiences.",
   "status": "2-熟悉"
  },
  {
@@ -10428,7 +10428,7 @@
   "phonetic": "/ɪkˈsaɪtɪdli/",
   "pos": "adv.",
   "meaning": "兴奋的",
-  "example": "",
+  "example": "The children ran excitedly toward the new playground.",
   "status": "2-熟悉"
  },
  {
@@ -10436,7 +10436,7 @@
   "phonetic": "/faɪn/",
   "pos": "adj./n.",
   "meaning": "很好的；罚款",
-  "example": "",
+  "example": "The weather is fine today, so let's go out.",
   "status": "2-熟悉"
  },
  {
@@ -10444,7 +10444,7 @@
   "phonetic": "/ræŋk/",
   "pos": "v.",
   "meaning": "排列，排位",
-  "example": "",
+  "example": "They rank students by their test scores each term.",
   "status": "2-熟悉"
  },
  {
@@ -10452,7 +10452,7 @@
   "phonetic": "/els/",
   "pos": "adv.",
   "meaning": "其他，另外",
-  "example": "",
+  "example": "Is there anything else you want to buy?",
   "status": "2-熟悉"
  },
  {
@@ -10460,7 +10460,7 @@
   "phonetic": "/ʃelf/",
   "pos": "n.",
   "meaning": "架子，书架",
-  "example": "",
+  "example": "There are many story books on that shelf.",
   "status": "2-熟悉"
  },
  {
@@ -10468,7 +10468,7 @@
   "phonetic": "/ɡaɪd/",
   "pos": "v./n.",
   "meaning": "引导；向导",
-  "example": "",
+  "example": "This book will guide you through basic English grammar.",
   "status": "2-熟悉"
  },
  {
@@ -10476,7 +10476,7 @@
   "phonetic": "/juːz/",
   "pos": "v.",
   "meaning": "使用，利用",
-  "example": "",
+  "example": "Students use computers to finish their homework daily.",
   "status": "2-熟悉"
  },
  {
@@ -10484,7 +10484,7 @@
   "phonetic": "/ˈriːdər/",
   "pos": "n.",
   "meaning": "读者",
-  "example": "",
+  "example": "Every reader can borrow two books from here.",
   "status": "2-熟悉"
  },
  {
@@ -10492,7 +10492,7 @@
   "phonetic": "/nəʊz/",
   "pos": "n.",
   "meaning": "鼻子",
-  "example": "",
+  "example": "His nose is red because of the cold weather.",
   "status": "2-熟悉"
  },
  {
@@ -10500,7 +10500,7 @@
   "phonetic": "/ˈkʌstəmər/",
   "pos": "n.",
   "meaning": "顾客",
-  "example": "",
+  "example": "Every customer received a warm welcome at lunch.",
   "status": "2-熟悉"
  },
  {
@@ -10508,7 +10508,7 @@
   "phonetic": "/ˈɪlnəs/",
   "pos": "n.",
   "meaning": "疾病",
-  "example": "",
+  "example": "His illness kept him at home for a week.",
   "status": "2-熟悉"
  },
  {
@@ -10516,7 +10516,7 @@
   "phonetic": "/weɪst/",
   "pos": "n./adj.",
   "meaning": "浪费；废弃的",
-  "example": "",
+  "example": "Do not throw waste paper on the classroom floor.",
   "status": "2-熟悉"
  },
  {
@@ -10524,7 +10524,7 @@
   "phonetic": "/skuːl/",
   "pos": "n.",
   "meaning": "学校",
-  "example": "",
+  "example": "Our school has a big library and playground.",
   "status": "2-熟悉"
  },
  {
@@ -10532,7 +10532,7 @@
   "phonetic": "/kəˈrektli/",
   "pos": "adv.",
   "meaning": "正确的",
-  "example": "",
+  "example": "Please answer the question correctly and write it down.",
   "status": "2-熟悉"
  },
  {
@@ -10540,7 +10540,7 @@
   "phonetic": "/ˈraɪdər/",
   "pos": "n.",
   "meaning": "骑手",
-  "example": "",
+  "example": "The rider fell off his horse near the river.",
   "status": "2-熟悉"
  },
  {
@@ -10548,7 +10548,7 @@
   "phonetic": "/fluː/",
   "pos": "n.",
   "meaning": "流行性感冒",
-  "example": "",
+  "example": "He stayed home because he caught the flu.",
   "status": "2-熟悉"
  },
  {
@@ -10556,7 +10556,7 @@
   "phonetic": "/welθ/",
   "pos": "n.",
   "meaning": "钱财，财富",
-  "example": "",
+  "example": "Health is more important than wealth in life.",
   "status": "2-熟悉"
  },
  {
@@ -10564,7 +10564,7 @@
   "phonetic": "/flaɪt/",
   "pos": "n.",
   "meaning": "航班",
-  "example": "",
+  "example": "Our flight to Beijing leaves at eight tomorrow morning.",
   "status": "0-新词"
  },
  {
@@ -10572,7 +10572,7 @@
   "phonetic": "/dʒiːn/",
   "pos": "n.",
   "meaning": "基因",
-  "example": "",
+  "example": "This gene may affect the colour of eyes.",
   "status": "0-新词"
  },
  {
@@ -10580,7 +10580,7 @@
   "phonetic": "/ˈstrʌktʃər/",
   "pos": "n.",
   "meaning": "结构",
-  "example": "",
+  "example": "The structure of this bridge is very strong.",
   "status": "0-新词"
  },
  {
@@ -10588,7 +10588,7 @@
   "phonetic": "/neɪm/",
   "pos": "n./v.",
   "meaning": "名字；命名",
-  "example": "",
+  "example": "What is the name of your new English teacher?",
   "status": "0-新词"
  },
  {
@@ -10596,7 +10596,7 @@
   "phonetic": "/ˈprəʊtiːn/",
   "pos": "n.",
   "meaning": "蛋白质",
-  "example": "",
+  "example": "Eggs are rich in protein and good energy.",
   "status": "0-新词"
  },
  {
@@ -10604,7 +10604,7 @@
   "phonetic": "/weɪt/",
   "pos": "n.",
   "meaning": "重量；分量；负担",
-  "example": "",
+  "example": "The weight of this box is ten kilos.",
   "status": "0-新词"
  },
  {
@@ -10612,7 +10612,7 @@
   "phonetic": "/ˈspɪrɪt/",
   "pos": "n.",
   "meaning": "精神；态度",
-  "example": "",
+  "example": "The team showed great spirit during the hard game.",
   "status": "0-新词"
  },
  {
@@ -10620,7 +10620,7 @@
   "phonetic": "/triː/",
   "pos": "n.",
   "meaning": "树；树木",
-  "example": "",
+  "example": "A tall tree stands beside our school gate.",
   "status": "0-新词"
  },
  {
@@ -10628,7 +10628,7 @@
   "phonetic": "/ˈdiːteɪl/",
   "pos": "n.",
   "meaning": "细节",
-  "example": "",
+  "example": "Tell me every detail about your trip yesterday.",
   "status": "0-新词"
  },
  {
@@ -10636,7 +10636,7 @@
   "phonetic": "/eɡ/",
   "pos": "n.",
   "meaning": "蛋；卵",
-  "example": "",
+  "example": "She ate a boiled egg for breakfast this morning.",
   "status": "0-新词"
  },
  {
@@ -10644,7 +10644,7 @@
   "phonetic": "/ˈtəʊtl/",
   "pos": "n.",
   "meaning": "总数",
-  "example": "",
+  "example": "The total of these numbers is one hundred.",
   "status": "0-新词"
  },
  {
@@ -10652,7 +10652,7 @@
   "phonetic": "/ˈfeɪvərɪt/",
   "pos": "adj.",
   "meaning": "最爱的",
-  "example": "",
+  "example": "Blue is my favorite color for clothes and bags.",
   "status": "0-新词"
  },
  {
@@ -10660,7 +10660,7 @@
   "phonetic": "/ɪnˈvaɪt/",
   "pos": "v.",
   "meaning": "邀请",
-  "example": "",
+  "example": "I want to invite you to my birthday party.",
   "status": "0-新词"
  },
  {
@@ -10668,7 +10668,7 @@
   "phonetic": "/ˌˈhɑːfˈweɪ/",
   "pos": "adv.",
   "meaning": "在中间",
-  "example": "",
+  "example": "We stopped halfway to rest and drink water.",
   "status": "0-新词"
  },
  {
@@ -10676,7 +10676,7 @@
   "phonetic": "/trænsˈleɪt/",
   "pos": "v.",
   "meaning": "翻译",
-  "example": "",
+  "example": "Can you translate this sentence into Chinese for me?",
   "status": "0-新词"
  },
  {
@@ -10684,7 +10684,7 @@
   "phonetic": "/ˈstɔːri/",
   "pos": "n.",
   "meaning": "故事",
-  "example": "",
+  "example": "Grandma told us a story about a brave boy.",
   "status": "0-新词"
  },
  {
@@ -10692,7 +10692,7 @@
   "phonetic": "/fiːd/",
   "pos": "v.",
   "meaning": "给；喂",
-  "example": "",
+  "example": "Please feed the cat before you leave home.",
   "status": "0-新词"
  },
  {
@@ -10700,7 +10700,7 @@
   "phonetic": "/ˈbrekfəst/",
   "pos": "n.",
   "meaning": "早餐",
-  "example": "",
+  "example": "I usually have eggs and milk for breakfast.",
   "status": "0-新词"
  },
  {
@@ -10708,7 +10708,7 @@
   "phonetic": "/ˈkɒnfɪdəns/",
   "pos": "n.",
   "meaning": "自信",
-  "example": "",
+  "example": "Practice every day and your confidence will grow slowly.",
   "status": "0-新词"
  },
  {
@@ -10716,7 +10716,7 @@
   "phonetic": "/naɪt/",
   "pos": "n.",
   "meaning": "夜；晚",
-  "example": "",
+  "example": "Stars shine brightly in the sky at night.",
   "status": "0-新词"
  },
  {
@@ -10724,7 +10724,7 @@
   "phonetic": "/ˈlɪrɪk/",
   "pos": "n.",
   "meaning": "歌词",
-  "example": "",
+  "example": "I love the lyric of this old song.",
   "status": "0-新词"
  },
  {
@@ -10732,7 +10732,7 @@
   "phonetic": "/ˈkeəfl/",
   "pos": "adj.",
   "meaning": "小心的",
-  "example": "",
+  "example": "Be careful when you cross the busy street alone.",
   "status": "0-新词"
  },
  {
@@ -10740,7 +10740,7 @@
   "phonetic": "/ˈdɪdʒɪtl/",
   "pos": "adj.",
   "meaning": "数字的；数码的",
-  "example": "",
+  "example": "I bought a digital camera for our trip.",
   "status": "0-新词"
  },
  {
@@ -10748,7 +10748,7 @@
   "phonetic": "/stɪl/",
   "pos": "adv./adj.",
   "meaning": "还；然而；静止",
-  "example": "",
+  "example": "It is late, but he is still working hard.",
   "status": "0-新词"
  },
  {
@@ -10756,7 +10756,7 @@
   "phonetic": "/ˈtrʌbl/",
   "pos": "n.",
   "meaning": "问题；麻烦",
-  "example": "",
+  "example": "He had trouble finding the right bus stop today.",
   "status": "0-新词"
  },
  {
@@ -10764,7 +10764,7 @@
   "phonetic": "/ˈməʊstli/",
   "pos": "adv.",
   "meaning": "主要的",
-  "example": "",
+  "example": "The students here are mostly from small towns.",
   "status": "0-新词"
  },
  {
@@ -10772,7 +10772,7 @@
   "phonetic": "/ˈælbəm/",
   "pos": "n.",
   "meaning": "专辑",
-  "example": "",
+  "example": "This album has ten songs by a young singer.",
   "status": "0-新词"
  },
  {
@@ -10780,7 +10780,7 @@
   "phonetic": "/dɪˈskʌs/",
   "pos": "v.",
   "meaning": "讨论，商量",
-  "example": "",
+  "example": "We will discuss the plan after class this afternoon.",
   "status": "0-新词"
  },
  {
@@ -10788,7 +10788,7 @@
   "phonetic": "/ˈfɪzɪks/",
   "pos": "n.",
   "meaning": "物理（学）",
-  "example": "",
+  "example": "Physics helps us understand how things move around.",
   "status": "0-新词"
  },
  {
@@ -10796,7 +10796,7 @@
   "phonetic": "/ləʊd/",
   "pos": "v.",
   "meaning": "装载",
-  "example": "",
+  "example": "Workers load boxes onto the truck every morning.",
   "status": "0-新词"
  },
  {
@@ -10804,7 +10804,7 @@
   "phonetic": "/sprɪŋ/",
   "pos": "n.",
   "meaning": "春天",
-  "example": "",
+  "example": "Flowers bloom everywhere in spring after the cold winter.",
   "status": "0-新词"
  },
  {
@@ -10812,15 +10812,15 @@
   "phonetic": "/tʃaɪˈniːz/",
   "pos": "n./adj.",
   "meaning": "中国人；中国的",
-  "example": "",
+  "example": "My Chinese teacher is patient and very kind.",
   "status": "0-新词"
  },
  {
   "word": "apologize",
   "phonetic": "/əˈpɒlədʒaɪz/",
-  "pos": "vi.",
+  "pos": "v.",
   "meaning": "道歉",
-  "example": "",
+  "example": "You should apologize to her for being late.",
   "status": "0-新词"
  },
  {
@@ -10828,7 +10828,7 @@
   "phonetic": "/waɪld/",
   "pos": "adj.",
   "meaning": "野生的",
-  "example": "",
+  "example": "Wild animals live freely in the deep green forest.",
   "status": "0-新词"
  },
  {
@@ -10836,7 +10836,7 @@
   "phonetic": "/ˈstɔːribʊk/",
   "pos": "n.",
   "meaning": "故事书",
-  "example": "",
+  "example": "She reads a storybook to her son nightly.",
   "status": "0-新词"
  },
  {
@@ -10844,7 +10844,7 @@
   "phonetic": "/ɪˌlekˈtrɪsəti/",
   "pos": "n.",
   "meaning": "电",
-  "example": "",
+  "example": "We need electricity to light our homes at night.",
   "status": "0-新词"
  },
  {
@@ -10852,7 +10852,7 @@
   "phonetic": "/meɪn/",
   "pos": "adj.",
   "meaning": "主要的，最重要的",
-  "example": "",
+  "example": "The main reason is that he studies very hard.",
   "status": "0-新词"
  },
  {
@@ -10860,7 +10860,7 @@
   "phonetic": "/səkˈsesfl/",
   "pos": "adj.",
   "meaning": "有成就的",
-  "example": "",
+  "example": "He became a successful doctor after years of study.",
   "status": "0-新词"
  },
  {
@@ -10868,7 +10868,7 @@
   "phonetic": "/ˈdaɪəlɒɡ/",
   "pos": "n.",
   "meaning": "对话",
-  "example": "",
+  "example": "The dialogue in this film is funny and short.",
   "status": "0-新词"
  },
  {
@@ -10876,7 +10876,7 @@
   "phonetic": "/ˌdʒæpəˈniːz/",
   "pos": "adj.",
   "meaning": "日本的",
-  "example": "",
+  "example": "My Japanese friend taught me some simple Japanese words.",
   "status": "0-新词"
  },
  {
@@ -10884,7 +10884,7 @@
   "phonetic": "/ˈɪŋɡlənd/",
   "pos": "n.",
   "meaning": "英格兰",
-  "example": "",
+  "example": "England is famous for rain and green fields.",
   "status": "0-新词"
  },
  {
@@ -10892,7 +10892,7 @@
   "phonetic": "/ˈfɔːtʃənət/",
   "pos": "adj.",
   "meaning": "幸运的",
-  "example": "",
+  "example": "We were fortunate to catch the last bus home.",
   "status": "0-新词"
  },
  {
@@ -10900,7 +10900,7 @@
   "phonetic": "/tuːθ/",
   "pos": "n.",
   "meaning": "牙齿",
-  "example": "",
+  "example": "My tooth hurts, so I will see a dentist.",
   "status": "0-新词"
  },
  {
@@ -10908,7 +10908,7 @@
   "phonetic": "/ˈklevər/",
   "pos": "adj.",
   "meaning": "聪明的",
-  "example": "",
+  "example": "The clever boy solved the puzzle very quickly.",
   "status": "0-新词"
  },
  {
@@ -10916,7 +10916,7 @@
   "phonetic": "/ˈdaɪɪŋ/",
   "pos": "v.",
   "meaning": "垂死",
-  "example": "",
+  "example": "The old tree is dying because of no rain.",
   "status": "0-新词"
  },
  {
@@ -10924,7 +10924,7 @@
   "phonetic": "/smuːð/",
   "pos": "adj.",
   "meaning": "光滑的",
-  "example": "",
+  "example": "The road is smooth and easy to drive on.",
   "status": "0-新词"
  },
  {
@@ -10932,7 +10932,7 @@
   "phonetic": "/kɔːl/",
   "pos": "v.",
   "meaning": "把…叫作，打电话",
-  "example": "",
+  "example": "Please call me when you arrive home tonight.",
   "status": "0-新词"
  },
  {
@@ -10940,7 +10940,7 @@
   "phonetic": "/ˈfɑːðər/",
   "pos": "adj.",
   "meaning": "更远的",
-  "example": "",
+  "example": "His home is farther from school than mine.",
   "status": "0-新词"
  },
  {
@@ -10948,7 +10948,7 @@
   "phonetic": "/seɪm/",
   "pos": "adj.",
   "meaning": "同一的，相同的",
-  "example": "",
+  "example": "We live in the same dormitory building at school.",
   "status": "0-新词"
  },
  {
@@ -10956,7 +10956,7 @@
   "phonetic": "/ɡlʌv/",
   "pos": "n.",
   "meaning": "手套",
-  "example": "",
+  "example": "I lost one glove on the bus yesterday.",
   "status": "0-新词"
  },
  {
@@ -10964,7 +10964,7 @@
   "phonetic": "/sɜːtʃ/",
   "pos": "v.",
   "meaning": "搜寻，寻找",
-  "example": "",
+  "example": "They search the forest for the lost child.",
   "status": "0-新词"
  },
  {
@@ -10972,7 +10972,7 @@
   "phonetic": "/ɪmˈpreʃn/",
   "pos": "n.",
   "meaning": "印象",
-  "example": "",
+  "example": "His first impression of the city was very good.",
   "status": "0-新词"
  },
  {
@@ -10980,7 +10980,7 @@
   "phonetic": "/ɑːkˈtoʊbər/",
   "pos": "n.",
   "meaning": "十月",
-  "example": "",
+  "example": "October is cool and pleasant in my hometown.",
   "status": "0-新词"
  },
  {
@@ -10988,7 +10988,7 @@
   "phonetic": "/ænt/",
   "pos": "n.",
   "meaning": "姑姑，伯母",
-  "example": "",
+  "example": "My aunt lives in a small town near here.",
   "status": "0-新词"
  },
  {
@@ -10996,15 +10996,15 @@
   "phonetic": "/ˈruːmmeɪt/",
   "pos": "n.",
   "meaning": "室友",
-  "example": "",
+  "example": "My roommate often helps me with my English homework.",
   "status": "0-新词"
  },
  {
   "word": "thrive",
   "phonetic": "/θraɪv/",
-  "pos": "vi.",
+  "pos": "v.",
   "meaning": "繁荣，兴旺",
-  "example": "",
+  "example": "Small shops thrive when many tourists visit town.",
   "status": "0-新词"
  },
  {
@@ -11012,7 +11012,7 @@
   "phonetic": "/pæs/",
   "pos": "v.",
   "meaning": "给，传递",
-  "example": "",
+  "example": "Please pass the salt to me at dinner.",
   "status": "0-新词"
  },
  {
@@ -11020,7 +11020,7 @@
   "phonetic": "/ˈtaʊər/",
   "pos": "n.",
   "meaning": "塔，塔楼",
-  "example": "",
+  "example": "We can see the old tower from our classroom.",
   "status": "0-新词"
  },
  {
@@ -11028,7 +11028,7 @@
   "phonetic": "/ˈempti/",
   "pos": "adj.",
   "meaning": "空的",
-  "example": "",
+  "example": "The classroom was empty after school ended today.",
   "status": "0-新词"
  },
  {
@@ -11036,7 +11036,7 @@
   "phonetic": "/ˈæŋkʃəs/",
   "pos": "adj.",
   "meaning": "焦虑的",
-  "example": "",
+  "example": "She felt anxious before her first English test.",
   "status": "0-新词"
  },
  {
@@ -11044,7 +11044,7 @@
   "phonetic": "/ˈwebsaɪt/",
   "pos": "n.",
   "meaning": "网站",
-  "example": "",
+  "example": "You can find more information on this school website.",
   "status": "0-新词"
  },
  {
@@ -11052,7 +11052,7 @@
   "phonetic": "/tɑːp/",
   "pos": "adj./n.",
   "meaning": "头等的；顶部",
-  "example": "",
+  "example": "Put the box on top of the shelf.",
   "status": "0-新词"
  },
  {
@@ -11060,15 +11060,15 @@
   "phonetic": "/ˌmoʊbəl ˈfoʊn/",
   "pos": "n.",
   "meaning": "手机，电话",
-  "example": "",
+  "example": "I use my mobile phone to call my mother.",
   "status": "0-新词"
  },
  {
   "word": "till",
   "phonetic": "/tɪl/",
-  "pos": "conj./vt.",
+  "pos": "conj./v.",
   "meaning": "到…时；耕地",
-  "example": "",
+  "example": "We waited till the rain stopped before going home.",
   "status": "0-新词"
  },
  {
@@ -11076,7 +11076,7 @@
   "phonetic": "/əˈkaʊnt/",
   "pos": "n.",
   "meaning": "账户",
-  "example": "",
+  "example": "I opened a new bank account last week.",
   "status": "0-新词"
  },
  {
@@ -11084,7 +11084,7 @@
   "phonetic": "/ˈnaʊədeɪz/",
   "pos": "adv.",
   "meaning": "现在，现今",
-  "example": "",
+  "example": "Nowadays many people read news on their phones.",
   "status": "0-新词"
  },
  {
@@ -11092,7 +11092,7 @@
   "phonetic": "/tʌtʃ/",
   "pos": "v./n.",
   "meaning": "触摸，碰；联系",
-  "example": "",
+  "example": "Please do not touch the wet paint on the wall.",
   "status": "0-新词"
  },
  {
@@ -11100,7 +11100,7 @@
   "phonetic": "/ˈsaɪtsiːɪŋ/",
   "pos": "n.",
   "meaning": "观光",
-  "example": "",
+  "example": "We went sightseeing around the old town yesterday.",
   "status": "0-新词"
  },
  {
@@ -11108,7 +11108,7 @@
   "phonetic": "/ˈmæri/",
   "pos": "v.",
   "meaning": "结婚",
-  "example": "",
+  "example": "They plan to marry next spring in their hometown.",
   "status": "0-新词"
  },
  {
@@ -11116,7 +11116,7 @@
   "phonetic": "/fərˈevər/",
   "pos": "adv.",
   "meaning": "永远",
-  "example": "",
+  "example": "True friendship can last forever if we care enough.",
   "status": "0-新词"
  },
  {
@@ -11124,7 +11124,7 @@
   "phonetic": "/biːm/",
   "pos": "v.",
   "meaning": "发射，播送",
-  "example": "",
+  "example": "Satellites beam signals to phones across the world.",
   "status": "0-新词"
  },
  {
@@ -11132,7 +11132,7 @@
   "phonetic": "/wel/",
   "pos": "adv.",
   "meaning": "很好的",
-  "example": "",
+  "example": "She speaks English very well for her age.",
   "status": "0-新词"
  },
  {
@@ -11140,7 +11140,7 @@
   "phonetic": "/ˈpeɪmənt/",
   "pos": "n.",
   "meaning": "费用；付款",
-  "example": "",
+  "example": "The payment for the course is due next week.",
   "status": "0-新词"
  },
  {
@@ -11148,7 +11148,7 @@
   "phonetic": "/ˈbeɪsɪk/",
   "pos": "adj.",
   "meaning": "基础的",
-  "example": "",
+  "example": "We learn basic English words every single day.",
   "status": "0-新词"
  },
  {
@@ -11156,7 +11156,7 @@
   "phonetic": "/ˈθɪəri/",
   "pos": "n.",
   "meaning": "理论，学说",
-  "example": "",
+  "example": "This theory helps us understand how plants grow.",
   "status": "0-新词"
  },
  {
@@ -11164,15 +11164,15 @@
   "phonetic": "/klʌb/",
   "pos": "n.",
   "meaning": "俱乐部，夜总会",
-  "example": "",
+  "example": "He joined the English club to practice speaking more.",
   "status": "0-新词"
  },
  {
   "word": "cure",
   "phonetic": "/kjʊər/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "治愈；治疗",
-  "example": "",
+  "example": "This medicine can cure his bad cough quickly.",
   "status": "0-新词"
  },
  {
@@ -11180,15 +11180,15 @@
   "phonetic": "/ɪkˈspensɪv/",
   "pos": "adj.",
   "meaning": "昂贵的",
-  "example": "",
+  "example": "That watch is too expensive for a student.",
   "status": "0-新词"
  },
  {
   "word": "memorize",
   "phonetic": "/ˈmeməraɪz/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "记住",
-  "example": "",
+  "example": "I memorize twenty new words every morning before class.",
   "status": "0-新词"
  },
  {
@@ -11196,15 +11196,15 @@
   "phonetic": "/nɪər/",
   "pos": "adv./prep.",
   "meaning": "近；在…附近",
-  "example": "",
+  "example": "My home is near the river and park.",
   "status": "0-新词"
  },
  {
   "word": "examine",
   "phonetic": "/ɪɡˈzæmɪn/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "检查",
-  "example": "",
+  "example": "The doctor will examine your eyes this afternoon.",
   "status": "0-新词"
  },
  {
@@ -11212,7 +11212,7 @@
   "phonetic": "/sməʊk/",
   "pos": "n.",
   "meaning": "烟",
-  "example": "",
+  "example": "Thick smoke rose from the old factory chimney yesterday.",
   "status": "0-新词"
  },
  {
@@ -11220,7 +11220,7 @@
   "phonetic": "/ˈbrɪtn/",
   "pos": "n.",
   "meaning": "英国",
-  "example": "",
+  "example": "Britain has many old castles and green hills.",
   "status": "0-新词"
  },
  {
@@ -11228,7 +11228,7 @@
   "phonetic": "/ˈsʌmtaɪmz/",
   "pos": "adv.",
   "meaning": "有时",
-  "example": "",
+  "example": "I sometimes walk to school with my friends.",
   "status": "0-新词"
  },
  {
@@ -11236,7 +11236,7 @@
   "phonetic": "/ˈlɪmɪt/",
   "pos": "n.",
   "meaning": "限制",
-  "example": "",
+  "example": "The speed limit on this road is sixty.",
   "status": "0-新词"
  },
  {
@@ -11244,7 +11244,7 @@
   "phonetic": "/beɪs/",
   "pos": "v./n.",
   "meaning": "以……作基础；根据",
-  "example": "",
+  "example": "We base our plan on real facts today.",
   "status": "0-新词"
  },
  {
@@ -11252,7 +11252,7 @@
   "phonetic": "/əʊˈlɪmpɪks/",
   "pos": "n.",
   "meaning": "奥林匹克运动会",
-  "example": "",
+  "example": "Athletes from many countries join the Olympics every four years.",
   "status": "0-新词"
  },
  {
@@ -11260,7 +11260,7 @@
   "phonetic": "/məˈʃiːn/",
   "pos": "n.",
   "meaning": "机器",
-  "example": "",
+  "example": "This machine can wash clothes quickly and very quietly.",
   "status": "0-新词"
  },
  {
@@ -11268,7 +11268,7 @@
   "phonetic": "/dʒiːnz/",
   "pos": "n.",
   "meaning": "牛仔裤",
-  "example": "",
+  "example": "These jeans are comfortable and not too expensive.",
   "status": "0-新词"
  },
  {
@@ -11276,7 +11276,7 @@
   "phonetic": "/ˈtelɪfəʊn/",
   "pos": "n.",
   "meaning": "电话（机）",
-  "example": "",
+  "example": "The telephone on the desk rang three times.",
   "status": "0-新词"
  },
  {
@@ -11284,7 +11284,7 @@
   "phonetic": "/spɔɪl/",
   "pos": "v.",
   "meaning": "破坏",
-  "example": "",
+  "example": "Rain may spoil our plan for a picnic tomorrow.",
   "status": "0-新词"
  },
  {
@@ -11292,7 +11292,7 @@
   "phonetic": "/iːz/",
   "pos": "n.",
   "meaning": "轻松",
-  "example": "",
+  "example": "She finished the easy task with great ease.",
   "status": "0-新词"
  },
  {
@@ -11300,7 +11300,7 @@
   "phonetic": "/ˈrʌbɪʃ/",
   "pos": "n.",
   "meaning": "垃圾",
-  "example": "",
+  "example": "Please put the rubbish in the bin over there.",
   "status": "0-新词"
  },
  {
@@ -11308,7 +11308,7 @@
   "phonetic": "/ˈspeɪsʃɪp/",
   "pos": "n.",
   "meaning": "宇宙飞船",
-  "example": "",
+  "example": "The spaceship flew far away from the earth yesterday.",
   "status": "0-新词"
  },
  {
@@ -11316,7 +11316,7 @@
   "phonetic": "/əˈpɒn/",
   "pos": "prep.",
   "meaning": "在……上面",
-  "example": "",
+  "example": "The cat sat upon the warm wooden table.",
   "status": "0-新词"
  },
  {
@@ -11324,7 +11324,7 @@
   "phonetic": "/tʃɪər/",
   "pos": "v.",
   "meaning": "鼓励",
-  "example": "",
+  "example": "Fans cheer loudly for their team during the game.",
   "status": "0-新词"
  },
  {
@@ -11332,7 +11332,7 @@
   "phonetic": "/ˈiːzəli/",
   "pos": "adv.",
   "meaning": "容易地",
-  "example": "",
+  "example": "He can solve this math problem easily by himself.",
   "status": "0-新词"
  },
  {
@@ -11340,7 +11340,7 @@
   "phonetic": "/rɪˈfɜːr/",
   "pos": "v.",
   "meaning": "指",
-  "example": "",
+  "example": "These words refer to a place in China.",
   "status": "0-新词"
  },
  {
@@ -11348,7 +11348,7 @@
   "phonetic": "/ˈsaɪəntɪst/",
   "pos": "n.",
   "meaning": "科学家",
-  "example": "",
+  "example": "The scientist studies animals in the deep sea.",
   "status": "0-新词"
  },
  {
@@ -11356,7 +11356,7 @@
   "phonetic": "/kəˈmjuːnɪkeɪt/",
   "pos": "v.",
   "meaning": "交流",
-  "example": "",
+  "example": "We communicate with friends online almost every single day.",
   "status": "0-新词"
  },
  {
@@ -11364,15 +11364,15 @@
   "phonetic": "/rʌn/",
   "pos": "v.",
   "meaning": "跑步",
-  "example": "",
+  "example": "I run in the park early every morning.",
   "status": "0-新词"
  },
  {
   "word": "depend",
   "phonetic": "/dɪˈpend/",
-  "pos": "vi.",
+  "pos": "v.",
   "meaning": "依靠；取决于",
-  "example": "",
+  "example": "Children depend on their parents for food and care.",
   "status": "0-新词"
  },
  {
@@ -11380,7 +11380,7 @@
   "phonetic": "/ˈɑːrmi/",
   "pos": "n.",
   "meaning": "军人，部队",
-  "example": "",
+  "example": "His brother joined the army after finishing high school.",
   "status": "0-新词"
  },
  {
@@ -11388,7 +11388,7 @@
   "phonetic": "/fækt/",
   "pos": "n.",
   "meaning": "事实，现实",
-  "example": "",
+  "example": "It is a fact that practice brings progress.",
   "status": "0-新词"
  },
  {
@@ -11396,7 +11396,7 @@
   "phonetic": "/ˈsəʊldʒər/",
   "pos": "n.",
   "meaning": "军人",
-  "example": "",
+  "example": "The soldier stood straight and watched the gate.",
   "status": "0-新词"
  },
  {
@@ -11404,7 +11404,7 @@
   "phonetic": "/ˈdɒktər/",
   "pos": "n.",
   "meaning": "医生；医师",
-  "example": "",
+  "example": "The doctor told me to rest for three days.",
   "status": "0-新词"
  },
  {
@@ -11412,7 +11412,7 @@
   "phonetic": "/trænsˈpɔːt/",
   "pos": "n.",
   "meaning": "运送",
-  "example": "",
+  "example": "Buses are a cheap form of transport here.",
   "status": "0-新词"
  },
  {
@@ -11420,7 +11420,7 @@
   "phonetic": "/ˈhæbɪt/",
   "pos": "n.",
   "meaning": "习惯",
-  "example": "",
+  "example": "Reading before bed is a good habit for students.",
   "status": "0-新词"
  },
  {
@@ -11428,7 +11428,7 @@
   "phonetic": "/ˈpəʊəm/",
   "pos": "n.",
   "meaning": "诗",
-  "example": "",
+  "example": "She read a beautiful poem to the whole class.",
   "status": "0-新词"
  },
  {
@@ -11436,7 +11436,7 @@
   "phonetic": "/rɪˈleɪʃnʃɪp/",
   "pos": "n.",
   "meaning": "人际关系",
-  "example": "",
+  "example": "A good relationship needs trust and honest words.",
   "status": "0-新词"
  },
  {
@@ -11444,7 +11444,7 @@
   "phonetic": "/hɪt/",
   "pos": "v.",
   "meaning": "碰撞；撞击",
-  "example": "",
+  "example": "The ball may hit the window, so be careful.",
   "status": "0-新词"
  },
  {
@@ -11452,7 +11452,7 @@
   "phonetic": "/ˈævərɪdʒ/",
   "pos": "adj.",
   "meaning": "平均的",
-  "example": "",
+  "example": "The average score of our class is eighty points.",
   "status": "0-新词"
  },
  {
@@ -11460,7 +11460,7 @@
   "phonetic": "/ˈɒntuː/",
   "pos": "prep.",
   "meaning": "到…之上",
-  "example": "",
+  "example": "The cat jumped onto the bed very quietly.",
   "status": "0-新词"
  },
  {
@@ -11468,7 +11468,7 @@
   "phonetic": "/depθ/",
   "pos": "n.",
   "meaning": "深度",
-  "example": "",
+  "example": "The depth of this lake is about twenty meters.",
   "status": "0-新词"
  },
  {
@@ -11476,7 +11476,7 @@
   "phonetic": "/ɪkˈsaɪtmənt/",
   "pos": "n.",
   "meaning": "激动",
-  "example": "",
+  "example": "We could feel the excitement before the big game.",
   "status": "0-新词"
  },
  {
@@ -11484,7 +11484,7 @@
   "phonetic": "/ˈreskjuː/",
   "pos": "n.",
   "meaning": "救援",
-  "example": "",
+  "example": "The rescue team saved people from the flood.",
   "status": "0-新词"
  },
  {
@@ -11492,7 +11492,7 @@
   "phonetic": "/əˈfreɪd/",
   "pos": "adj.",
   "meaning": "害怕的；担心的",
-  "example": "",
+  "example": "The little girl is afraid of the dark.",
   "status": "0-新词"
  },
  {
@@ -11500,7 +11500,7 @@
   "phonetic": "/ˈmiːtər/",
   "pos": "n.",
   "meaning": "米；表",
-  "example": "",
+  "example": "This rope is one meter long, not two meters.",
   "status": "0-新词"
  },
  {
@@ -11508,7 +11508,7 @@
   "phonetic": "/ˈlemən/",
   "pos": "n.",
   "meaning": "柠檬",
-  "example": "",
+  "example": "Add a little lemon to your hot tea.",
   "status": "0-新词"
  },
  {
@@ -11516,7 +11516,7 @@
   "phonetic": "/ˈtæləntɪd/",
   "pos": "adj.",
   "meaning": "才华横溢的",
-  "example": "",
+  "example": "She is a talented singer with a sweet voice.",
   "status": "0-新词"
  },
  {
@@ -11524,7 +11524,7 @@
   "phonetic": "/əˈbrɔːd/",
   "pos": "adv.",
   "meaning": "到国外；在国外",
-  "example": "",
+  "example": "Many students want to study abroad after college graduation.",
   "status": "0-新词"
  },
  {
@@ -11532,7 +11532,7 @@
   "phonetic": "/dɑːns/",
   "pos": "n./v.",
   "meaning": "舞蹈；跳舞",
-  "example": "",
+  "example": "They dance happily at the school party tonight.",
   "status": "0-新词"
  },
  {
@@ -11540,7 +11540,7 @@
   "phonetic": "/əˈɡresɪv/",
   "pos": "adj.",
   "meaning": "好斗的",
-  "example": "",
+  "example": "That aggressive dog barks at everyone passing by.",
   "status": "0-新词"
  },
  {
@@ -11548,7 +11548,7 @@
   "phonetic": "/ˈlɪsənər/",
   "pos": "n.",
   "meaning": "听众；听者",
-  "example": "",
+  "example": "A good listener pays attention to every single word.",
   "status": "0-新词"
  },
  {
@@ -11556,7 +11556,7 @@
   "phonetic": "/hɔːs/",
   "pos": "n.",
   "meaning": "马",
-  "example": "",
+  "example": "The horse ran fast across the green field.",
   "status": "0-新词"
  },
  {
@@ -11564,7 +11564,7 @@
   "phonetic": "/ˈstɒkɪŋ/",
   "pos": "n.",
   "meaning": "长筒袜",
-  "example": "",
+  "example": "She put a gift in the stocking at Christmas.",
   "status": "0-新词"
  },
  {
@@ -11572,7 +11572,7 @@
   "phonetic": "/waɪl/",
   "pos": "conj.",
   "meaning": "在…期间",
-  "example": "",
+  "example": "I listened to music while I cleaned my room.",
   "status": "0-新词"
  },
  {
@@ -11580,7 +11580,7 @@
   "phonetic": "/ˈɡræmər/",
   "pos": "n.",
   "meaning": "语法",
-  "example": "",
+  "example": "English grammar becomes easier with daily practice sessions.",
   "status": "0-新词"
  },
  {
@@ -11588,7 +11588,7 @@
   "phonetic": "/rɪˈsɜːtʃər/",
   "pos": "n.",
   "meaning": "研究员",
-  "example": "",
+  "example": "The researcher works on new medicine for old people.",
   "status": "0-新词"
  },
  {
@@ -11596,7 +11596,7 @@
   "phonetic": "/steər/",
   "pos": "n.",
   "meaning": "楼梯",
-  "example": "",
+  "example": "He sat on the top stair and waited quietly.",
   "status": "0-新词"
  },
  {
@@ -11604,7 +11604,7 @@
   "phonetic": "/dɪˈstrɔɪ/",
   "pos": "v.",
   "meaning": "破坏",
-  "example": "",
+  "example": "A big fire can destroy a house quickly.",
   "status": "0-新词"
  },
  {
@@ -11612,7 +11612,7 @@
   "phonetic": "/ˈfɑːrmər/",
   "pos": "n.",
   "meaning": "农民",
-  "example": "",
+  "example": "The farmer grows vegetables in the field behind home.",
   "status": "0-新词"
  },
  {
@@ -11620,7 +11620,7 @@
   "phonetic": "/rɪˈfrɪdʒəreɪtər/",
   "pos": "n.",
   "meaning": "冰箱",
-  "example": "",
+  "example": "Put the milk in the refrigerator to keep it fresh.",
   "status": "0-新词"
  },
  {
@@ -11628,7 +11628,7 @@
   "phonetic": "/ˈeɪbl/",
   "pos": "adj.",
   "meaning": "能够的；可以…的",
-  "example": "",
+  "example": "She is able to speak three languages well.",
   "status": "0-新词"
  },
  {
@@ -11636,7 +11636,7 @@
   "phonetic": "/ˈklaʊdi/",
   "pos": "adj.",
   "meaning": "多云的",
-  "example": "",
+  "example": "It is cloudy today, but it may not rain.",
   "status": "0-新词"
  },
  {
@@ -11644,7 +11644,7 @@
   "phonetic": "/ɪˈmɜːdʒənsi/",
   "pos": "n.",
   "meaning": "紧急情况",
-  "example": "",
+  "example": "Call this number if there is an emergency tonight.",
   "status": "0-新词"
  },
  {
@@ -11652,7 +11652,7 @@
   "phonetic": "/ˈtaɪər/",
   "pos": "v.",
   "meaning": "疲倦",
-  "example": "",
+  "example": "Long walks tire me after a busy day.",
   "status": "0-新词"
  },
  {
@@ -11660,7 +11660,7 @@
   "phonetic": "/ˈseɪfti/",
   "pos": "n.",
   "meaning": "安全；平安",
-  "example": "",
+  "example": "Safety comes first when we swim in summer.",
   "status": "0-新词"
  },
  {
@@ -11668,15 +11668,15 @@
   "phonetic": "/bɜːd/",
   "pos": "n.",
   "meaning": "鸟；禽",
-  "example": "",
+  "example": "A small bird sang outside my window this morning.",
   "status": "0-新词"
  },
  {
   "word": "underline",
   "phonetic": "/ˌʌndərˈlaɪn/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "画线；强调",
-  "example": "",
+  "example": "Please underline the new words in your notebook.",
   "status": "0-新词"
  },
  {
@@ -11684,7 +11684,7 @@
   "phonetic": "/bæd/",
   "pos": "adj./n.",
   "meaning": "坏的；糟的；坏人",
-  "example": "",
+  "example": "Eating too much candy is bad for your teeth.",
   "status": "0-新词"
  },
  {
@@ -11692,7 +11692,7 @@
   "phonetic": "/ˈɪərə/",
   "pos": "n.",
   "meaning": "时代；阶段",
-  "example": "",
+  "example": "We live in an era of fast information technology.",
   "status": "0-新词"
  },
  {
@@ -11700,7 +11700,7 @@
   "phonetic": "/ˈfaɪərfaɪtər/",
   "pos": "n.",
   "meaning": "消防员",
-  "example": "",
+  "example": "The firefighter saved a child from the fire.",
   "status": "0-新词"
  },
  {
@@ -11708,7 +11708,7 @@
   "phonetic": "/ˈdekəreɪt/",
   "pos": "v.",
   "meaning": "装饰",
-  "example": "",
+  "example": "We decorate our classroom with flowers and pictures.",
   "status": "0-新词"
  },
  {
@@ -11716,7 +11716,7 @@
   "phonetic": "/wɪʃ/",
   "pos": "v./n.",
   "meaning": "希望；愿望",
-  "example": "",
+  "example": "I wish you good luck in the coming examination.",
   "status": "0-新词"
  },
  {
@@ -11724,7 +11724,7 @@
   "phonetic": "/ˈbɑːθruːm/",
   "pos": "n.",
   "meaning": "浴室",
-  "example": "",
+  "example": "Our bathroom has a mirror and a shower.",
   "status": "0-新词"
  },
  {
@@ -11732,7 +11732,7 @@
   "phonetic": "/speər/",
   "pos": "adj.",
   "meaning": "空闲的；备用的",
-  "example": "",
+  "example": "Do you have a spare pen for me?",
   "status": "0-新词"
  },
  {
@@ -11740,7 +11740,7 @@
   "phonetic": "/ˈtʌɡbəʊt/",
   "pos": "n.",
   "meaning": "拖船",
-  "example": "",
+  "example": "A tugboat pulled the big ship into the harbor.",
   "status": "0-新词"
  },
  {
@@ -11748,7 +11748,7 @@
   "phonetic": "/spəˈsɪfɪk/",
   "pos": "adj.",
   "meaning": "特定的",
-  "example": "",
+  "example": "Please give a specific example for this rule.",
   "status": "0-新词"
  },
  {
@@ -11756,7 +11756,7 @@
   "phonetic": "/ˈpjuːpl/",
   "pos": "n.",
   "meaning": "学生；小学生；瞳孔",
-  "example": "",
+  "example": "Every pupil in this class likes English lessons.",
   "status": "0-新词"
  },
  {
@@ -11764,7 +11764,7 @@
   "phonetic": "/ˈhæpinəs/",
   "pos": "n.",
   "meaning": "幸福；快乐",
-  "example": "",
+  "example": "True happiness often comes from simple things in life.",
   "status": "0-新词"
  },
  {
@@ -11772,7 +11772,7 @@
   "phonetic": "/bɪˈləʊ/",
   "pos": "adv.",
   "meaning": "在…下面",
-  "example": "",
+  "example": "The temperature fell below zero last night outside.",
   "status": "0-新词"
  },
  {
@@ -11780,7 +11780,7 @@
   "phonetic": "/ˈmaɪnəs/",
   "pos": "prep./n.",
   "meaning": "减去；减号",
-  "example": "",
+  "example": "Ten minus three is seven, the teacher said.",
   "status": "0-新词"
  },
  {
@@ -11788,7 +11788,7 @@
   "phonetic": "/driːm/",
   "pos": "n./v.",
   "meaning": "梦想；做梦",
-  "example": "",
+  "example": "My dream is to become a good English teacher.",
   "status": "0-新词"
  },
  {
@@ -11796,7 +11796,7 @@
   "phonetic": "/ˈekspɜːt/",
   "pos": "n.",
   "meaning": "专家",
-  "example": "",
+  "example": "He is an expert in computer science now.",
   "status": "0-新词"
  },
  {
@@ -11804,7 +11804,7 @@
   "phonetic": "/ˈlɜːnər/",
   "pos": "n.",
   "meaning": "学习者",
-  "example": "",
+  "example": "A good learner asks questions and takes notes.",
   "status": "0-新词"
  },
  {
@@ -11812,7 +11812,7 @@
   "phonetic": "/ˈbreɪvli/",
   "pos": "adv.",
   "meaning": "勇敢的",
-  "example": "",
+  "example": "The young soldier fought bravely to protect his country.",
   "status": "0-新词"
  },
  {
@@ -11820,7 +11820,7 @@
   "phonetic": "/ˈtaɪɡər/",
   "pos": "n.",
   "meaning": "老虎",
-  "example": "",
+  "example": "A tiger is strong and runs very fast.",
   "status": "0-新词"
  },
  {
@@ -11828,7 +11828,7 @@
   "phonetic": "/breɪn/",
   "pos": "n.",
   "meaning": "脑；脑力；智力",
-  "example": "",
+  "example": "Reading books is good exercise for your brain.",
   "status": "0-新词"
  },
  {
@@ -11836,7 +11836,7 @@
   "phonetic": "/ˈmeʒər/",
   "pos": "v.",
   "meaning": "测量；措施",
-  "example": "",
+  "example": "Use a ruler to measure the length of the desk.",
   "status": "0-新词"
  },
  {
@@ -11844,7 +11844,7 @@
   "phonetic": "/ˈsʌmər/",
   "pos": "n.",
   "meaning": "夏季；夏天",
-  "example": "",
+  "example": "We swim in the river every summer holiday.",
   "status": "0-新词"
  },
  {
@@ -11852,7 +11852,7 @@
   "phonetic": "/fuːl/",
   "pos": "v./n.",
   "meaning": "欺骗；蠢人",
-  "example": "",
+  "example": "Do not fool your friends with false stories.",
   "status": "0-新词"
  },
  {
@@ -11860,7 +11860,7 @@
   "phonetic": "/ˈdɪnər/",
   "pos": "n.",
   "meaning": "正餐；主餐；晚餐",
-  "example": "",
+  "example": "We usually have dinner together at six every evening.",
   "status": "0-新词"
  },
  {
@@ -11868,7 +11868,7 @@
   "phonetic": "/kənˈviːniənt/",
   "pos": "adj.",
   "meaning": "便利的",
-  "example": "",
+  "example": "Online shopping is convenient for busy young people.",
   "status": "0-新词"
  },
  {
@@ -11876,7 +11876,7 @@
   "phonetic": "/əˈlɔːŋ/",
   "pos": "prep./adv.",
   "meaning": "沿着；一起",
-  "example": "",
+  "example": "We walked along the river and talked happily.",
   "status": "0-新词"
  },
  {
@@ -11884,7 +11884,7 @@
   "phonetic": "/ɡreɪs/",
   "pos": "n.",
   "meaning": "优雅；大度",
-  "example": "",
+  "example": "She danced with grace and made everyone watch quietly.",
   "status": "0-新词"
  },
  {
@@ -11892,7 +11892,7 @@
   "phonetic": "/fɔːrm/",
   "pos": "n.",
   "meaning": "形式；形成",
-  "example": "",
+  "example": "Water can form ice in cold winter weather.",
   "status": "0-新词"
  },
  {
@@ -11900,7 +11900,7 @@
   "phonetic": "/ˈdiːfekt/",
   "pos": "n.",
   "meaning": "毛病；缺点",
-  "example": "",
+  "example": "This phone has a defect in its screen.",
   "status": "0-新词"
  },
  {
@@ -11908,7 +11908,7 @@
   "phonetic": "/hɑːrt/",
   "pos": "n.",
   "meaning": "心脏；内心",
-  "example": "",
+  "example": "Regular exercise is good for your heart and body.",
   "status": "0-新词"
  },
  {
@@ -11916,7 +11916,7 @@
   "phonetic": "/ˈlʌndən/",
   "pos": "n.",
   "meaning": "伦敦",
-  "example": "",
+  "example": "London is the capital city of Britain today.",
   "status": "0-新词"
  },
  {
@@ -11924,7 +11924,7 @@
   "phonetic": "/mɑːrk/",
   "pos": "v.",
   "meaning": "标志；纪念",
-  "example": "",
+  "example": "We mark this day with a small party.",
   "status": "0-新词"
  },
  {
@@ -11932,7 +11932,7 @@
   "phonetic": "/ˈrʌbər/",
   "pos": "n.",
   "meaning": "橡胶",
-  "example": "",
+  "example": "This ball is made of rubber and bounces well.",
   "status": "0-新词"
  },
  {
@@ -11940,7 +11940,7 @@
   "phonetic": "/pres/",
   "pos": "v./n.",
   "meaning": "按；压；压力",
-  "example": "",
+  "example": "Press this button to start the machine now.",
   "status": "0-新词"
  },
  {
@@ -11948,7 +11948,7 @@
   "phonetic": "/ˈfrendli/",
   "pos": "adj.",
   "meaning": "友好的",
-  "example": "",
+  "example": "Our new neighbor is friendly and often helps us.",
   "status": "0-新词"
  },
  {
@@ -11956,7 +11956,7 @@
   "phonetic": "/hedˈmɑːstər/",
   "pos": "n.",
   "meaning": "男校长",
-  "example": "",
+  "example": "The headmaster spoke to all students at the meeting.",
   "status": "0-新词"
  },
  {
@@ -11964,7 +11964,7 @@
   "phonetic": "/hɪr/",
   "pos": "v.",
   "meaning": "听到；听见；听",
-  "example": "",
+  "example": "I can hear birds singing outside my window.",
   "status": "0-新词"
  },
  {
@@ -11972,7 +11972,7 @@
   "phonetic": "/ˈprɑːpər/",
   "pos": "adj.",
   "meaning": "合适的",
-  "example": "",
+  "example": "Wear proper shoes when you climb the mountain.",
   "status": "0-新词"
  },
  {
@@ -11980,7 +11980,7 @@
   "phonetic": "/miːm/",
   "pos": "n.",
   "meaning": "表情包",
-  "example": "",
+  "example": "He sent a funny meme to our group chat.",
   "status": "0-新词"
  },
  {
@@ -11988,7 +11988,7 @@
   "phonetic": "/ɪnˈtend/",
   "pos": "v.",
   "meaning": "想要；计划",
-  "example": "",
+  "example": "I intend to study abroad after graduation someday.",
   "status": "0-新词"
  },
  {
@@ -11996,7 +11996,7 @@
   "phonetic": "/ˈkʊki/",
   "pos": "n.",
   "meaning": "曲奇饼",
-  "example": "",
+  "example": "Grandma gave me a sweet cookie after lunch.",
   "status": "0-新词"
  },
  {
@@ -12004,7 +12004,7 @@
   "phonetic": "/ˈdaʊntaʊn/",
   "pos": "adj.",
   "meaning": "市中心的",
-  "example": "",
+  "example": "We went shopping in the downtown area last Sunday.",
   "status": "0-新词"
  },
  {
@@ -12012,7 +12012,7 @@
   "phonetic": "/ˈtrævl/",
   "pos": "v.",
   "meaning": "旅行；行进",
-  "example": "",
+  "example": "They travel to different cities every summer together.",
   "status": "0-新词"
  },
  {
@@ -12020,7 +12020,7 @@
   "phonetic": "/breɪv/",
   "pos": "adj.",
   "meaning": "勇敢的；无畏的",
-  "example": "",
+  "example": "The brave fireman saved the child from fire.",
   "status": "0-新词"
  },
  {
@@ -12028,7 +12028,7 @@
   "phonetic": "/sent/",
   "pos": "n.",
   "meaning": "分；分币",
-  "example": "",
+  "example": "He saved every cent to buy a new bike.",
   "status": "0-新词"
  },
  {
@@ -12036,7 +12036,7 @@
   "phonetic": "/dɪkˈteɪʃn/",
   "pos": "n.",
   "meaning": "口述",
-  "example": "",
+  "example": "Our teacher gave us a dictation this morning.",
   "status": "0-新词"
  },
  {
@@ -12044,7 +12044,7 @@
   "phonetic": "/smɑːrt/",
   "pos": "adj.",
   "meaning": "聪明的",
-  "example": "",
+  "example": "He is smart and learns new words quickly.",
   "status": "0-新词"
  },
  {
@@ -12052,7 +12052,7 @@
   "phonetic": "/ˈkæmərə/",
   "pos": "n.",
   "meaning": "照相机",
-  "example": "",
+  "example": "She took photos with her new camera yesterday afternoon.",
   "status": "0-新词"
  },
  {
@@ -12060,7 +12060,7 @@
   "phonetic": "/ˈbeɪsbɔːl/",
   "pos": "n.",
   "meaning": "棒球",
-  "example": "",
+  "example": "We play baseball on the field after school.",
   "status": "0-新词"
  },
  {
@@ -12068,7 +12068,7 @@
   "phonetic": "/ˈvɑːlənteri/",
   "pos": "adj.",
   "meaning": "自愿的",
-  "example": "",
+  "example": "She does voluntary work at the hospital on Sundays.",
   "status": "0-新词"
  },
  {
@@ -12076,7 +12076,7 @@
   "phonetic": "/wɪn/",
   "pos": "v./n.",
   "meaning": "赢得；胜利",
-  "example": "",
+  "example": "Our team hopes to win the game this weekend.",
   "status": "0-新词"
  },
  {
@@ -12084,7 +12084,7 @@
   "phonetic": "/lʌk/",
   "pos": "n.",
   "meaning": "运气；好运",
-  "example": "",
+  "example": "Good luck will come to hardworking people someday.",
   "status": "0-新词"
  },
  {
@@ -12092,15 +12092,15 @@
   "phonetic": "/ɪkˈsplɔːr/",
   "pos": "v.",
   "meaning": "探险",
-  "example": "",
+  "example": "We will explore the old village this weekend.",
   "status": "0-新词"
  },
  {
   "word": "bless",
   "phonetic": "/bles/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "保佑；赐福",
-  "example": "",
+  "example": "May God bless you and your whole family always.",
   "status": "0-新词"
  },
  {
@@ -12108,7 +12108,7 @@
   "phonetic": "/lɔːŋ/",
   "pos": "adj.",
   "meaning": "长的；远的",
-  "example": "",
+  "example": "This river is very long and quite wide.",
   "status": "0-新词"
  },
  {
@@ -12116,7 +12116,7 @@
   "phonetic": "/bəʊt/",
   "pos": "n.",
   "meaning": "小船",
-  "example": "",
+  "example": "A small boat moved slowly across the lake.",
   "status": "0-新词"
  },
  {
@@ -12124,7 +12124,7 @@
   "phonetic": "/ˈvæli/",
   "pos": "n.",
   "meaning": "山谷",
-  "example": "",
+  "example": "A small village lies in the quiet green valley.",
   "status": "0-新词"
  },
  {
@@ -12132,7 +12132,7 @@
   "phonetic": "/spred/",
   "pos": "v.",
   "meaning": "扩散",
-  "example": "",
+  "example": "News can spread quickly on the internet today.",
   "status": "0-新词"
  },
  {
@@ -12140,7 +12140,7 @@
   "phonetic": "/ˈlɜːrnɪd/",
   "pos": "adj.",
   "meaning": "博学的",
-  "example": "",
+  "example": "The learned professor knows many languages and history.",
   "status": "0-新词"
  },
  {
@@ -12148,7 +12148,7 @@
   "phonetic": "/rɑːk/",
   "pos": "n.",
   "meaning": "岩石；石头",
-  "example": "",
+  "example": "He threw a rock into the calm lake water.",
   "status": "0-新词"
  },
  {
@@ -12156,7 +12156,7 @@
   "phonetic": "/ˈbedruːm/",
   "pos": "n.",
   "meaning": "卧室",
-  "example": "",
+  "example": "My bedroom is small but clean and bright.",
   "status": "0-新词"
  },
  {
@@ -12164,7 +12164,7 @@
   "phonetic": "/ˈprəʊɡræmər/",
   "pos": "n.",
   "meaning": "编程人员",
-  "example": "",
+  "example": "My brother is a programmer in a big company.",
   "status": "0-新词"
  },
  {
@@ -12172,7 +12172,7 @@
   "phonetic": "/ˈteɪbl/",
   "pos": "n.",
   "meaning": "桌子；台子",
-  "example": "",
+  "example": "Please put the books on the table over there.",
   "status": "0-新词"
  },
  {
@@ -12180,7 +12180,7 @@
   "phonetic": "/ˈmʌŋki/",
   "pos": "n.",
   "meaning": "猴子",
-  "example": "",
+  "example": "The monkey climbed the tree to get bananas.",
   "status": "0-新词"
  },
  {
@@ -12188,7 +12188,7 @@
   "phonetic": "/əˈkædəmi/",
   "pos": "n.",
   "meaning": "学院",
-  "example": "",
+  "example": "He studies music at an academy in the city.",
   "status": "0-新词"
  },
  {
@@ -12196,7 +12196,7 @@
   "phonetic": "/pɑːrt/",
   "pos": "n.",
   "meaning": "部分；部位",
-  "example": "",
+  "example": "Reading is an important part of learning English well.",
   "status": "0-新词"
  },
  {
@@ -12204,7 +12204,7 @@
   "phonetic": "/ˈfʌni/",
   "pos": "adj.",
   "meaning": "滑稽的",
-  "example": "",
+  "example": "He told a funny story and everyone laughed.",
   "status": "0-新词"
  },
  {
@@ -12212,7 +12212,7 @@
   "phonetic": "/pænt/",
   "pos": "v./n.",
   "meaning": "气喘；喘气",
-  "example": "",
+  "example": "After running fast, the dog began to pant.",
   "status": "0-新词"
  },
  {
@@ -12220,7 +12220,7 @@
   "phonetic": "/bɪt/",
   "pos": "n.",
   "meaning": "一小块",
-  "example": "",
+  "example": "Can I have a bit of your cake please?",
   "status": "0-新词"
  },
  {
@@ -12228,7 +12228,7 @@
   "phonetic": "/prɪns/",
   "pos": "n.",
   "meaning": "王子",
-  "example": "",
+  "example": "The prince lived in a beautiful old palace.",
   "status": "0-新词"
  },
  {
@@ -12236,7 +12236,7 @@
   "phonetic": "/ˈleðər/",
   "pos": "n.",
   "meaning": "皮革",
-  "example": "",
+  "example": "This bag is made of soft brown leather.",
   "status": "0-新词"
  },
  {
@@ -12244,7 +12244,7 @@
   "phonetic": "/dɪˈvəʊʃn/",
   "pos": "n.",
   "meaning": "忠诚",
-  "example": "",
+  "example": "Her devotion to teaching moved all of her students.",
   "status": "0-新词"
  },
  {
@@ -12252,7 +12252,7 @@
   "phonetic": "/twɪn/",
   "pos": "n.",
   "meaning": "双胞胎之一",
-  "example": "",
+  "example": "My twin brother and I look very alike.",
   "status": "0-新词"
  },
  {
@@ -12260,7 +12260,7 @@
   "phonetic": "/haɪd/",
   "pos": "v.",
   "meaning": "躲藏；隐藏",
-  "example": "",
+  "example": "The cat likes to hide under the bed.",
   "status": "0-新词"
  },
  {
@@ -12268,7 +12268,7 @@
   "phonetic": "/ˈmetl/",
   "pos": "n.",
   "meaning": "金属",
-  "example": "",
+  "example": "This door is made of metal, not of wood.",
   "status": "0-新词"
  },
  {
@@ -12276,7 +12276,7 @@
   "phonetic": "/pleɪn/",
   "pos": "n./adj.",
   "meaning": "平原；朴素的",
-  "example": "",
+  "example": "Horses run freely across the wide plain here.",
   "status": "0-新词"
  },
  {
@@ -12284,7 +12284,7 @@
   "phonetic": "/ˈwɜːrkɪŋ/",
   "pos": "adj.",
   "meaning": "工作的",
-  "example": "",
+  "example": "Working parents often come home late in the evening.",
   "status": "0-新词"
  },
  {
@@ -12292,7 +12292,7 @@
   "phonetic": "/kəʊd/",
   "pos": "n.",
   "meaning": "代码；密码",
-  "example": "",
+  "example": "He wrote code to build a small useful app.",
   "status": "0-新词"
  },
  {
@@ -12300,7 +12300,7 @@
   "phonetic": "/ˈʃʊɡər/",
   "pos": "n.",
   "meaning": "食糖",
-  "example": "",
+  "example": "Too much sugar is bad for your teeth.",
   "status": "0-新词"
  },
  {
@@ -12308,7 +12308,7 @@
   "phonetic": "/brʌʃ/",
   "pos": "v./n.",
   "meaning": "刷；刷子",
-  "example": "",
+  "example": "Please brush your teeth before you go to bed.",
   "status": "0-新词"
  },
  {
@@ -12316,7 +12316,7 @@
   "phonetic": "/rəʊ/",
   "pos": "v./n.",
   "meaning": "划船；排；行",
-  "example": "",
+  "example": "They row a boat across the lake every morning.",
   "status": "0-新词"
  },
  {
@@ -12324,7 +12324,7 @@
   "phonetic": "/ˈhænsəm/",
   "pos": "adj.",
   "meaning": "帅气的",
-  "example": "",
+  "example": "The handsome actor smiled at the camera warmly.",
   "status": "0-新词"
  },
  {
@@ -12332,7 +12332,7 @@
   "phonetic": "/ˈpeɪntər/",
   "pos": "n.",
   "meaning": "画家",
-  "example": "",
+  "example": "The painter drew a picture of the sea.",
   "status": "0-新词"
  },
  {
@@ -12340,7 +12340,7 @@
   "phonetic": "/mɪs/",
   "pos": "v./n.",
   "meaning": "错过；女士",
-  "example": "",
+  "example": "Hurry up or you will miss the early bus.",
   "status": "0-新词"
  },
  {
@@ -12348,7 +12348,7 @@
   "phonetic": "/ˈkɑːpi/",
   "pos": "n./v.",
   "meaning": "副本；复制",
-  "example": "",
+  "example": "Please copy these words into your notebook carefully.",
   "status": "0-新词"
  },
  {
@@ -12356,7 +12356,7 @@
   "phonetic": "/ɑːrt/",
   "pos": "n.",
   "meaning": "艺术；美术；技艺",
-  "example": "",
+  "example": "We learn art and music at school every week.",
   "status": "0-新词"
  },
  {
@@ -12364,7 +12364,7 @@
   "phonetic": "/ˈrʌʃn/",
   "pos": "adj.",
   "meaning": "俄罗斯的",
-  "example": "",
+  "example": "My Russian classmate speaks Chinese very well these days.",
   "status": "0-新词"
  },
  {
@@ -12372,7 +12372,7 @@
   "phonetic": "/brɪk/",
   "pos": "n./v.",
   "meaning": "砖；积木；敷砖",
-  "example": "",
+  "example": "This old house is made of red brick.",
   "status": "0-新词"
  },
  {
@@ -12380,7 +12380,7 @@
   "phonetic": "/ɡet/",
   "pos": "v.",
   "meaning": "得到；获得；收到；成为",
-  "example": "",
+  "example": "I get a letter from my friend every month.",
   "status": "0-新词"
  },
  {
@@ -12388,7 +12388,7 @@
   "phonetic": "/ˈnetwɜːrk/",
   "pos": "n.",
   "meaning": "网络",
-  "example": "",
+  "example": "The school network is fast enough for online classes.",
   "status": "0-新词"
  },
  {
@@ -12396,7 +12396,7 @@
   "phonetic": "/sepˈtembər/",
   "pos": "n.",
   "meaning": "九月",
-  "example": "",
+  "example": "School starts in September after the summer holiday.",
   "status": "0-新词"
  },
  {
@@ -12404,7 +12404,7 @@
   "phonetic": "/ˈɡlæsɪz/",
   "pos": "n.",
   "meaning": "眼镜",
-  "example": "",
+  "example": "He wears glasses when he reads small words.",
   "status": "0-新词"
  },
  {
@@ -12412,7 +12412,7 @@
   "phonetic": "/ˈruːlər/",
   "pos": "n.",
   "meaning": "直尺",
-  "example": "",
+  "example": "I use a ruler to draw straight lines neatly.",
   "status": "0-新词"
  },
  {
@@ -12420,7 +12420,7 @@
   "phonetic": "/ˈpæləs/",
   "pos": "n.",
   "meaning": "宫殿",
-  "example": "",
+  "example": "The palace stands beside a beautiful quiet lake.",
   "status": "0-新词"
  },
  {
@@ -12428,7 +12428,7 @@
   "phonetic": "/ˈdʒentl/",
   "pos": "adj.",
   "meaning": "温和的",
-  "example": "",
+  "example": "The gentle nurse spoke softly to the patient.",
   "status": "0-新词"
  },
  {
@@ -12436,7 +12436,7 @@
   "phonetic": "/ˈkɑːnsərəns/",
   "pos": "n.",
   "meaning": "会议",
-  "example": "",
+  "example": "Teachers held a conference about the new teaching plan.",
   "status": "0-新词"
  },
  {
@@ -12444,7 +12444,7 @@
   "phonetic": "/moʊst/",
   "pos": "adv./det.",
   "meaning": "最；大多数",
-  "example": "",
+  "example": "Most students in our class like English songs.",
   "status": "0-新词"
  },
  {
@@ -12452,7 +12452,7 @@
   "phonetic": "/ˈʌŋkl/",
   "pos": "n.",
   "meaning": "伯父；姑父",
-  "example": "",
+  "example": "My uncle drives a bus in our city.",
   "status": "0-新词"
  },
  {
@@ -12460,7 +12460,7 @@
   "phonetic": "/dʒuːs/",
   "pos": "n.",
   "meaning": "果汁",
-  "example": "",
+  "example": "Fresh orange juice is good for your health daily.",
   "status": "0-新词"
  },
  {
@@ -12468,7 +12468,7 @@
   "phonetic": "/ˈpærəɡrɑːf/",
   "pos": "n.",
   "meaning": "段；节",
-  "example": "",
+  "example": "Read the first paragraph and answer my question.",
   "status": "0-新词"
  },
  {
@@ -12476,7 +12476,7 @@
   "phonetic": "/poʊst/",
   "pos": "v.",
   "meaning": "发帖；发布；邮件",
-  "example": "",
+  "example": "I post photos of my trip on the internet.",
   "status": "0-新词"
  },
  {
@@ -12484,7 +12484,7 @@
   "phonetic": "/ˈtʃɑːpstɪks/",
   "pos": "n.",
   "meaning": "筷子",
-  "example": "",
+  "example": "Chinese people use chopsticks to eat rice and noodles.",
   "status": "0-新词"
  },
  {
@@ -12492,7 +12492,7 @@
   "phonetic": "/ˈmeməri/",
   "pos": "n.",
   "meaning": "回忆；记性",
-  "example": "",
+  "example": "I have a happy memory of that trip.",
   "status": "0-新词"
  },
  {
@@ -12500,7 +12500,7 @@
   "phonetic": "/ɪksˈtʃeɪndʒ/",
   "pos": "v.",
   "meaning": "交换",
-  "example": "",
+  "example": "Students exchange ideas with each other in class.",
   "status": "0-新词"
  },
  {
@@ -12508,7 +12508,7 @@
   "phonetic": "/ˈkeərləs/",
   "pos": "adj.",
   "meaning": "粗心的",
-  "example": "",
+  "example": "A careless driver can cause a serious accident easily.",
   "status": "0-新词"
  },
  {
@@ -12516,7 +12516,7 @@
   "phonetic": "/ˈsnoʊi/",
   "pos": "adj.",
   "meaning": "多雪的",
-  "example": "",
+  "example": "We built a snowman on a snowy day.",
   "status": "0-新词"
  },
  {
@@ -12524,15 +12524,15 @@
   "phonetic": "/fɑːst/",
   "pos": "adj.",
   "meaning": "快速的；迅速的",
-  "example": "",
+  "example": "This train is fast and clean for travelers.",
   "status": "0-新词"
  },
  {
   "word": "exist",
   "phonetic": "/ɪɡˈzɪst/",
-  "pos": "vi./v.",
+  "pos": "v.",
   "meaning": "存在；出现",
-  "example": "",
+  "example": "Do ghosts really exist in this world or not?",
   "status": "0-新词"
  },
  {
@@ -12540,7 +12540,7 @@
   "phonetic": "/əˈloʊn/",
   "pos": "adj.",
   "meaning": "单独的；孤独的",
-  "example": "",
+  "example": "She lives alone but never feels lonely here.",
   "status": "0-新词"
  },
  {
@@ -12548,7 +12548,7 @@
   "phonetic": "/ˈθiːətər/",
   "pos": "n.",
   "meaning": "戏剧",
-  "example": "",
+  "example": "We watched a funny play at the theater.",
   "status": "0-新词"
  },
  {
@@ -12556,7 +12556,7 @@
   "phonetic": "/əˈweɪk/",
   "pos": "adj.",
   "meaning": "醒着的",
-  "example": "",
+  "example": "I was awake all night thinking about the exam.",
   "status": "0-新词"
  },
  {
@@ -12564,7 +12564,7 @@
   "phonetic": "/ˈtuːzdeɪ/",
   "pos": "n.",
   "meaning": "星期二",
-  "example": "",
+  "example": "We have an English test on Tuesday morning.",
   "status": "0-新词"
  },
  {
@@ -12572,7 +12572,7 @@
   "phonetic": "/ˈeksəsaɪz/",
   "pos": "v.",
   "meaning": "锻炼",
-  "example": "",
+  "example": "We exercise in the park every morning together.",
   "status": "0-新词"
  },
  {
@@ -12580,7 +12580,7 @@
   "phonetic": "/roʊz/",
   "pos": "n.",
   "meaning": "玫瑰",
-  "example": "",
+  "example": "He gave her a red rose on her birthday.",
   "status": "0-新词"
  },
  {
@@ -12588,7 +12588,7 @@
   "phonetic": "/ˈmænɪdʒər/",
   "pos": "n.",
   "meaning": "经理",
-  "example": "",
+  "example": "The manager asked us to finish work early.",
   "status": "0-新词"
  },
  {
@@ -12596,7 +12596,7 @@
   "phonetic": "/ˈɔːtəm/",
   "pos": "n.",
   "meaning": "秋天",
-  "example": "",
+  "example": "Leaves turn yellow and fall in autumn here.",
   "status": "0-新词"
  },
  {
@@ -12604,7 +12604,7 @@
   "phonetic": "/ˈriːsntli/",
   "pos": "adv.",
   "meaning": "最近",
-  "example": "",
+  "example": "I recently started learning English with a new teacher.",
   "status": "0-新词"
  },
  {
@@ -12612,7 +12612,7 @@
   "phonetic": "/ʃeɪm/",
   "pos": "n.",
   "meaning": "羞愧；羞耻",
-  "example": "",
+  "example": "He felt shame after telling a lie yesterday.",
   "status": "0-新词"
  },
  {
@@ -12620,7 +12620,7 @@
   "phonetic": "/ʌnˈjuːʒuəl/",
   "pos": "adj.",
   "meaning": "不寻常的",
-  "example": "",
+  "example": "It is unusual to snow in April here.",
   "status": "0-新词"
  },
  {
@@ -12628,7 +12628,7 @@
   "phonetic": "/ˈflaʊər/",
   "pos": "n.",
   "meaning": "面粉",
-  "example": "",
+  "example": "We need some flour to make bread at home.",
   "status": "0-新词"
  },
  {
@@ -12636,15 +12636,15 @@
   "phonetic": "/taʊn/",
   "pos": "n.",
   "meaning": "城镇",
-  "example": "",
+  "example": "Our town is small but clean and friendly.",
   "status": "0-新词"
  },
  {
   "word": "borrow",
   "phonetic": "/ˈbɒrəʊ/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "借；借入；借用",
-  "example": "",
+  "example": "Can I borrow your dictionary for a day?",
   "status": "0-新词"
  },
  {
@@ -12652,7 +12652,7 @@
   "phonetic": "/ˌmæθəˈmætɪks/",
   "pos": "n.",
   "meaning": "数学；运算",
-  "example": "",
+  "example": "Mathematics is difficult but useful for many future jobs.",
   "status": "0-新词"
  },
  {
@@ -12660,7 +12660,7 @@
   "phonetic": "/ˌnɔːθˈwest/",
   "pos": "adj./n./adv.",
   "meaning": "在西北的；西北方；西北",
-  "example": "",
+  "example": "The wind blows from the northwest in winter.",
   "status": "0-新词"
  },
  {
@@ -12668,7 +12668,7 @@
   "phonetic": "/ˈstjuːpɪd/",
   "pos": "adj./n.",
   "meaning": "愚蠢的；笨的；笨蛋",
-  "example": "",
+  "example": "It was stupid of me to forget my keys.",
   "status": "0-新词"
  },
  {
@@ -12676,7 +12676,7 @@
   "phonetic": "/ˈleɪbər/",
   "pos": "n./v./adj.",
   "meaning": "劳动；劳力；劳工；工作",
-  "example": "",
+  "example": "Farmers do hard labor in the fields every day.",
   "status": "0-新词"
  },
  {
@@ -12684,7 +12684,7 @@
   "phonetic": "/sloʊ/",
   "pos": "v./adj./adv.",
   "meaning": "慢下来；缓慢的；缓慢地",
-  "example": "",
+  "example": "Please slow down near the school gate ahead.",
   "status": "0-新词"
  },
  {
@@ -12692,7 +12692,7 @@
   "phonetic": "/ded/",
   "pos": "adj./n./adv.",
   "meaning": "死的；死者；完全地",
-  "example": "",
+  "example": "The flowers are dead because nobody watered them.",
   "status": "0-新词"
  },
  {
@@ -12700,7 +12700,7 @@
   "phonetic": "/ˈtɔːkətɪv/",
   "pos": "adj.",
   "meaning": "健谈的；爱说话的",
-  "example": "",
+  "example": "My talkative roommate chats with everyone in the dormitory.",
   "status": "0-新词"
  },
  {
@@ -12708,15 +12708,15 @@
   "phonetic": "/ˈjestərdeɪ/",
   "pos": "adv./n./adj.",
   "meaning": "在昨天；昨天；过时的",
-  "example": "",
+  "example": "We visited our grandparents yesterday afternoon together happily.",
   "status": "0-新词"
  },
  {
   "word": "hare",
   "phonetic": "/her/",
-  "pos": "n./vi.",
+  "pos": "n./v.",
   "meaning": "兔子；野兔；飞跑",
-  "example": "",
+  "example": "A hare ran quickly across the green field.",
   "status": "0-新词"
  },
  {
@@ -12724,7 +12724,7 @@
   "phonetic": "/ˈsætərdeɪ/",
   "pos": "n.",
   "meaning": "星期六",
-  "example": "",
+  "example": "We play basketball together every Saturday afternoon after lunch.",
   "status": "0-新词"
  },
  {
@@ -12732,7 +12732,7 @@
   "phonetic": "/twaɪs/",
   "pos": "adv.",
   "meaning": "两次；两倍",
-  "example": "",
+  "example": "I brush my teeth twice a day regularly.",
   "status": "0-新词"
  },
  {
@@ -12740,7 +12740,7 @@
   "phonetic": "/ˈsɔːsɪdʒ/",
   "pos": "n.",
   "meaning": "香肠；干熏香肠",
-  "example": "",
+  "example": "He ate bread and sausage for his breakfast.",
   "status": "0-新词"
  },
  {
@@ -12748,7 +12748,7 @@
   "phonetic": "/lɪft/",
   "pos": "v.",
   "meaning": "使升起；举起",
-  "example": "",
+  "example": "Can you lift this heavy box onto the table?",
   "status": "0-新词"
  },
  {
@@ -12756,7 +12756,7 @@
   "phonetic": "/dɪˈfiːt/",
   "pos": "v./n.",
   "meaning": "打败；失败",
-  "example": "",
+  "example": "Our team will defeat them in tomorrow's match.",
   "status": "0-新词"
  },
  {
@@ -12764,7 +12764,7 @@
   "phonetic": "/ˈmɒdərn/",
   "pos": "adj.",
   "meaning": "当今的",
-  "example": "",
+  "example": "Modern phones can do many things for us.",
   "status": "0-新词"
  },
  {
@@ -12772,7 +12772,7 @@
   "phonetic": "/ˈkʌzn/",
   "pos": "n.",
   "meaning": "表兄；表弟；表姐；表妹",
-  "example": "",
+  "example": "My cousin lives in a small town near here.",
   "status": "0-新词"
  },
  {
@@ -12780,7 +12780,7 @@
   "phonetic": "/fɪks/",
   "pos": "v.",
   "meaning": "使固定；修理",
-  "example": "",
+  "example": "Can you fix my bike this afternoon please?",
   "status": "0-新词"
  },
  {
@@ -12788,7 +12788,7 @@
   "phonetic": "/dɪˈzɑːstər/",
   "pos": "n.",
   "meaning": "灾难",
-  "example": "",
+  "example": "The flood was a disaster for the village.",
   "status": "0-新词"
  },
  {
@@ -12796,7 +12796,7 @@
   "phonetic": "/niː/",
   "pos": "n.",
   "meaning": "膝盖",
-  "example": "",
+  "example": "He hurt his knee while playing football yesterday afternoon.",
   "status": "0-新词"
  },
  {
@@ -12804,7 +12804,7 @@
   "phonetic": "/maʊθ/",
   "pos": "n.",
   "meaning": "口；嘴",
-  "example": "",
+  "example": "Open your mouth and say the word aloud.",
   "status": "0-新词"
  },
  {
@@ -12812,7 +12812,7 @@
   "phonetic": "/bɒks/",
   "pos": "n.",
   "meaning": "盒子；箱子",
-  "example": "",
+  "example": "Put the toys back into the box, please.",
   "status": "0-新词"
  },
  {
@@ -12820,7 +12820,7 @@
   "phonetic": "/ˈrɪtn/",
   "pos": "adj.",
   "meaning": "书面的",
-  "example": "",
+  "example": "Please send a written report to the teacher tomorrow.",
   "status": "0-新词"
  },
  {
@@ -12828,7 +12828,7 @@
   "phonetic": "/ˈfɪnɪʃ/",
   "pos": "v./n.",
   "meaning": "完成；结束",
-  "example": "",
+  "example": "We finish our homework before dinner every evening.",
   "status": "0-新词"
  },
  {
@@ -12836,7 +12836,7 @@
   "phonetic": "/klaɪm/",
   "pos": "v.",
   "meaning": "攀登；登山",
-  "example": "",
+  "example": "We climb the hill to see the sunrise.",
   "status": "0-新词"
  },
  {
@@ -12844,7 +12844,7 @@
   "phonetic": "/ˈpærɪs/",
   "pos": "n.",
   "meaning": "巴黎（法国首都）",
-  "example": "",
+  "example": "Paris is famous for its art, food and history.",
   "status": "0-新词"
  },
  {
@@ -12852,7 +12852,7 @@
   "phonetic": "/ˈteɪlər/",
   "pos": "n.",
   "meaning": "裁缝",
-  "example": "",
+  "example": "The tailor made a suit for my father.",
   "status": "0-新词"
  },
  {
@@ -12860,7 +12860,7 @@
   "phonetic": "/leɪt/",
   "pos": "adj.",
   "meaning": "迟的",
-  "example": "",
+  "example": "He was late for school because of rain.",
   "status": "0-新词"
  },
  {
@@ -12868,7 +12868,7 @@
   "phonetic": "/pəʊl/",
   "pos": "n.",
   "meaning": "柱；杆",
-  "example": "",
+  "example": "A flag flies on top of the tall pole.",
   "status": "0-新词"
  },
  {
@@ -12876,7 +12876,7 @@
   "phonetic": "/stɑːv/",
   "pos": "v.",
   "meaning": "挨饿",
-  "example": "",
+  "example": "Poor people should not starve in modern society.",
   "status": "0-新词"
  },
  {
@@ -12884,7 +12884,7 @@
   "phonetic": "/baɪ/",
   "pos": "v.",
   "meaning": "买",
-  "example": "",
+  "example": "I want to buy a notebook after class.",
   "status": "0-新词"
  },
  {
@@ -12892,7 +12892,7 @@
   "phonetic": "/ˈfrendʃɪp/",
   "pos": "n.",
   "meaning": "友谊",
-  "example": "",
+  "example": "Their friendship grew stronger after years of studying together.",
   "status": "0-新词"
  },
  {
@@ -12900,7 +12900,7 @@
   "phonetic": "/ˈwʊdn/",
   "pos": "adj.",
   "meaning": "木制的",
-  "example": "",
+  "example": "We sat on a wooden bench under trees.",
   "status": "0-新词"
  },
  {
@@ -12908,7 +12908,7 @@
   "phonetic": "/ˈjuːsfʊl/",
   "pos": "adj.",
   "meaning": "有用的",
-  "example": "",
+  "example": "This dictionary is useful for learning English words.",
   "status": "0-新词"
  },
  {
@@ -12916,7 +12916,7 @@
   "phonetic": "/eɪk/",
   "pos": "v.",
   "meaning": "疼痛",
-  "example": "",
+  "example": "My legs ache after running five kilometers this morning.",
   "status": "0-新词"
  },
  {
@@ -12924,7 +12924,7 @@
   "phonetic": "/səkˈsiːd/",
   "pos": "v.",
   "meaning": "成功",
-  "example": "",
+  "example": "You will succeed if you keep trying hard.",
   "status": "0-新词"
  },
  {
@@ -12932,7 +12932,7 @@
   "phonetic": "/bæk/",
   "pos": "adv.",
   "meaning": "回原处",
-  "example": "",
+  "example": "Please come back home before dinner tonight, children.",
   "status": "0-新词"
  },
  {
@@ -12940,7 +12940,7 @@
   "phonetic": "/diːd/",
   "pos": "n.",
   "meaning": "行为",
-  "example": "",
+  "example": "A good deed can warm another person's cold heart.",
   "status": "0-新词"
  },
  {
@@ -12948,7 +12948,7 @@
   "phonetic": "/ˈgɪlti/",
   "pos": "adj.",
   "meaning": "内疚的",
-  "example": "",
+  "example": "He felt guilty about breaking his friend's cup.",
   "status": "0-新词"
  },
  {
@@ -12956,7 +12956,7 @@
   "phonetic": "/ˈɔːrdər/",
   "pos": "n.",
   "meaning": "目的；顺序",
-  "example": "",
+  "example": "Put these books in order on the desk.",
   "status": "0-新词"
  },
  {
@@ -12964,7 +12964,7 @@
   "phonetic": "/bɪˈsaɪdz/",
   "pos": "adv.",
   "meaning": "此外；另外",
-  "example": "",
+  "example": "Besides English, she also studies math and computer science.",
   "status": "0-新词"
  },
  {
@@ -12972,7 +12972,7 @@
   "phonetic": "/ˈɔːrgənaɪzər/",
   "pos": "n.",
   "meaning": "组织者",
-  "example": "",
+  "example": "The organizer planned the party very carefully yesterday.",
   "status": "0-新词"
  },
  {
@@ -12980,7 +12980,7 @@
   "phonetic": "/ˈɪntərnet/",
   "pos": "n.",
   "meaning": "互联网",
-  "example": "",
+  "example": "We can find much information on the internet.",
   "status": "0-新词"
  },
  {
@@ -12988,7 +12988,7 @@
   "phonetic": "/ˈgəʊldfɪʃ/",
   "pos": "n.",
   "meaning": "金鱼",
-  "example": "",
+  "example": "A goldfish swims happily in the small glass bowl.",
   "status": "0-新词"
  },
  {
@@ -12996,7 +12996,7 @@
   "phonetic": "/ˈsaɪləns/",
   "pos": "n.",
   "meaning": "沉默",
-  "example": "",
+  "example": "There was silence in the room after class.",
   "status": "0-新词"
  },
  {
@@ -13004,7 +13004,7 @@
   "phonetic": "/wʊd/",
   "pos": "v.",
   "meaning": "会；可能",
-  "example": "",
+  "example": "I would like a cup of tea, please.",
   "status": "0-新词"
  },
  {
@@ -13012,7 +13012,7 @@
   "phonetic": "/kəˈrekt/",
   "pos": "adj.",
   "meaning": "正确的",
-  "example": "",
+  "example": "Your answer is correct, well done on this question.",
   "status": "0-新词"
  },
  {
@@ -13020,7 +13020,7 @@
   "phonetic": "/ˈsætəlaɪt/",
   "pos": "n.",
   "meaning": "卫星",
-  "example": "",
+  "example": "A satellite moves around the Earth every day.",
   "status": "0-新词"
  },
  {
@@ -13028,15 +13028,15 @@
   "phonetic": "/ˌdɪsəˈpɪərəns/",
   "pos": "n.",
   "meaning": "消失",
-  "example": "",
+  "example": "The disappearance of the cat worried the whole family.",
   "status": "0-新词"
  },
  {
   "word": "rise",
   "phonetic": "/raɪz/",
-  "pos": "vi./n.",
+  "pos": "v./n.",
   "meaning": "升起；上升",
-  "example": "",
+  "example": "Prices rise quickly when many people want the product.",
   "status": "0-新词"
  },
  {
@@ -13044,7 +13044,7 @@
   "phonetic": "/ˈsʌbweɪ/",
   "pos": "n.",
   "meaning": "地铁",
-  "example": "",
+  "example": "I take the subway to school every morning.",
   "status": "0-新词"
  },
  {
@@ -13052,7 +13052,7 @@
   "phonetic": "/hæŋ/",
   "pos": "v.",
   "meaning": "悬挂；吊起",
-  "example": "",
+  "example": "Please hang your coat behind the door there.",
   "status": "0-新词"
  },
  {
@@ -13060,7 +13060,7 @@
   "phonetic": "/fiːld/",
   "pos": "n.",
   "meaning": "田野；田地",
-  "example": "",
+  "example": "Farmers work in the field from morning to evening.",
   "status": "0-新词"
  },
  {
@@ -13068,7 +13068,7 @@
   "phonetic": "/sker/",
   "pos": "v.",
   "meaning": "惊吓",
-  "example": "",
+  "example": "Loud noises scare my little sister at night.",
   "status": "0-新词"
  },
  {
@@ -13076,7 +13076,7 @@
   "phonetic": "/reɪs/",
   "pos": "n.",
   "meaning": "比赛",
-  "example": "",
+  "example": "He won the race and got a medal.",
   "status": "0-新词"
  },
  {
@@ -13084,7 +13084,7 @@
   "phonetic": "/ˈɒnɪst/",
   "pos": "adj.",
   "meaning": "诚实的",
-  "example": "",
+  "example": "An honest student never cheats in any school exam.",
   "status": "0-新词"
  },
  {
@@ -13092,7 +13092,7 @@
   "phonetic": "/ˈjʊərəp/",
   "pos": "n.",
   "meaning": "欧洲",
-  "example": "",
+  "example": "Many students dream of studying in Europe someday.",
   "status": "0-新词"
  },
  {
@@ -13100,7 +13100,7 @@
   "phonetic": "/dʒɪm/",
   "pos": "n.",
   "meaning": "健身房",
-  "example": "",
+  "example": "We play basketball in the gym after school.",
   "status": "0-新词"
  },
  {
@@ -13108,7 +13108,7 @@
   "phonetic": "/ˈækses/",
   "pos": "n.",
   "meaning": "访问",
-  "example": "",
+  "example": "Students have free access to the school library daily.",
   "status": "0-新词"
  },
  {
@@ -13116,7 +13116,7 @@
   "phonetic": "/ˈkredɪt/",
   "pos": "n.",
   "meaning": "信贷；信用",
-  "example": "",
+  "example": "Good credit helps people borrow money from banks.",
   "status": "0-新词"
  },
  {
@@ -13124,7 +13124,7 @@
   "phonetic": "/ˈɒbdʒekt/",
   "pos": "n.",
   "meaning": "物品",
-  "example": "",
+  "example": "What is that round object on the table?",
   "status": "0-新词"
  },
  {
@@ -13132,7 +13132,7 @@
   "phonetic": "/ˈnɔːðərn/",
   "pos": "adj.",
   "meaning": "北部的",
-  "example": "",
+  "example": "It snows heavily in the northern part of China.",
   "status": "0-新词"
  },
  {
@@ -13140,7 +13140,7 @@
   "phonetic": "/biːf/",
   "pos": "n.",
   "meaning": "牛肉",
-  "example": "",
+  "example": "We had beef noodles for lunch at noon.",
   "status": "0-新词"
  },
  {
@@ -13148,7 +13148,7 @@
   "phonetic": "/kjuː/",
   "pos": "v.",
   "meaning": "排队等候",
-  "example": "",
+  "example": "People queue quietly for tickets at the cinema.",
   "status": "0-新词"
  },
  {
@@ -13156,7 +13156,7 @@
   "phonetic": "/ˈfraɪdeɪ/",
   "pos": "n.",
   "meaning": "星期五",
-  "example": "",
+  "example": "We have an English test every Friday morning now.",
   "status": "0-新词"
  },
  {
@@ -13164,7 +13164,7 @@
   "phonetic": "/ˈpændə/",
   "pos": "n.",
   "meaning": "熊猫",
-  "example": "",
+  "example": "The panda eats bamboo leaves all day long.",
   "status": "0-新词"
  },
  {
@@ -13172,7 +13172,7 @@
   "phonetic": "/ruːl/",
   "pos": "n.",
   "meaning": "规则；规定",
-  "example": "",
+  "example": "Every student must follow this rule at school.",
   "status": "0-新词"
  },
  {
@@ -13180,7 +13180,7 @@
   "phonetic": "/ˈfrædʒl/",
   "pos": "adj.",
   "meaning": "易碎的",
-  "example": "",
+  "example": "This glass cup is fragile, so hold it carefully.",
   "status": "0-新词"
  },
  {
@@ -13188,7 +13188,7 @@
   "phonetic": "/ˈpeni/",
   "pos": "n.",
   "meaning": "便士",
-  "example": "",
+  "example": "I found a penny on the street yesterday.",
   "status": "0-新词"
  },
  {
@@ -13196,7 +13196,7 @@
   "phonetic": "/flaɪ/",
   "pos": "v.",
   "meaning": "飞；飞行",
-  "example": "",
+  "example": "Birds fly south when winter comes every year.",
   "status": "0-新词"
  },
  {
@@ -13204,7 +13204,7 @@
   "phonetic": "/ˈrəʊbɒt/",
   "pos": "n.",
   "meaning": "机器人",
-  "example": "",
+  "example": "The robot can clean the floor by itself automatically.",
   "status": "0-新词"
  },
  {
@@ -13212,15 +13212,15 @@
   "phonetic": "/dʒuˈlaɪ/",
   "pos": "n.",
   "meaning": "七月",
-  "example": "",
+  "example": "July is the hottest month in my city.",
   "status": "0-新词"
  },
  {
   "word": "cut",
   "phonetic": "/kʌt/",
-  "pos": "vt./v.",
+  "pos": "v.",
   "meaning": "切；剪；砍",
-  "example": "",
+  "example": "Use scissors to cut the paper into pieces.",
   "status": "0-新词"
  },
  {
@@ -13228,7 +13228,7 @@
   "phonetic": "/ˈhevɪli/",
   "pos": "adv.",
   "meaning": "沉重地",
-  "example": "",
+  "example": "It rained heavily last night and flooded the street.",
   "status": "0-新词"
  },
  {
@@ -13236,7 +13236,7 @@
   "phonetic": "/ˈʃaɪnəs/",
   "pos": "n.",
   "meaning": "羞怯",
-  "example": "",
+  "example": "Her shyness made speaking English hard at first.",
   "status": "0-新词"
  },
  {
@@ -13244,7 +13244,7 @@
   "phonetic": "/ˈenvi/",
   "pos": "v.",
   "meaning": "忌妒",
-  "example": "",
+  "example": "Do not envy others; work hard yourself instead.",
   "status": "0-新词"
  },
  {
@@ -13252,7 +13252,7 @@
   "phonetic": "/ˈbʊli/",
   "pos": "v.",
   "meaning": "侮辱",
-  "example": "",
+  "example": "Never bully weaker students at school or anywhere else.",
   "status": "0-新词"
  },
  {
@@ -13260,7 +13260,7 @@
   "phonetic": "/wenˈevər/",
   "pos": "conj.",
   "meaning": "无论何时",
-  "example": "",
+  "example": "Whenever it rains, I take an umbrella outside.",
   "status": "0-新词"
  },
  {
@@ -13268,7 +13268,7 @@
   "phonetic": "/ˌɪmpəˈlaɪt/",
   "pos": "adj.",
   "meaning": "不礼貌的",
-  "example": "",
+  "example": "It is impolite to interrupt others while talking.",
   "status": "0-新词"
  },
  {
@@ -13276,7 +13276,7 @@
   "phonetic": "/set/",
   "pos": "v./n.",
   "meaning": "创建；建立；一批",
-  "example": "",
+  "example": "We set a new goal for this school term.",
   "status": "0-新词"
  },
  {
@@ -13284,7 +13284,7 @@
   "phonetic": "/ˈnætʃrəl/",
   "pos": "adj.",
   "meaning": "天然的",
-  "example": "",
+  "example": "This park is full of natural beauty everywhere.",
   "status": "0-新词"
  },
  {
@@ -13292,7 +13292,7 @@
   "phonetic": "/ˈlɪsn/",
   "pos": "v.",
   "meaning": "听；倾听",
-  "example": "",
+  "example": "Please listen to the teacher carefully in class.",
   "status": "0-新词"
  },
  {
@@ -13300,7 +13300,7 @@
   "phonetic": "/ʃiːp/",
   "pos": "n.",
   "meaning": "绵羊",
-  "example": "",
+  "example": "A sheep eats grass quietly on the green hill.",
   "status": "0-新词"
  },
  {
@@ -13308,7 +13308,7 @@
   "phonetic": "/ˈbaɪsɪkl/",
   "pos": "n.",
   "meaning": "自行车",
-  "example": "",
+  "example": "He rides a bicycle to work every day.",
   "status": "0-新词"
  },
  {
@@ -13316,7 +13316,7 @@
   "phonetic": "/ˈvaɪrəs/",
   "pos": "n.",
   "meaning": "病毒",
-  "example": "",
+  "example": "A virus made many students ill last week.",
   "status": "0-新词"
  },
  {
@@ -13324,7 +13324,7 @@
   "phonetic": "/ˈdɪstəns/",
   "pos": "n.",
   "meaning": "距离",
-  "example": "",
+  "example": "The distance between our homes is only two kilometers.",
   "status": "0-新词"
  },
  {
@@ -13332,7 +13332,7 @@
   "phonetic": "/ˈdʒentlmən/",
   "pos": "n.",
   "meaning": "绅士；有教养的人",
-  "example": "",
+  "example": "The gentleman opened the door for the lady.",
   "status": "0-新词"
  },
  {
@@ -13340,7 +13340,7 @@
   "phonetic": "/ˈkjʊəriəs/",
   "pos": "adj.",
   "meaning": "好奇的",
-  "example": "",
+  "example": "Children are curious about everything around them daily.",
   "status": "0-新词"
  },
  {
@@ -13348,7 +13348,7 @@
   "phonetic": "/lʌntʃ/",
   "pos": "n.",
   "meaning": "午餐",
-  "example": "",
+  "example": "I usually have lunch in the school canteen daily.",
   "status": "0-新词"
  },
  {
@@ -13356,7 +13356,7 @@
   "phonetic": "/wɔːr/",
   "pos": "n.",
   "meaning": "战争",
-  "example": "",
+  "example": "War brings pain to many innocent families everywhere.",
   "status": "0-新词"
  },
  {
@@ -13364,7 +13364,7 @@
   "phonetic": "/ˈkɔːrnər/",
   "pos": "n.",
   "meaning": "角落；角",
-  "example": "",
+  "example": "There is a small shop at the corner.",
   "status": "0-新词"
  },
  {
@@ -13372,7 +13372,7 @@
   "phonetic": "/məˈkaʊ/",
   "pos": "n.",
   "meaning": "中国澳门",
-  "example": "",
+  "example": "Macao is a special city in southern China today.",
   "status": "0-新词"
  },
  {
@@ -13380,7 +13380,7 @@
   "phonetic": "/tent/",
   "pos": "n.",
   "meaning": "帐篷",
-  "example": "",
+  "example": "We slept in a tent beside the lake.",
   "status": "0-新词"
  },
  {
@@ -13388,7 +13388,7 @@
   "phonetic": "/ˈkwɔːrtər/",
   "pos": "n.",
   "meaning": "四分之一",
-  "example": "",
+  "example": "A quarter of the cake is for you.",
   "status": "0-新词"
  },
  {
@@ -13396,7 +13396,7 @@
   "phonetic": "/ˈsəʊlər/",
   "pos": "adj.",
   "meaning": "太阳的",
-  "example": "",
+  "example": "Solar energy is clean and comes from the sun.",
   "status": "0-新词"
  },
  {
@@ -13404,7 +13404,7 @@
   "phonetic": "/ˈlɪtər/",
   "pos": "n.",
   "meaning": "垃圾",
-  "example": "",
+  "example": "Do not drop litter in the public park.",
   "status": "0-新词"
  },
  {
@@ -13412,7 +13412,7 @@
   "phonetic": "/ˈhɑːrdli/",
   "pos": "adv.",
   "meaning": "几乎不",
-  "example": "",
+  "example": "I can hardly hear you in this noise.",
   "status": "0-新词"
  },
  {
@@ -13420,7 +13420,7 @@
   "phonetic": "/ʃuː/",
   "pos": "n.",
   "meaning": "鞋",
-  "example": "",
+  "example": "I lost one shoe while running in the park.",
   "status": "0-新词"
  },
  {
@@ -13428,7 +13428,7 @@
   "phonetic": "/ˈprəʊɡres/",
   "pos": "n.",
   "meaning": "进步；进展",
-  "example": "",
+  "example": "She made great progress in English this term.",
   "status": "0-新词"
  },
  {
@@ -13436,7 +13436,7 @@
   "phonetic": "/ˈsʌspekt/",
   "pos": "adj.",
   "meaning": "可疑的",
-  "example": "",
+  "example": "The police found a suspect bag near the station.",
   "status": "0-新词"
  },
  {
@@ -13444,7 +13444,7 @@
   "phonetic": "/ɪnˈkluːd/",
   "pos": "v.",
   "meaning": "包括；包含",
-  "example": "",
+  "example": "The price will include breakfast and free parking service.",
   "status": "0-新词"
  },
  {
@@ -13452,7 +13452,7 @@
   "phonetic": "/sɑːk/",
   "pos": "n.",
   "meaning": "短袜",
-  "example": "",
+  "example": "I cannot find my left sock this morning.",
   "status": "0-新词"
  },
  {
@@ -13460,7 +13460,7 @@
   "phonetic": "/kwɪˈziːn/",
   "pos": "n.",
   "meaning": "菜肴",
-  "example": "",
+  "example": "Chinese cuisine is popular all over the world.",
   "status": "0-新词"
  },
  {
@@ -13468,7 +13468,7 @@
   "phonetic": "/kaɪt/",
   "pos": "n.",
   "meaning": "风筝",
-  "example": "",
+  "example": "Children fly a kite in the park on weekends.",
   "status": "0-新词"
  },
  {
@@ -13476,7 +13476,7 @@
   "phonetic": "/ˈleɪtli/",
   "pos": "adv.",
   "meaning": "最近",
-  "example": "",
+  "example": "I have been very busy with study lately.",
   "status": "0-新词"
  },
  {
@@ -13484,7 +13484,7 @@
   "phonetic": "/ˈeɪprəl/",
   "pos": "n.",
   "meaning": "四月",
-  "example": "",
+  "example": "Flowers open in April in our school garden.",
   "status": "0-新词"
  },
  {
@@ -13492,7 +13492,7 @@
   "phonetic": "/ˈsteɪtsmən/",
   "pos": "n.",
   "meaning": "政治家",
-  "example": "",
+  "example": "The great statesman worked hard for his country's future.",
   "status": "0-新词"
  },
  {
@@ -13500,7 +13500,7 @@
   "phonetic": "/drɔː/",
   "pos": "v.",
   "meaning": "绘画；引起",
-  "example": "",
+  "example": "Children draw pictures with colourful pencils at school.",
   "status": "0-新词"
  },
  {
@@ -13508,7 +13508,7 @@
   "phonetic": "/ˈeldər/",
   "pos": "adj.",
   "meaning": "年长的",
-  "example": "",
+  "example": "My elder brother helps me with my homework.",
   "status": "0-新词"
  },
  {
@@ -13516,7 +13516,7 @@
   "phonetic": "/ˈwenzdeɪ/",
   "pos": "n.",
   "meaning": "星期三",
-  "example": "",
+  "example": "Our class meeting is held every Wednesday afternoon regularly.",
   "status": "0-新词"
  },
  {
@@ -13524,7 +13524,7 @@
   "phonetic": "/ˈtemprətʃər/",
   "pos": "n.",
   "meaning": "温度",
-  "example": "",
+  "example": "The temperature today is twenty degrees and sunny.",
   "status": "0-新词"
  },
  {
@@ -13532,7 +13532,7 @@
   "phonetic": "/leɪk/",
   "pos": "n.",
   "meaning": "湖",
-  "example": "",
+  "example": "We rowed a boat on the lake yesterday.",
   "status": "0-新词"
  },
  {
@@ -13540,7 +13540,7 @@
   "phonetic": "/ˌdɪsəˈɡriː/",
   "pos": "v.",
   "meaning": "不同意",
-  "example": "",
+  "example": "I disagree with you about this plan for tomorrow.",
   "status": "0-新词"
  },
  {
@@ -13548,7 +13548,7 @@
   "phonetic": "/ˈsensər/",
   "pos": "n.",
   "meaning": "传感器",
-  "example": "",
+  "example": "This sensor can detect smoke in the kitchen.",
   "status": "0-新词"
  },
  {
@@ -13556,7 +13556,7 @@
   "phonetic": "/ˈʌðər/",
   "pos": "adj.",
   "meaning": "其他的",
-  "example": "",
+  "example": "Some students sing, and other students dance happily.",
   "status": "0-新词"
  },
  {
@@ -13564,7 +13564,7 @@
   "phonetic": "/trʌk/",
   "pos": "n.",
   "meaning": "卡车",
-  "example": "",
+  "example": "A big truck carried boxes to the new warehouse.",
   "status": "0-新词"
  },
  {
@@ -13572,7 +13572,7 @@
   "phonetic": "/ˈskuːlbæɡ/",
   "pos": "n.",
   "meaning": "书包",
-  "example": "",
+  "example": "My schoolbag is heavy with books and notebooks.",
   "status": "0-新词"
  },
  {
@@ -13580,7 +13580,7 @@
   "phonetic": "/ˌbækˈjɑːrd/",
   "pos": "n.",
   "meaning": "后院",
-  "example": "",
+  "example": "Children play games in the backyard after school.",
   "status": "0-新词"
  },
  {
@@ -13588,7 +13588,7 @@
   "phonetic": "/wuːnd/",
   "pos": "n.",
   "meaning": "伤",
-  "example": "",
+  "example": "The doctor cleaned the wound on his left arm.",
   "status": "0-新词"
  },
  {
@@ -13596,7 +13596,7 @@
   "phonetic": "/ˈpaʊərfl/",
   "pos": "adj.",
   "meaning": "强有力的",
-  "example": "",
+  "example": "The powerful engine makes the car go fast.",
   "status": "0-新词"
  },
  {
@@ -13604,7 +13604,7 @@
   "phonetic": "/dɪˈlaɪtɪd/",
   "pos": "adj.",
   "meaning": "高兴的",
-  "example": "",
+  "example": "She was delighted to see her old friends.",
   "status": "0-新词"
  },
  {
@@ -13612,7 +13612,7 @@
   "phonetic": "/ɪnˈsɜːrt/",
   "pos": "v.",
   "meaning": "插入",
-  "example": "",
+  "example": "Please insert the card into the machine slowly now.",
   "status": "0-新词"
  },
  {
@@ -13620,7 +13620,7 @@
   "phonetic": "/ˈvɪzɪt/",
   "pos": "v.",
   "meaning": "访问",
-  "example": "",
+  "example": "We visit our grandparents every weekend with love.",
   "status": "0-新词"
  },
  {
@@ -13628,7 +13628,7 @@
   "phonetic": "/ˈnoʊbədi/",
   "pos": "pron.",
   "meaning": "没有人",
-  "example": "",
+  "example": "Nobody was in the classroom after the bell.",
   "status": "0-新词"
  },
  {
@@ -13636,7 +13636,7 @@
   "phonetic": "/ˈeɪʒn/",
   "pos": "adj.",
   "meaning": "亚洲的",
-  "example": "",
+  "example": "Many Asian students study hard for their future dreams.",
   "status": "0-新词"
  },
  {
@@ -13644,7 +13644,7 @@
   "phonetic": "/ˈdɑːkjumənt/",
   "pos": "v.",
   "meaning": "记录",
-  "example": "",
+  "example": "Please document every step of the experiment carefully.",
   "status": "0-新词"
  },
  {
@@ -13652,7 +13652,7 @@
   "phonetic": "/mjuˈziːəm/",
   "pos": "n.",
   "meaning": "博物馆",
-  "example": "",
+  "example": "We saw old paintings in the museum yesterday.",
   "status": "0-新词"
  },
  {
@@ -13660,7 +13660,7 @@
   "phonetic": "/ˈvæljuəbl/",
   "pos": "adj.",
   "meaning": "重要的",
-  "example": "",
+  "example": "Time is valuable, so do not waste it carelessly.",
   "status": "0-新词"
  },
  {
@@ -13668,7 +13668,7 @@
   "phonetic": "/kɔːf/",
   "pos": "n.",
   "meaning": "咳嗽",
-  "example": "",
+  "example": "His cough kept him awake all night long.",
   "status": "0-新词"
  },
  {
@@ -13676,7 +13676,7 @@
   "phonetic": "/ˈɜːrθkweɪk/",
   "pos": "n.",
   "meaning": "地震",
-  "example": "",
+  "example": "The earthquake shook houses in the small town.",
   "status": "0-新词"
  },
  {
@@ -13684,7 +13684,7 @@
   "phonetic": "/ˈkwɪkli/",
   "pos": "adv.",
   "meaning": "快速地",
-  "example": "",
+  "example": "She finished her homework quickly and went out playing.",
   "status": "0-新词"
  },
  {
@@ -13692,7 +13692,7 @@
   "phonetic": "/sɔɪl/",
   "pos": "n.",
   "meaning": "泥土",
-  "example": "",
+  "example": "Plants grow well in rich dark soil here.",
   "status": "0-新词"
  },
  {
@@ -13700,7 +13700,7 @@
   "phonetic": "/kɪˈlɑːmɪtər/",
   "pos": "n.",
   "meaning": "千米",
-  "example": "",
+  "example": "Our school is one kilometer from my home.",
   "status": "0-新词"
  },
  {
@@ -13708,7 +13708,7 @@
   "phonetic": "/əˈmjuːzmənt/",
   "pos": "n.",
   "meaning": "娱乐",
-  "example": "",
+  "example": "Children find great amusement in simple games and stories.",
   "status": "0-新词"
  },
  {
@@ -13716,7 +13716,7 @@
   "phonetic": "/θruː/",
   "pos": "prep.",
   "meaning": "通过",
-  "example": "",
+  "example": "We walked through the forest to reach home.",
   "status": "0-新词"
  },
  {
@@ -13724,7 +13724,7 @@
   "phonetic": "/dɪˈskʌʃn/",
   "pos": "n.",
   "meaning": "讨论",
-  "example": "",
+  "example": "We had a discussion about the story today.",
   "status": "0-新词"
  },
  {
@@ -13732,7 +13732,7 @@
   "phonetic": "/ˈhaʊswɜːrk/",
   "pos": "n.",
   "meaning": "家务劳动",
-  "example": "",
+  "example": "I help my mother with housework every Sunday morning.",
   "status": "0-新词"
  },
  {
@@ -13740,7 +13740,7 @@
   "phonetic": "/ˈenəmi/",
   "pos": "n.",
   "meaning": "敌人",
-  "example": "",
+  "example": "He treated his enemy with kindness and patience.",
   "status": "0-新词"
  },
  {
@@ -13748,7 +13748,7 @@
   "phonetic": "/ʃɑːp/",
   "pos": "n.",
   "meaning": "商店",
-  "example": "",
+  "example": "There is a fruit shop near our school.",
   "status": "0-新词"
  },
  {
@@ -13756,7 +13756,7 @@
   "phonetic": "/dʒəˈræf/",
   "pos": "n.",
   "meaning": "长颈鹿",
-  "example": "",
+  "example": "The giraffe has a very long neck and legs.",
   "status": "0-新词"
  },
  {
@@ -13764,7 +13764,7 @@
   "phonetic": "/ˌnɔːrθˈiːst/",
   "pos": "n.",
   "meaning": "东北",
-  "example": "",
+  "example": "The northeast of China is cold in winter.",
   "status": "0-新词"
  },
  {
@@ -13772,7 +13772,7 @@
   "phonetic": "/səˈplaɪ/",
   "pos": "n.",
   "meaning": "供给品",
-  "example": "",
+  "example": "The school keeps a supply of clean water.",
   "status": "0-新词"
  },
  {
@@ -13780,7 +13780,7 @@
   "phonetic": "/trɪk/",
   "pos": "n.",
   "meaning": "把戏",
-  "example": "",
+  "example": "He played a funny trick on his best friend.",
   "status": "0-新词"
  },
  {
@@ -13788,7 +13788,7 @@
   "phonetic": "/ˈkænədə/",
   "pos": "n.",
   "meaning": "加拿大",
-  "example": "",
+  "example": "Canada is famous for snow and maple leaves.",
   "status": "0-新词"
  },
  {
@@ -13810,7 +13810,7 @@
  {
   "word": "disappear",
   "phonetic": "/ˌdɪsəˈpɪər/",
-  "pos": "vi.",
+  "pos": "v.",
   "meaning": "消失",
   "example": "Then the cake seems to disappear from the table!",
   "status": "0-新词"
@@ -13818,7 +13818,7 @@
  {
   "word": "afford",
   "phonetic": "/əˈfɔːrd/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "支付得起",
   "example": "But the cake is too dear, and Lily cannot afford it.",
   "status": "0-新词"
@@ -14850,7 +14850,7 @@
  {
   "word": "graduate",
   "phonetic": "/ˈɡrædʒuət/",
-  "pos": "vi./n.",
+  "pos": "v./n.",
   "meaning": "毕业；大学毕业生",
   "example": "One boy wants to graduate and become a teacher, but he is sometimes lazy.",
   "status": "0-新词"
@@ -15242,7 +15242,7 @@
  {
   "word": "absorb",
   "phonetic": "/əbˈsɔːb/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "吸收；吸纳；吸引；理解",
   "example": "A good student can absorb new knowledge like a sponge.",
   "status": "0-新词"
@@ -15298,7 +15298,7 @@
  {
   "word": "abuse",
   "phonetic": "/əˈbjuːz/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "滥用；虐待；辱骂",
   "example": "We should never abuse our phones or say abusive words to others.",
   "status": "0-新词"
@@ -15402,7 +15402,7 @@
  {
   "word": "accompany",
   "phonetic": "/əˈkʌmpəni/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "陪伴；伴随；伴奏",
   "example": "I wanted to accompany her on the guitar.",
   "status": "0-新词"
@@ -15418,7 +15418,7 @@
  {
   "word": "accomplish",
   "phonetic": "/əˈkʌmplɪʃ/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "完成；实现；达到",
   "example": "We hoped to accomplish something special that night.",
   "status": "0-新词"
@@ -15514,7 +15514,7 @@
  {
   "word": "accuse",
   "phonetic": "/əˈkjuːz/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "指责；控告",
   "example": "After the show, a boy wanted to accuse me of losing ten yuan.",
   "status": "0-新词"
@@ -15538,7 +15538,7 @@
  {
   "word": "accustom",
   "phonetic": "/əˈkʌstəm/",
-  "pos": "vt.",
+  "pos": "v.",
   "meaning": "使习惯于",
   "example": "I had to accustom myself to calm answers.",
   "status": "0-新词"
