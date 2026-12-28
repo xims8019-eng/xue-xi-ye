@@ -73,3 +73,23 @@ h1 { margin: 0 0 4px; font-size: 22px; }
 .howto ul { margin: 8px 0; padding-left: 20px; color: var(--text); font-size: 14px; line-height: 1.8; }
 .howto p { font-size: 14px; line-height: 1.7; margin: 8px 0; }
 footer { max-width: 960px; margin: 0 auto; padding: 0 12px 32px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+
+/* 点单词详情：音节拆分 + 词根词缀 */
+.word-detail-link { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 6px; }
+.word-detail-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.45); z-index: 50; display: flex; align-items: flex-end; justify-content: center; }
+.word-detail-sheet { position: relative; background: var(--card); color: var(--text); width: 100%; max-width: 560px; max-height: 86vh; overflow-y: auto; border-radius: 20px 20px 0 0; padding: 28px 22px 36px; box-sizing: border-box; animation: flash-in 0.25s ease; }
+@media (min-width: 640px) { .word-detail-overlay { align-items: center; } .word-detail-sheet { border-radius: 20px; } }
+.word-detail-close { position: absolute; top: 12px; right: 12px; background: none; border: none; font-size: 18px; color: var(--muted); cursor: pointer; padding: 6px 10px; }
+.word-detail-syllables { font-size: 38px; font-weight: 800; margin: 0 0 6px; overflow-wrap: break-word; }
+.word-detail-phonetic { color: var(--green); font-size: 19px; font-weight: 600; margin: 0 0 8px; }
+.word-detail-meaning { font-size: 18px; margin: 0 0 18px; }
+.word-parts { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 4px 2px; margin: 0 0 14px; }
+.word-part { display: inline-flex; flex-direction: column; align-items: center; text-align: center; padding: 0 4px; }
+.part-join { font-size: 24px; font-weight: 700; color: var(--muted); padding-top: 2px; }
+.part-text { font-size: 26px; font-weight: 800; padding: 0 4px; border-radius: 6px; }
+.part-prefix { background: rgba(0,122,255,0.16); }
+.part-root { background: rgba(255,149,0,0.22); }
+.part-suffix { background: rgba(175,82,222,0.18); }
+.part-type { font-size: 12px; color: var(--muted); margin-top: 4px; }
+.part-meaning { font-size: 14px; margin-top: 2px; }
+.word-detail-note { font-size: 16px; line-height: 1.7; margin: 0 0 14px; }

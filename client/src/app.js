@@ -373,7 +373,7 @@ function showReverseQuestion() {
   const options = shuffleDeck([w, ...distractors]);
   const promptHtml = isFlash
     ? `<p class="flash-answer">选出这个英文单词对应的中文意思</p>
-    <p class="flash-word" style="font-size: 30px;">${esc(w.word)}<button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button>${w.phonetic ? ` <span class="flash-phonetic">${esc(w.phonetic)}</span>` : ""}</p>`
+    <p class="flash-word" style="font-size: 30px;"><span class="word-detail-link" data-detail="${esc(w.word)}" title="点开看拆分">${esc(w.word)}</span><button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button>${w.phonetic ? ` <span class="flash-phonetic">${esc(w.phonetic)}</span>` : ""}</p>`
     : `<p class="flash-answer">选出这个中文意思对应的英文单词</p>
     <p class="flash-word" style="font-size: 30px;">${esc(w.pos || "")} ${esc(w.meaning || "")}</p>`;
   const optionText = (o) => (isFlash ? `${esc(o.pos || "")} ${esc(o.meaning || "")}` : esc(o.word));
@@ -383,6 +383,7 @@ function showReverseQuestion() {
     <p id="reverse-feedback" class="quiz-answer hidden"></p>
     <p class="quiz-btns hidden" id="reverse-next"><button id="reverse-next-btn" type="button">下一题</button></p>`;
   bindSpeakButtons($("reverse"));
+  bindDetailLinks($("reverse"));
   $("reverse").querySelectorAll(".quiz-option").forEach((btn) => {
     btn.addEventListener("click", () => {
       const right = btn.dataset.word === w.word;
@@ -409,8 +410,9 @@ function showReverseQuestion() {
       });
       const fb = $("reverse-feedback");
       fb.classList.remove("hidden");
-      fb.innerHTML = `${right ? "答对了！" : "答错了，正确答案是"} <span class="flash-word answer${wordSizeClass(w.word)}">${esc(w.word)}</span><button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button>${w.phonetic ? ` <span class="flash-phonetic">${esc(w.phonetic)}</span>` : ""}${w.example ? `<br><span class="muted">${boldExample(w.example, w.word)}</span>` : ""}`;
+      fb.innerHTML = `${right ? "答对了！" : "答错了，正确答案是"} <span class="flash-word answer${wordSizeClass(w.word)} word-detail-link" data-detail="${esc(w.word)}" title="点开看拆分">${esc(w.word)}</span><button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button>${w.phonetic ? ` <span class="flash-phonetic">${esc(w.phonetic)}</span>` : ""}${w.example ? `<br><span class="muted">${boldExample(w.example, w.word)}</span>` : ""}`;
       bindSpeakButtons(fb);
+      bindDetailLinks(fb);
       $("reverse-next").classList.remove("hidden");
     });
   });
@@ -714,6 +716,41 @@ function wordSizeClass(word) {
   if (n >= 14) return " xlong";
   if (n >= 12) return " long";
   return "";
+}
+
+// 点单词看详情：音节拆分 + 词根词缀 + 助记 + 例句（数据在 vocab.json
+// 的 syllables/parts/note 字段，2058 词逐个拆好）。
+function bindDetailLinks(root) {
+  root.querySelectorAll(".word-detail-link").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const w = flashAll.find((x) => x.word === el.dataset.detail);
+      if (w) showWordDetail(w);
+    });
+  });
+}
+function showWordDetail(w) {
+  document.querySelector(".word-detail-overlay")?.remove();
+  const typeClass = { "前缀": "part-prefix", "词根": "part-root", "后缀": "part-suffix", "单词": "part-root" };
+  const parts = Array.isArray(w.parts) ? w.parts : [];
+  const partsHtml = parts.length
+    ? `<div class="word-parts">${parts.map((pt, i) => `${i ? '<span class="part-join">-</span>' : ""}<span class="word-part"><span class="part-text ${typeClass[pt.type] || "part-root"}">${esc(pt.text)}</span><span class="part-type">${esc(pt.type)}</span><span class="part-meaning">${esc(pt.meaning)}</span></span>`).join("")}</div>`
+    : "";
+  const overlay = document.createElement("div");
+  overlay.className = "word-detail-overlay";
+  overlay.innerHTML = `<div class="word-detail-sheet" role="dialog" aria-label="${esc(w.word)} 详情">
+    <button type="button" class="word-detail-close" aria-label="关闭">✕</button>
+    <p class="word-detail-syllables">${esc(w.syllables || w.word)}</p>
+    <p class="word-detail-phonetic">${esc(w.phonetic || "")}<button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button></p>
+    <p class="word-detail-meaning">${esc(w.pos || "")} ${esc(w.meaning || "")}</p>
+    ${partsHtml}
+    ${w.note ? `<p class="word-detail-note">${esc(w.note)}</p>` : ""}
+    ${w.example ? `<p class="flash-example">${boldExample(w.example, w.word)}</p>` : ""}
+  </div>`;
+  overlay.addEventListener("click", (e) => { if (e.target === overlay) overlay.remove(); });
+  overlay.querySelector(".word-detail-close").addEventListener("click", () => overlay.remove());
+  document.body.appendChild(overlay);
+  bindSpeakButtons(overlay);
 }
 
 async function load() {
