@@ -4,23 +4,21 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>学习页</title>
-<meta name="description" content="学习页：作业截止日盯防、错题本、背单词错词本、模考估分。江西专升本备考，数据由 Muse 在聊天里整理后更新。" />
+<meta name="description" content="学习页：作业截止日盯防、错题本、单词本、模考估分。江西专升本备考，数据由 Muse 在聊天里整理后更新。" />
 <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
 <header class="top">
   <h1>学习页</h1>
-  <p class="sub">作业截止日、错题、背单词错词、模考估分，都在这里。数据由 Muse 在聊天里整理后更新，不用手动填表。</p>
+  <p class="sub">作业截止日、错题、单词本、模考估分，都在这里。数据由 Muse 在聊天里整理后更新，不用手动填表。</p>
   <div class="stats" id="stats">
     <div class="stat"><b id="stat-due">–</b><span>待交作业</span></div>
     <div class="stat"><b id="stat-mistakes">–</b><span>错题总数</span></div>
-    <div class="stat"><b id="stat-vocab">–</b><span>错词总数</span></div>
     <div class="stat"><b id="stat-mocks">–</b><span>模考场次</span></div>
   </div>
   <nav class="chips" aria-label="栏目导航">
     <a class="chip" href="#sec-deadlines">DDL 盯防</a>
     <a class="chip" href="#sec-mistakes">错题本</a>
-    <a class="chip" href="#sec-vocab">背单词错词本</a>
     <a class="chip" href="#sec-wordbook">单词本</a>
     <a class="chip" href="#sec-mocks">模考估分</a>
   </nav>
@@ -40,20 +38,9 @@
     <div id="mistakes" aria-live="polite"></div>
   </section>
 
-  <section id="sec-vocab" class="section" aria-labelledby="h-vocab">
-    <h2 id="h-vocab">36 · 背单词错词本</h2>
-    <p class="note">错词按易混点和词根分组，背完可以当场小测一遍。</p>
-    <div class="quiz-row">
-      <button id="quiz-start" type="button" disabled>开始小测</button>
-      <span id="quiz-score" class="muted"></span>
-    </div>
-    <div id="quiz" class="quiz hidden" aria-live="polite"></div>
-    <div id="vocab" aria-live="polite"></div>
-  </section>
-
   <section id="sec-wordbook" class="section" aria-labelledby="h-wordbook">
     <h2 id="h-wordbook">单词本</h2>
-    <p class="note">词库全部的词都在这里，和错词本的小测验分开练。两种练法都是选择题，一轮 30 题：看英文猜中文是上面英文单词、下面 4 个中文意思选一个；看中文猜英文是上面中文意思、下面 4 个英文单词选一个。今天答对过的词当天不再出，答错的还能再遇到，选完就知道对错，答对的词记到下面待同步清单里。不传到错词本，只用来加深记忆。</p>
+    <p class="note">词库全部的词都在这里。两种练法都是选择题，一轮 30 题：看英文猜中文是上面英文单词、下面 4 个中文意思选一个；看中文猜英文是上面中文意思、下面 4 个英文单词选一个。今天答对过的词当天不再出，答错的还能再遇到，选完就知道对错，答对的词记到下面待同步清单里。只用来加深记忆。</p>
     <div class="quiz-row" id="wordbook-modes" role="group" aria-label="单词本练法">
       <button id="mode-flash" type="button" class="flash-filter active">看英文猜中文</button>
       <button id="mode-reverse" type="button" class="flash-filter">看中文猜英文</button>
@@ -110,7 +97,6 @@
     <ul>
       <li>作业截止日：发一句话，比如“高数作业 12 月 10 日交”，我就记上盯着。</li>
       <li>错题：错题照片发我，我按知识点归类放进错题本。</li>
-      <li>背单词错词：错词页截图发我，我按易混点分组，还能出小测验。</li>
       <li>模考：成绩单和错题截图发我，我按模块算丢分率，排好放进模考估分。</li>
     </ul>
     <p>交完一项作业，在聊天里说一声，我就把它划掉。</p>

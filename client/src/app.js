@@ -4,17 +4,12 @@
 // 数据结构（见仓库 README）：
 //   deadlines: [{title, subject, dueDate: "YYYY-MM-DD", status: "todo"|"done", note}]
 //   mistakes:  [{title, subject, topic, count, lastWrongDate, note}]
-//   vocabMistakes: [{word, meaning, confusion, count, note}]
 //   mockExams: [{name, date, modules: [{name, score, total}]}]
-// 现在四组都是空数组，页面只显示诚实的空状态，绝不编示例数据。
+// 没有数据时页面只显示诚实的空状态，绝不编示例数据。
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-let data = { deadlines: [], mistakes: [], vocabMistakes: [], mockExams: [], updatedAt: null, priorityRetest: [] };
-let quizList = [];
-let quizIdx = 0;
-let quizCorrect = 0;
-let quizAnswered = 0;
+let data = { deadlines: [], mistakes: [], mockExams: [], updatedAt: null };
 
 // 日期只按本地日历天数算，不涉及时区换算。
 function daysUntil(dateStr) {
@@ -34,7 +29,6 @@ function renderStats() {
   const todo = data.deadlines.filter((x) => x.status !== "done");
   $("stat-due").textContent = todo.length;
   $("stat-mistakes").textContent = data.mistakes.length;
-  $("stat-vocab").textContent = data.vocabMistakes.length;
   $("stat-mocks").textContent = data.mockExams.length;
   $("updated").textContent = data.updatedAt
     ? `数据更新时间：${data.updatedAt}`
@@ -105,67 +99,6 @@ function renderMistakes() {
   }).join("");
 }
 
-function renderVocab() {
-  const el = $("vocab");
-  // 每日优先复测：词库里待复测已逾期的最优先 3 个词，置顶醒目显示；
-  // 不计入错词总数（vocabMistakes 仍是 32 个）。
-  const prio = Array.isArray(data.priorityRetest) ? data.priorityRetest : [];
-  let prioHtml = "";
-  if (prio.length) {
-    const rows = prio.map((w) => {
-      const n = daysUntil(w.dueDate);
-      const tag = n === null ? `应复测 ${esc(w.dueDate || "")}` : n < 0 ? `应复测 ${esc(w.dueDate)} · 已逾期 ${-n} 天` : `应复测 ${esc(w.dueDate)}`;
-      return `<article class="card priority-card">
-        <div class="card-top"><b>${esc(w.word)}${w.phonetic ? ` <span class="muted">${esc(w.phonetic)}</span>` : ""}</b><span class="badge overdue">${esc(tag)}</span></div>
-        <p class="meta">${esc(w.meaning || "")}${w.vocabRow ? ` · 词库第 ${esc(String(w.vocabRow))} 行` : ""}</p>
-        ${w.note ? `<p class="note">${esc(w.note)}</p>` : ""}
-      </article>`;
-    }).join("");
-    prioHtml = `<div class="priority-panel"><h3>⭐ 每日优先复测（${prio.length} 个 · 先背这 3 个）</h3>${rows}</div>`;
-  }
-  if (!data.vocabMistakes.length) {
-    el.innerHTML = prioHtml + emptyBox("暂无错词，把错词页截图发给我");
-    $("quiz-start").disabled = true;
-    return;
-  }
-  const active = data.vocabMistakes.filter((w) => !w.mastered);
-  const mastered = data.vocabMistakes.filter((w) => w.mastered);
-  const groups = new Map();
-  for (const w of active) {
-    const key = w.confusion || "未分类";
-    if (!groups.has(key)) groups.set(key, []);
-    groups.get(key).push(w);
-  }
-  // 分类隐藏用箭头做：先按分类（词根/易混/词形/拼写/谐音/象形助记/不规则动词…）
-  // 分组，每类一行带 › 箭头，默认收着，点一下展开看到里面的分组，
-  // 分组本身也是点标题展开收起。这样页面很短，不用一直往下翻。
-  const catOf = (conf) => (conf.split("：")[0] || "其他").trim() || "其他";
-  const cats = new Map();
-  for (const [conf, items] of groups) {
-    const c = catOf(conf);
-    if (!cats.has(c)) cats.set(c, []);
-    cats.get(c).push([conf, items]);
-  }
-  const masteredHtml = mastered.length ? `<details class="vocab-cat"><summary>✅ 已掌握（${mastered.length} 个）</summary>${mastered.map((w) => `<article class="card">
-        <div class="card-top"><b>${esc(w.word)}</b><span class="badge">已掌握</span></div>
-        <p class="meta">${esc(w.meaning || "")}</p>
-        ${w.note ? `<p class="note">${esc(w.note)}</p>` : ""}
-      </article>`).join("")}</details>` : "";
-  el.innerHTML = prioHtml + `<p class="meta">待复习 ${active.length} 个 · 已掌握 ${mastered.length} 个</p>` + [...cats.entries()].map(([c, catGroups]) => {
-    const total = catGroups.reduce((s, [, items]) => s + items.length, 0);
-    const groupHtml = catGroups.map(([conf, items]) => {
-      const rows = items.map((w) => `<article class="card">
-        <div class="card-top"><b>${esc(w.word)}</b><span class="badge">错了 ${w.count || 1} 次</span></div>
-        <p class="meta">${esc(w.meaning || "")}</p>
-        ${w.note ? `<p class="note">${esc(w.note)}</p>` : ""}
-      </article>`).join("");
-      return `<details class="vocab-group"><summary>${esc(conf)}（${items.length} 个）</summary>${rows}</details>`;
-    }).join("");
-    return `<details class="vocab-cat"><summary>${esc(c)}（${total} 个）</summary>${groupHtml}</details>`;
-  }).join("") + masteredHtml;
-  $("quiz-start").disabled = false;
-}
-
 function renderMocks() {
   const el = $("mocks");
   if (!data.mockExams.length) {
@@ -192,52 +125,10 @@ function renderMocks() {
   }).join("");
 }
 
-// 小测：只测已有的错词，不编新词。点“显示释义”后自己判对错，本页不记分、不上传。
-function startQuiz() {
-  // 已掌握的词不再进小测，只测待复习的。
-  quizList = data.vocabMistakes.filter((w) => !w.mastered);
-  if (!quizList.length) return;
-  quizIdx = 0; quizCorrect = 0; quizAnswered = 0;
-  $("quiz").classList.remove("hidden");
-  showQuizWord();
-}
-function showQuizWord() {
-  const w = quizList[quizIdx];
-  $("quiz-score").textContent = quizAnswered ? `已测 ${quizAnswered} 个 · 答对 ${quizCorrect} 个` : "";
-  $("quiz").innerHTML = `<p class="quiz-word">${esc(w.word)}</p>
-    <p class="muted">这个词是什么意思？想好了再点。</p>
-    <p><button id="quiz-reveal" type="button">显示释义</button></p>
-    <p id="quiz-answer" class="quiz-answer hidden">${esc(w.meaning || "")}${w.confusion ? `<br><span class="muted">易混点：${esc(w.confusion)}</span>` : ""}</p>
-    <p class="quiz-btns hidden" id="quiz-judge">
-      <button id="quiz-right" type="button">我答对了</button>
-      <button id="quiz-wrong" type="button">我答错了</button>
-    </p>`;
-  $("quiz-reveal").addEventListener("click", () => {
-    $("quiz-answer").classList.remove("hidden");
-    $("quiz-judge").classList.remove("hidden");
-  });
-  $("quiz-right").addEventListener("click", () => nextQuiz(true));
-  $("quiz-wrong").addEventListener("click", () => nextQuiz(false));
-}
-function nextQuiz(right) {
-  quizAnswered++;
-  if (right) quizCorrect++;
-  quizIdx++;
-  if (quizIdx >= quizList.length) {
-    $("quiz-score").textContent = `测完 ${quizAnswered} 个 · 答对 ${quizCorrect} 个`;
-    $("quiz").innerHTML = `<p>小测完成：答对 ${quizCorrect} / ${quizAnswered} 个。答错的词还在错词本里，下次再测。</p>
-      <p><button id="quiz-again" type="button">再测一遍</button></p>`;
-    $("quiz-again").addEventListener("click", startQuiz);
-    return;
-  }
-  showQuizWord();
-}
-
 // 刷单词：词库全部单词，随机洗牌后一张一张过。卡片点一下翻转显示
 // 音标、词性、中文意思和例句（有例句才显示），手机上左滑切下一个。
 // 不记分、不记录对错、不上传任何东西。刷完一整副自动重新洗牌。
-// 筛选只换出词范围（全部 / 只刷新词 / 只刷熟悉的），词库和错词本
-// 不联系在一起，刷单词里没有任何加进错词本的入口。
+// 筛选只换出词范围（全部 / 只刷新词 / 只刷熟悉的）。
 let flashAll = [];
 let flashDeck = [];
 let flashIdx = 0;
@@ -323,7 +214,7 @@ async function startFlash() {
 // 单词本两种练法都是选择题：一轮 30 题。看中文猜英文是上面中文、
 // 下面四个英文选项；看英文猜中文是上面英文、下面四个中文选项
 // （2026-12-18 用户要求由翻卡片改成选择题）。
-// 答对的词记到待同步清单（复习记录同步），不传到错词本；换个范围或
+// 答对的词记到待同步清单（复习记录同步）；换个范围或
 // 重新洗牌就新开一轮。
 // 同一天答对过的词，当天不再出题：答对一次记一次复习，同一天反复刷到
 // 同一个词会重复记。答对的词记到当天的名单里，新开一轮先跳过这些词；
@@ -833,21 +724,17 @@ async function load() {
     data = {
       deadlines: Array.isArray(d.deadlines) ? d.deadlines : [],
       mistakes: Array.isArray(d.mistakes) ? d.mistakes : [],
-      vocabMistakes: Array.isArray(d.vocabMistakes) ? d.vocabMistakes : [],
       mockExams: Array.isArray(d.mockExams) ? d.mockExams : [],
-      priorityRetest: Array.isArray(d.priorityRetest) ? d.priorityRetest : [],
       updatedAt: d.updatedAt || null,
     };
   } catch (e) {
     // 数据文件读不到时也只显示空状态，不编数据。
-    data = { deadlines: [], mistakes: [], vocabMistakes: [], mockExams: [], updatedAt: null, priorityRetest: [] };
+    data = { deadlines: [], mistakes: [], mockExams: [], updatedAt: null };
   }
   renderStats();
   renderDeadlines();
   renderMistakes();
-  renderVocab();
   renderMocks();
-  $("quiz-start").addEventListener("click", startQuiz);
   $("flash-start").addEventListener("click", startFlash);
   $("mode-flash").addEventListener("click", () => setWordbookMode("flash"));
   $("mode-reverse").addEventListener("click", () => setWordbookMode("reverse"));
