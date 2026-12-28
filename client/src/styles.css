@@ -93,3 +93,6 @@ footer { max-width: 960px; margin: 0 auto; padding: 0 12px 32px; color: var(--mu
 .part-type { font-size: 12px; color: var(--muted); margin-top: 4px; }
 .part-meaning { font-size: 14px; margin-top: 2px; }
 .word-detail-note { font-size: 16px; line-height: 1.7; margin: 0 0 14px; }
+
+.detail-hint { font-size: 13px; color: var(--muted); font-weight: 400; }
+.word-detail-syllables.long { font-size: 28px; }

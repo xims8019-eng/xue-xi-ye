@@ -372,7 +372,7 @@ function showReverseQuestion() {
   if (distractors.length < 3) distractors = pickDistractors(false);
   const options = shuffleDeck([w, ...distractors]);
   const promptHtml = isFlash
-    ? `<p class="flash-answer">选出这个英文单词对应的中文意思</p>
+    ? `<p class="flash-answer">选出这个英文单词对应的中文意思 <span class="detail-hint">（点单词看拆分）</span></p>
     <p class="flash-word" style="font-size: 30px;"><span class="word-detail-link" data-detail="${esc(w.word)}" title="点开看拆分">${esc(w.word)}</span><button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button>${w.phonetic ? ` <span class="flash-phonetic">${esc(w.phonetic)}</span>` : ""}</p>`
     : `<p class="flash-answer">选出这个中文意思对应的英文单词</p>
     <p class="flash-word" style="font-size: 30px;">${esc(w.pos || "")} ${esc(w.meaning || "")}</p>`;
@@ -740,15 +740,19 @@ function showWordDetail(w) {
   overlay.className = "word-detail-overlay";
   overlay.innerHTML = `<div class="word-detail-sheet" role="dialog" aria-label="${esc(w.word)} 详情">
     <button type="button" class="word-detail-close" aria-label="关闭">✕</button>
-    <p class="word-detail-syllables">${esc(w.syllables || w.word)}</p>
+    <p class="word-detail-syllables${(w.syllables || w.word).length >= 15 ? " long" : ""}">${esc(w.syllables || w.word)}</p>
     <p class="word-detail-phonetic">${esc(w.phonetic || "")}<button type="button" class="speak-btn" data-speak="${esc(w.word)}" aria-label="朗读 ${esc(w.word)}">🔊</button></p>
     <p class="word-detail-meaning">${esc(w.pos || "")} ${esc(w.meaning || "")}</p>
     ${partsHtml}
     ${w.note ? `<p class="word-detail-note">${esc(w.note)}</p>` : ""}
     ${w.example ? `<p class="flash-example">${boldExample(w.example, w.word)}</p>` : ""}
   </div>`;
-  overlay.addEventListener("click", (e) => { if (e.target === overlay) overlay.remove(); });
-  overlay.querySelector(".word-detail-close").addEventListener("click", () => overlay.remove());
+  const close = () => { overlay.remove(); document.body.style.overflow = ""; document.removeEventListener("keydown", onKey); };
+  const onKey = (e) => { if (e.key === "Escape") close(); };
+  overlay.addEventListener("click", (e) => { if (e.target === overlay) close(); });
+  overlay.querySelector(".word-detail-close").addEventListener("click", close);
+  document.addEventListener("keydown", onKey);
+  document.body.style.overflow = "hidden";
   document.body.appendChild(overlay);
   bindSpeakButtons(overlay);
 }
