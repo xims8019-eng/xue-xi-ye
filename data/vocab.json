@@ -41564,5 +41564,540 @@
    }
   ],
   "note": "使负担变轻下来，就是减轻缓解"
+ },
+ {
+  "word": "allowance",
+  "phonetic": "/əˈlaʊəns/",
+  "pos": "n.",
+  "meaning": "津贴；补助；限额",
+  "example": "His monthly allowance helps him pay for books and food.",
+  "status": "0-新词",
+  "syllables": "al·low·ance",
+  "parts": [
+   {
+    "text": "allow",
+    "type": "词根",
+    "meaning": "允许；给予"
+   },
+   {
+    "text": "ance",
+    "type": "后缀",
+    "meaning": "名词后缀"
+   }
+  ],
+  "note": "允许给的钱，就是津贴和补助"
+ },
+ {
+  "word": "all right",
+  "phonetic": "/ˌɔːl ˈraɪt/",
+  "pos": "adj./adv.",
+  "meaning": "尚可的；安全无恙的",
+  "example": "Do not worry about me; I am all right.",
+  "status": "0-新词",
+  "syllables": "all right",
+  "parts": [
+   {
+    "text": "all",
+    "type": "词根",
+    "meaning": "全部"
+   },
+   {
+    "text": "right",
+    "type": "词根",
+    "meaning": "对的；好的"
+   }
+  ],
+  "note": "全都对、全都好，就是没事"
+ },
+ {
+  "word": "alongside",
+  "phonetic": "/əˌlɒŋˈsaɪd/",
+  "pos": "prep./adv.",
+  "meaning": "在…旁边；与…一起",
+  "example": "She walked alongside her friend on the quiet road.",
+  "status": "0-新词",
+  "syllables": "a·long·side",
+  "parts": [
+   {
+    "text": "along",
+    "type": "词根",
+    "meaning": "沿着"
+   },
+   {
+    "text": "side",
+    "type": "词根",
+    "meaning": "边"
+   }
+  ],
+  "note": "沿着边走，就是在旁边"
+ },
+ {
+  "word": "alphabet",
+  "phonetic": "/ˈælfəbet/",
+  "pos": "n.",
+  "meaning": "字母表",
+  "example": "Children learn the alphabet before they read words.",
+  "status": "0-新词",
+  "syllables": "al·pha·bet",
+  "parts": [
+   {
+    "text": "alpha",
+    "type": "词根",
+    "meaning": "希腊字母α"
+   },
+   {
+    "text": "bet",
+    "type": "词根",
+    "meaning": "希腊字母β"
+   }
+  ],
+  "note": "α加β，字母表的开头两字"
+ },
+ {
+  "word": "alter",
+  "phonetic": "/ˈɔːltər/",
+  "pos": "v.",
+  "meaning": "改变；更改",
+  "example": "We may alter the plan if the weather changes.",
+  "status": "0-新词",
+  "syllables": "al·ter",
+  "parts": [
+   {
+    "text": "alter",
+    "type": "词根",
+    "meaning": "其他的；改变"
+   }
+  ],
+  "note": "变成其他的样子，就是改变"
+ },
+ {
+  "word": "alternate",
+  "phonetic": "/ˈɔːltərnət/",
+  "pos": "adj.",
+  "meaning": "交替的；轮流的",
+  "example": "We take alternate days to clean the classroom.",
+  "status": "0-新词",
+  "syllables": "al·ter·nate",
+  "parts": [
+   {
+    "text": "alter",
+    "type": "词根",
+    "meaning": "其他的"
+   },
+   {
+    "text": "nate",
+    "type": "后缀",
+    "meaning": "…的"
+   }
+  ],
+  "note": "轮换成另一个，就是交替的"
+ },
+ {
+  "word": "alternative",
+  "phonetic": "/ɔːlˈtɜːrnətɪv/",
+  "pos": "adj./n.",
+  "meaning": "可替代的；可供选择的事物",
+  "example": "If the bus is late, cycling is a good alternative.",
+  "status": "0-新词",
+  "syllables": "al·ter·na·tive",
+  "parts": [
+   {
+    "text": "alter",
+    "type": "词根",
+    "meaning": "其他的"
+   },
+   {
+    "text": "native",
+    "type": "后缀",
+    "meaning": "…的；事物"
+   }
+  ],
+  "note": "另一个选择，就是可替代的"
+ },
+ {
+  "word": "alternatively",
+  "phonetic": "/ɔːlˈtɜːrnətɪvli/",
+  "pos": "adv.",
+  "meaning": "或者；要不然",
+  "example": "You can walk to school; alternatively, you can take a bus.",
+  "status": "0-新词",
+  "syllables": "al·ter·na·tive·ly",
+  "parts": [
+   {
+    "text": "alternative",
+    "type": "词根",
+    "meaning": "可替代的"
+   },
+   {
+    "text": "ly",
+    "type": "后缀",
+    "meaning": "…地"
+   }
+  ],
+  "note": "换一种说法，就是或者"
+ },
+ {
+  "word": "altitude",
+  "phonetic": "/ˈæltɪtuːd/",
+  "pos": "n.",
+  "meaning": "海拔；高度",
+  "example": "The plane flew at a high altitude above the clouds.",
+  "status": "0-新词",
+  "syllables": "al·ti·tude",
+  "parts": [
+   {
+    "text": "alti",
+    "type": "词根",
+    "meaning": "高"
+   },
+   {
+    "text": "tude",
+    "type": "后缀",
+    "meaning": "名词后缀"
+   }
+  ],
+  "note": "高的程度，就是海拔高度"
+ },
+ {
+  "word": "altogether",
+  "phonetic": "/ˌɔːltəˈɡeðər/",
+  "pos": "adv.",
+  "meaning": "总共；总之",
+  "example": "There are thirty students in the class altogether.",
+  "status": "0-新词",
+  "syllables": "al·to·geth·er",
+  "parts": [
+   {
+    "text": "al",
+    "type": "前缀",
+    "meaning": "全部"
+   },
+   {
+    "text": "together",
+    "type": "词根",
+    "meaning": "一起"
+   }
+  ],
+  "note": "全部加在一起，就是总共"
+ },
+ {
+  "word": "aluminium",
+  "phonetic": "/ˌæljəˈmɪniəm/",
+  "pos": "n.",
+  "meaning": "铝",
+  "example": "The light window frame is made of aluminium.",
+  "status": "0-新词",
+  "syllables": "al·u·min·i·um",
+  "parts": [
+   {
+    "text": "aluminium",
+    "type": "单词",
+    "meaning": "铝"
+   }
+  ],
+  "note": "轻而耐用的银白色金属就是铝"
+ },
+ {
+  "word": "a.m.",
+  "phonetic": "/ˌeɪ ˈem/",
+  "pos": "abbr.",
+  "meaning": "上午",
+  "example": "Our first class begins at eight a.m.",
+  "status": "0-新词",
+  "syllables": "a.m.",
+  "parts": [
+   {
+    "text": "a",
+    "type": "词根",
+    "meaning": "ante 中午之前"
+   },
+   {
+    "text": "m",
+    "type": "词根",
+    "meaning": "meridiem 中午"
+   }
+  ],
+  "note": "中午之前的时间，就是上午"
+ },
+ {
+  "word": "amateur",
+  "phonetic": "/ˈæmətər/",
+  "pos": "n./adj.",
+  "meaning": "业余爱好者；业余的",
+  "example": "He is an amateur singer, but he sings very well.",
+  "status": "0-新词",
+  "syllables": "am·a·teur",
+  "parts": [
+   {
+    "text": "ama",
+    "type": "词根",
+    "meaning": "爱"
+   },
+   {
+    "text": "teur",
+    "type": "后缀",
+    "meaning": "做…的人"
+   }
+  ],
+  "note": "因为热爱而做的人，就是业余爱好者"
+ },
+ {
+  "word": "amazement",
+  "phonetic": "/əˈmeɪzmənt/",
+  "pos": "n.",
+  "meaning": "惊奇；惊讶",
+  "example": "To our amazement, the little boy solved the hard problem.",
+  "status": "0-新词",
+  "syllables": "a·maze·ment",
+  "parts": [
+   {
+    "text": "amaze",
+    "type": "词根",
+    "meaning": "使惊奇"
+   },
+   {
+    "text": "ment",
+    "type": "后缀",
+    "meaning": "名词后缀"
+   }
+  ],
+  "note": "被惊到的感觉，就是惊奇"
+ },
+ {
+  "word": "amazed",
+  "phonetic": "/əˈmeɪzd/",
+  "pos": "adj.",
+  "meaning": "十分惊奇的",
+  "example": "We were amazed at the beautiful view from the hill.",
+  "status": "0-新词",
+  "syllables": "a·mazed",
+  "parts": [
+   {
+    "text": "amaze",
+    "type": "词根",
+    "meaning": "使惊奇"
+   },
+   {
+    "text": "d",
+    "type": "后缀",
+    "meaning": "…的"
+   }
+  ],
+  "note": "被惊到的状态，就是十分惊奇的"
+ },
+ {
+  "word": "amazingly",
+  "phonetic": "/əˈmeɪzɪŋli/",
+  "pos": "adv.",
+  "meaning": "令人惊讶地",
+  "example": "Amazingly, he finished the long race in two hours.",
+  "status": "0-新词",
+  "syllables": "a·maz·ing·ly",
+  "parts": [
+   {
+    "text": "amazing",
+    "type": "词根",
+    "meaning": "令人惊奇的"
+   },
+   {
+    "text": "ly",
+    "type": "后缀",
+    "meaning": "…地"
+   }
+  ],
+  "note": "惊奇得不得了，就是令人惊讶地"
+ },
+ {
+  "word": "ambassador",
+  "phonetic": "/æmˈbæsədər/",
+  "pos": "n.",
+  "meaning": "大使",
+  "example": "The ambassador spoke at the meeting for his country.",
+  "status": "0-新词",
+  "syllables": "am·bas·sa·dor",
+  "parts": [
+   {
+    "text": "ambassador",
+    "type": "单词",
+    "meaning": "大使"
+   }
+  ],
+  "note": "代表国家出使外国的人就是大使"
+ },
+ {
+  "word": "ambassadress",
+  "phonetic": "/æmˈbæsədrəs/",
+  "pos": "n.",
+  "meaning": "女大使",
+  "example": "The ambassadress visited our school last spring.",
+  "status": "0-新词",
+  "syllables": "am·bas·sa·dress",
+  "parts": [
+   {
+    "text": "ambassad",
+    "type": "词根",
+    "meaning": "大使"
+   },
+   {
+    "text": "ress",
+    "type": "后缀",
+    "meaning": "女性"
+   }
+  ],
+  "note": "大使加女性后缀，就是女大使"
+ },
+ {
+  "word": "ambiguous",
+  "phonetic": "/æmˈbɪɡjuəs/",
+  "pos": "adj.",
+  "meaning": "不明确的；有歧义的",
+  "example": "His ambiguous answer left us unsure what he meant.",
+  "status": "0-新词",
+  "syllables": "am·big·u·ous",
+  "parts": [
+   {
+    "text": "ambi",
+    "type": "前缀",
+    "meaning": "两边"
+   },
+   {
+    "text": "gu",
+    "type": "词根",
+    "meaning": "驱使；说"
+   },
+   {
+    "text": "ous",
+    "type": "后缀",
+    "meaning": "…的"
+   }
+  ],
+  "note": "往两边都能说，就是有歧义的"
+ },
+ {
+  "word": "ambition",
+  "phonetic": "/æmˈbɪʃn/",
+  "pos": "n.",
+  "meaning": "雄心；抱负；志向",
+  "example": "Her ambition is to become a good doctor.",
+  "status": "0-新词",
+  "syllables": "am·bi·tion",
+  "parts": [
+   {
+    "text": "ambi",
+    "type": "前缀",
+    "meaning": "周围"
+   },
+   {
+    "text": "tion",
+    "type": "后缀",
+    "meaning": "名词后缀"
+   }
+  ],
+  "note": "心里想往上走的劲，就是雄心抱负"
+ },
+ {
+  "word": "ambitious",
+  "phonetic": "/æmˈbɪʃəs/",
+  "pos": "adj.",
+  "meaning": "有雄心的；有抱负的",
+  "example": "The ambitious student studies hard every day.",
+  "status": "0-新词",
+  "syllables": "am·bi·tious",
+  "parts": [
+   {
+    "text": "ambiti",
+    "type": "词根",
+    "meaning": "雄心"
+   },
+   {
+    "text": "ous",
+    "type": "后缀",
+    "meaning": "…的"
+   }
+  ],
+  "note": "满是雄心的，就是有抱负的"
+ },
+ {
+  "word": "ambitiously",
+  "phonetic": "/æmˈbɪʃəsli/",
+  "pos": "adv.",
+  "meaning": "雄心勃勃地",
+  "example": "He worked ambitiously to finish the project early.",
+  "status": "0-新词",
+  "syllables": "am·bi·tious·ly",
+  "parts": [
+   {
+    "text": "ambitious",
+    "type": "词根",
+    "meaning": "有雄心的"
+   },
+   {
+    "text": "ly",
+    "type": "后缀",
+    "meaning": "…地"
+   }
+  ],
+  "note": "带着雄心去做，就是雄心勃勃地"
+ },
+ {
+  "word": "ambulance",
+  "phonetic": "/ˈæmbjələns/",
+  "pos": "n.",
+  "meaning": "救护车",
+  "example": "The ambulance took the sick man to hospital quickly.",
+  "status": "0-新词",
+  "syllables": "am·bu·lance",
+  "parts": [
+   {
+    "text": "ambul",
+    "type": "词根",
+    "meaning": "行走；移动"
+   },
+   {
+    "text": "ance",
+    "type": "后缀",
+    "meaning": "名词后缀"
+   }
+  ],
+  "note": "能移动救人的车，就是救护车"
+ },
+ {
+  "word": "amid",
+  "phonetic": "/əˈmɪd/",
+  "pos": "prep.",
+  "meaning": "在…之中",
+  "example": "The small house stood amid tall green trees.",
+  "status": "0-新词",
+  "syllables": "a·mid",
+  "parts": [
+   {
+    "text": "a",
+    "type": "前缀",
+    "meaning": "在"
+   },
+   {
+    "text": "mid",
+    "type": "词根",
+    "meaning": "中间"
+   }
+  ],
+  "note": "在中间，就是在…之中"
+ },
+ {
+  "word": "ample",
+  "phonetic": "/ˈæmpl/",
+  "pos": "adj.",
+  "meaning": "充足的；丰富的",
+  "example": "We have ample time to finish the work today.",
+  "status": "0-新词",
+  "syllables": "am·ple",
+  "parts": [
+   {
+    "text": "ample",
+    "type": "单词",
+    "meaning": "充足的"
+   }
+  ],
+  "note": "多得够用，就是充足的"
  }
 ]
