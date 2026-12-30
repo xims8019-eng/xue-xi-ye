@@ -42099,5 +42099,623 @@
    }
   ],
   "note": "多得够用，就是充足的"
+ },
+ {
+  "word": "amuse",
+  "phonetic": "/əˈmjuːz/",
+  "pos": "v.",
+  "meaning": "逗乐；使发笑",
+  "example": "The funny story will amuse the children.",
+  "status": "0-新词",
+  "syllables": "a·muse",
+  "parts": [
+   {
+    "text": "a",
+    "type": "前缀",
+    "meaning": "使"
+   },
+   {
+    "text": "muse",
+    "type": "词根",
+    "meaning": "缪斯；沉思"
+   }
+  ],
+  "note": "让缪斯来逗你，就是逗乐"
+ },
+ {
+  "word": "amusing",
+  "phonetic": "/əˈmjuːzɪŋ/",
+  "pos": "adj.",
+  "meaning": "有趣的；好笑的",
+  "example": "We watched an amusing film last night.",
+  "status": "0-新词",
+  "syllables": "a·mus·ing",
+  "parts": [
+   {
+    "text": "amuse",
+    "type": "词根",
+    "meaning": "逗乐"
+   },
+   {
+    "text": "ing",
+    "type": "后缀",
+    "meaning": "…的"
+   }
+  ],
+  "note": "能逗人笑的，就是有趣的"
+ },
+ {
+  "word": "amused",
+  "phonetic": "/əˈmjuːzd/",
+  "pos": "adj.",
+  "meaning": "被逗乐的；愉快的",
+  "example": "She looked amused at the silly joke.",
+  "status": "0-新词",
+  "syllables": "a·mused",
+  "parts": [
+   {
+    "text": "amuse",
+    "type": "词根",
+    "meaning": "逗乐"
+   },
+   {
+    "text": "d",
+    "type": "后缀",
+    "meaning": "…的"
+   }
+  ],
+  "note": "被逗乐的状态，就是愉快的"
+ },
+ {
+  "word": "analyze",
+  "phonetic": "/ˈænəlaɪz/",
+  "pos": "v.",
+  "meaning": "分析",
+  "example": "We need to analyze the problem before we solve it.",
+  "status": "0-新词",
+  "syllables": "an·a·lyze",
+  "parts": [
+   {
+    "text": "ana",
+    "type": "前缀",
+    "meaning": "分开"
+   },
+   {
+    "text": "lyze",
+    "type": "词根",
+    "meaning": "松开；分解"
+   }
+  ],
+  "note": "拆开来看，就是分析"
+ },
+ {
+  "word": "ancestor",
+  "phonetic": "/ˈænsestər/",
+  "pos": "n.",
+  "meaning": "祖先；祖宗",
+  "example": "Our ancestor lived in this village long ago.",
+  "status": "0-新词",
+  "syllables": "an·ces·tor",
+  "parts": [
+   {
+    "text": "ance",
+    "type": "前缀",
+    "meaning": "在前"
+   },
+   {
+    "text": "stor",
+    "type": "词根",
+    "meaning": "站；人"
+   }
+  ],
+  "note": "站在我们前面的人，就是祖先"
+ },
+ {
+  "word": "anchor",
+  "phonetic": "/ˈæŋkər/",
+  "pos": "n.",
+  "meaning": "锚",
+  "example": "The ship dropped its anchor near the island.",
+  "status": "0-新词",
+  "syllables": "an·chor",
+  "parts": [
+   {
+    "text": "anchor",
+    "type": "单词",
+    "meaning": "锚"
+   }
+  ],
+  "note": "把船定住的铁钩就是锚"
+ },
+ {
+  "word": "and",
+  "phonetic": "/ænd/",
+  "pos": "conj.",
+  "meaning": "和；与；而且",
+  "example": "I like tea and coffee.",
+  "status": "0-新词",
+  "syllables": "and",
+  "parts": [
+   {
+    "text": "and",
+    "type": "单词",
+    "meaning": "和"
+   }
+  ],
+  "note": "把两个东西连起来，就是和"
+ },
+ {
+  "word": "anecdote",
+  "phonetic": "/ˈænɪkdoʊt/",
+  "pos": "n.",
+  "meaning": "趣闻；轶事",
+  "example": "Grandpa told us an anecdote about his school days.",
+  "status": "0-新词",
+  "syllables": "an·ec·dote",
+  "parts": [
+   {
+    "text": "anecdote",
+    "type": "单词",
+    "meaning": "趣闻"
+   }
+  ],
+  "note": "没发表过的小故事，就是趣闻轶事"
+ },
+ {
+  "word": "angel",
+  "phonetic": "/ˈeɪndʒl/",
+  "pos": "n.",
+  "meaning": "天使",
+  "example": "The little girl drew an angel with white wings.",
+  "status": "0-新词",
+  "syllables": "an·gel",
+  "parts": [
+   {
+    "text": "angel",
+    "type": "单词",
+    "meaning": "天使"
+   }
+  ],
+  "note": "长着翅膀的使者就是天使"
+ },
+ {
+  "word": "angle",
+  "phonetic": "/ˈæŋɡl/",
+  "pos": "n.",
+  "meaning": "角度；角；立场",
+  "example": "Look at the problem from a different angle.",
+  "status": "0-新词",
+  "syllables": "an·gle",
+  "parts": [
+   {
+    "text": "ang",
+    "type": "词根",
+    "meaning": "角；弯"
+   },
+   {
+    "text": "le",
+    "type": "后缀",
+    "meaning": "名词后缀"
+   }
+  ],
+  "note": "弯出来的口，就是角和角度"
+ },
+ {
+  "word": "animation",
+  "phonetic": "/ˌænɪˈmeɪʃn/",
+  "pos": "n.",
+  "meaning": "动画片；动画制作",
+  "example": "Children love this animation about a brave cat.",
+  "status": "0-新词",
+  "syllables": "an·i·ma·tion",
+  "parts": [
+   {
+    "text": "anim",
+    "type": "词根",
+    "meaning": "生命；灵魂"
+   },
+   {
+    "text": "ation",
+    "type": "后缀",
+    "meaning": "名词后缀"
+   }
+  ],
+  "note": "给图画生命，就是动画"
+ },
+ {
+  "word": "ankle",
+  "phonetic": "/ˈæŋkl/",
+  "pos": "n.",
+  "meaning": "脚踝",
+  "example": "He hurt his ankle while playing football.",
+  "status": "0-新词",
+  "syllables": "an·kle",
+  "parts": [
+   {
+    "text": "ankle",
+    "type": "单词",
+    "meaning": "脚踝"
+   }
+  ],
+  "note": "脚和腿连接的地方就是脚踝"
+ },
+ {
+  "word": "anniversary",
+  "phonetic": "/ˌænɪˈvɜːrsəri/",
+  "pos": "n.",
+  "meaning": "周年纪念日",
+  "example": "Today is the tenth anniversary of our school.",
+  "status": "0-新词",
+  "syllables": "an·ni·ver·sa·ry",
+  "parts": [
+   {
+    "text": "anni",
+    "type": "词根",
+    "meaning": "年"
+   },
+   {
+    "text": "vers",
+    "type": "词根",
+    "meaning": "转"
+   },
+   {
+    "text": "ary",
+    "type": "后缀",
+    "meaning": "…日"
+   }
+  ],
+  "note": "一年转回来的一天，就是周年纪念日"
+ },
+ {
+  "word": "annoy",
+  "phonetic": "/əˈnɔɪ/",
+  "pos": "v.",
+  "meaning": "使恼怒；打扰",
+  "example": "Loud noise at night can annoy the neighbors.",
+  "status": "0-新词",
+  "syllables": "an·noy",
+  "parts": [
+   {
+    "text": "annoy",
+    "type": "单词",
+    "meaning": "使恼怒"
+   }
+  ],
+  "note": "让人心里烦，就是使恼怒"
+ },
+ {
+  "word": "announce",
+  "phonetic": "/əˈnaʊns/",
+  "pos": "v.",
+  "meaning": "宣布；公布",
+  "example": "The teacher will announce the results tomorrow.",
+  "status": "0-新词",
+  "syllables": "an·nounce",
+  "parts": [
+   {
+    "text": "an",
+    "type": "前缀",
+    "meaning": "向"
+   },
+   {
+    "text": "nounce",
+    "type": "词根",
+    "meaning": "报告；说"
+   }
+  ],
+  "note": "向大家报告，就是宣布"
+ },
+ {
+  "word": "announcer",
+  "phonetic": "/əˈnaʊnsər/",
+  "pos": "n.",
+  "meaning": "播音员；报幕员",
+  "example": "The announcer read the news in a clear voice.",
+  "status": "0-新词",
+  "syllables": "an·nounc·er",
+  "parts": [
+   {
+    "text": "announce",
+    "type": "词根",
+    "meaning": "宣布"
+   },
+   {
+    "text": "r",
+    "type": "后缀",
+    "meaning": "做…的人"
+   }
+  ],
+  "note": "负责宣布的人，就是播音员"
+ },
+ {
+  "word": "announcement",
+  "phonetic": "/əˈnaʊnsmənt/",
+  "pos": "n.",
+  "meaning": "通告；公告",
+  "example": "Please read the announcement on the board.",
+  "status": "0-新词",
+  "syllables": "an·nounce·ment",
+  "parts": [
+   {
+    "text": "announce",
+    "type": "词根",
+    "meaning": "宣布"
+   },
+   {
+    "text": "ment",
+    "type": "后缀",
+    "meaning": "名词后缀"
+   }
+  ],
+  "note": "宣布出来的内容，就是通告"
+ },
+ {
+  "word": "annoyance",
+  "phonetic": "/əˈnɔɪəns/",
+  "pos": "n.",
+  "meaning": "恼怒；烦恼之事",
+  "example": "To his annoyance, the bus was late again.",
+  "status": "0-新词",
+  "syllables": "an·noy·ance",
+  "parts": [
+   {
+    "text": "annoy",
+    "type": "词根",
+    "meaning": "使恼怒"
+   },
+   {
+    "text": "ance",
+    "type": "后缀",
+    "meaning": "名词后缀"
+   }
+  ],
+  "note": "被惹出的火气，就是恼怒"
+ },
+ {
+  "word": "annoying",
+  "phonetic": "/əˈnɔɪɪŋ/",
+  "pos": "adj.",
+  "meaning": "恼人的；讨厌的",
+  "example": "The annoying sound kept me awake all night.",
+  "status": "0-新词",
+  "syllables": "an·noy·ing",
+  "parts": [
+   {
+    "text": "annoy",
+    "type": "词根",
+    "meaning": "使恼怒"
+   },
+   {
+    "text": "ing",
+    "type": "后缀",
+    "meaning": "…的"
+   }
+  ],
+  "note": "总惹人生气的，就是恼人的"
+ },
+ {
+  "word": "annoyed",
+  "phonetic": "/əˈnɔɪd/",
+  "pos": "adj.",
+  "meaning": "恼怒的；生气的",
+  "example": "She was annoyed with her brother for being late.",
+  "status": "0-新词",
+  "syllables": "an·noyed",
+  "parts": [
+   {
+    "text": "annoy",
+    "type": "词根",
+    "meaning": "使恼怒"
+   },
+   {
+    "text": "ed",
+    "type": "后缀",
+    "meaning": "…的"
+   }
+  ],
+  "note": "被惹火的状态，就是恼怒的"
+ },
+ {
+  "word": "annual",
+  "phonetic": "/ˈænjuəl/",
+  "pos": "adj.",
+  "meaning": "年度的；每年的",
+  "example": "Our annual sports meeting is held in October.",
+  "status": "0-新词",
+  "syllables": "an·nu·al",
+  "parts": [
+   {
+    "text": "annu",
+    "type": "词根",
+    "meaning": "年"
+   },
+   {
+    "text": "al",
+    "type": "后缀",
+    "meaning": "…的"
+   }
+  ],
+  "note": "一年的，就是年度的"
+ },
+ {
+  "word": "annually",
+  "phonetic": "/ˈænjuəli/",
+  "pos": "adv.",
+  "meaning": "每年",
+  "example": "The festival is held annually in spring.",
+  "status": "0-新词",
+  "syllables": "an·nu·al·ly",
+  "parts": [
+   {
+    "text": "annual",
+    "type": "词根",
+    "meaning": "每年的"
+   },
+   {
+    "text": "ly",
+    "type": "后缀",
+    "meaning": "…地"
+   }
+  ],
+  "note": "一年一次地，就是每年"
+ },
+ {
+  "word": "anonymous",
+  "phonetic": "/əˈnɒnɪməs/",
+  "pos": "adj.",
+  "meaning": "匿名的；无名的",
+  "example": "An anonymous letter arrived at the office.",
+  "status": "0-新词",
+  "syllables": "a·non·y·mous",
+  "parts": [
+   {
+    "text": "a",
+    "type": "前缀",
+    "meaning": "无"
+   },
+   {
+    "text": "nonym",
+    "type": "词根",
+    "meaning": "名字"
+   },
+   {
+    "text": "ous",
+    "type": "后缀",
+    "meaning": "…的"
+   }
+  ],
+  "note": "没有名字的，就是匿名的"
+ },
+ {
+  "word": "Antarctic",
+  "phonetic": "/ænˈtɑːrktɪk/",
+  "pos": "adj.",
+  "meaning": "南极的",
+  "example": "Penguins live in the cold Antarctic area.",
+  "status": "0-新词",
+  "syllables": "Ant·arc·tic",
+  "parts": [
+   {
+    "text": "Ant",
+    "type": "前缀",
+    "meaning": "相对；对面"
+   },
+   {
+    "text": "arctic",
+    "type": "词根",
+    "meaning": "北极"
+   }
+  ],
+  "note": "和北极相对的，就是南极的"
+ },
+ {
+  "word": "Antarctica",
+  "phonetic": "/ænˈtɑːrktɪkə/",
+  "pos": "n.",
+  "meaning": "南极洲",
+  "example": "Antarctica is covered with thick ice all year.",
+  "status": "0-新词",
+  "syllables": "Ant·arc·ti·ca",
+  "parts": [
+   {
+    "text": "Ant",
+    "type": "前缀",
+    "meaning": "相对；对面"
+   },
+   {
+    "text": "arctica",
+    "type": "词根",
+    "meaning": "北极之地"
+   }
+  ],
+  "note": "北极对面的大陆，就是南极洲"
+ },
+ {
+  "word": "antelope",
+  "phonetic": "/ˈæntɪloʊp/",
+  "pos": "n.",
+  "meaning": "羚羊",
+  "example": "The antelope ran fast across the grassland.",
+  "status": "0-新词",
+  "syllables": "an·te·lope",
+  "parts": [
+   {
+    "text": "antelope",
+    "type": "单词",
+    "meaning": "羚羊"
+   }
+  ],
+  "note": "跑得飞快的草原动物就是羚羊"
+ },
+ {
+  "word": "anticipate",
+  "phonetic": "/ænˈtɪsɪpeɪt/",
+  "pos": "v.",
+  "meaning": "预期；预料",
+  "example": "We anticipate a busy day tomorrow.",
+  "status": "0-新词",
+  "syllables": "an·tic·i·pate",
+  "parts": [
+   {
+    "text": "anti",
+    "type": "前缀",
+    "meaning": "提前"
+   },
+   {
+    "text": "cip",
+    "type": "词根",
+    "meaning": "拿；取"
+   },
+   {
+    "text": "ate",
+    "type": "后缀",
+    "meaning": "动词后缀"
+   }
+  ],
+  "note": "提前拿住，就是预料"
+ },
+ {
+  "word": "anticipation",
+  "phonetic": "/ænˌtɪsɪˈpeɪʃn/",
+  "pos": "n.",
+  "meaning": "预期；期待",
+  "example": "The children waited in anticipation of the trip.",
+  "status": "0-新词",
+  "syllables": "an·tic·i·pa·tion",
+  "parts": [
+   {
+    "text": "anticipat",
+    "type": "词根",
+    "meaning": "预料"
+   },
+   {
+    "text": "ion",
+    "type": "后缀",
+    "meaning": "名词后缀"
+   }
+  ],
+  "note": "提前盼着，就是期待"
+ },
+ {
+  "word": "antique",
+  "phonetic": "/ænˈtiːk/",
+  "pos": "n./adj.",
+  "meaning": "古物；古董的",
+  "example": "This antique clock has stood here for a hundred years.",
+  "status": "0-新词",
+  "syllables": "an·tique",
+  "parts": [
+   {
+    "text": "anti",
+    "type": "词根",
+    "meaning": "古老"
+   },
+   {
+    "text": "que",
+    "type": "后缀",
+    "meaning": "…的；物"
+   }
+  ],
+  "note": "古老的东西，就是古董"
  }
 ]
